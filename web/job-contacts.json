@@ -1,4 +1,42 @@
 {
+"PadCare Labs": {
+"emails": [
+"info@padcarelabs.com",
+"talent@padcarelabs.com"
+],
+"phones": [
+"+91 90228 22458"
+],
+"website": "https://www.padcarelabs.com"
+},
+"Workers Town": {
+"emails": [
+"info@workerstown.com"
+],
+"phones": [],
+"website": "https://workerstown.com"
+},
+"Amura Marketing Technologies": {
+"emails": [
+"enquire@amuratech.com"
+],
+"phones": [
+"+91 85302 33394"
+],
+"website": "https://www.amuratech.com"
+},
+"Wipro": {
+"emails": [
+"info@wipro.com"
+],
+"phones": [
+"+91 86286 28022",
+"+91 82801 66500",
+"+91 20 4625 6700",
+"+91 20 2293 3700"
+],
+"website": "https://www.wipro.com"
+},
 "Bajaj Finance": {
 "emails": [],
 "phones": [
@@ -50,23 +88,6 @@
 ],
 "website": "https://www.futurismtechnologies.com"
 },
-"Workers Town": {
-"emails": [
-"info@workerstown.com"
-],
-"phones": [],
-"website": "https://workerstown.com"
-},
-"PadCare Labs": {
-"emails": [
-"info@padcarelabs.com",
-"talent@padcarelabs.com"
-],
-"phones": [
-"+91 90228 22458"
-],
-"website": "https://www.padcarelabs.com"
-},
 "Aarna Systems": {
 "emails": [
 "info@aarnasystems.com"
@@ -93,15 +114,6 @@
 "+91 80080 02152"
 ],
 "website": "https://sidsfarm.com"
-},
-"Amura Marketing Technologies": {
-"emails": [
-"enquire@amuratech.com"
-],
-"phones": [
-"+91 85302 33394"
-],
-"website": "https://www.amuratech.com"
 },
 "Indovance Private Limited": {
 "emails": [
@@ -137,6 +149,15 @@
 "phones": [],
 "website": "https://nonstopio.com"
 },
+"Purple Corp": {
+"emails": [
+"info@purplecorp.in"
+],
+"phones": [
+"+91 92281 72966"
+],
+"website": "https://purplecorp.in"
+},
 "Monsoonfish": {
 "emails": [
 "hello@monsoonfish.com"
@@ -155,15 +176,6 @@
 "+91 70830 63378"
 ],
 "website": "https://hmadworld.com"
-},
-"Purple Corp": {
-"emails": [
-"info@purplecorp.in"
-],
-"phones": [
-"+91 92281 72966"
-],
-"website": "https://purplecorp.in"
 },
 "Sellability": {
 "emails": [
@@ -303,18 +315,6 @@
 "phones": [],
 "website": "https://tyzergroup.com"
 },
-"Wipro": {
-"emails": [
-"info@wipro.com"
-],
-"phones": [
-"+91 86286 28022",
-"+91 82801 66500",
-"+91 20 4625 6700",
-"+91 20 2293 3700"
-],
-"website": "https://www.wipro.com"
-},
 "LOTL Infra": {
 "emails": [
 "connect@lotlinfra.com",
@@ -388,6 +388,13 @@
 ],
 "website": "https://www.fidelsoftech.com"
 },
+"Pericles Ventures Private Limited": {
+"emails": [
+"info@periclesventures.com"
+],
+"phones": [],
+"website": "https://periclesventures.com"
+},
 "Make My interiors": {
 "emails": [],
 "phones": [
@@ -396,13 +403,6 @@
 "+91 98819 51312"
 ],
 "website": "https://makemyinteriors.in"
-},
-"Pericles Ventures Private Limited": {
-"emails": [
-"info@periclesventures.com"
-],
-"phones": [],
-"website": "https://periclesventures.com"
 },
 "Tulip Group": {
 "emails": [
@@ -420,13 +420,6 @@
 "1800 102 1616"
 ],
 "website": "https://muthootfincorp.com:443"
-},
-"UA Brands": {
-"emails": [
-"jobs@uabrands.com"
-],
-"phones": [],
-"website": "https://www.uabrandscareers.com"
 },
 "Osumare": {
 "emails": [
@@ -469,24 +462,6 @@
 "+91 99586 15221"
 ],
 "website": "https://shrieducare.com"
-},
-"3 Dots Design Private Limited": {
-"emails": [
-"contact@3dotsdesign.in"
-],
-"phones": [
-"+91 95116 96411",
-"+91 20 2566 5266"
-],
-"website": "https://www.3dotsdesign.in"
-},
-"Copods": {
-"emails": [
-"careers@copods.co",
-"hello@copods.co"
-],
-"phones": [],
-"website": "https://www.copods.co"
 },
 "Codiastic Soft Private Limited": {
 "emails": [
@@ -596,6 +571,14 @@
 ],
 "phones": [],
 "website": "https://www.stonex.it"
+},
+"Copods": {
+"emails": [
+"careers@copods.co",
+"hello@copods.co"
+],
+"phones": [],
+"website": "https://www.copods.co"
 },
 "Leapswitch Networks Pvt Ltd": {
 "emails": [
