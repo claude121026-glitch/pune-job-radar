@@ -1,4 +1,14 @@
 {
+"Bajaj Finance": {
+"emails": [],
+"phones": [
+"+91 20 6910 5935",
+"+91 96070 25035",
+"+91 20 7187 8321",
+"+91 20 7187 8060"
+],
+"website": "https://www.bajajhousingfinance.in"
+},
 "DC Consultants": {
 "emails": [
 "hr@dcglobalworkforce.com",
@@ -92,16 +102,6 @@
 "+91 85302 33394"
 ],
 "website": "https://www.amuratech.com"
-},
-"Bajaj Finance": {
-"emails": [],
-"phones": [
-"+91 20 6910 5935",
-"+91 96070 25035",
-"+91 20 7187 8321",
-"+91 20 7187 8060"
-],
-"website": "https://www.bajajhousingfinance.in"
 },
 "Indovance Private Limited": {
 "emails": [
@@ -211,6 +211,13 @@
 "phones": [],
 "website": "https://www.nvidia.com"
 },
+"pattern": {
+"emails": [
+"hello@pattern.com"
+],
+"phones": [],
+"website": "https://www.pattern.com"
+},
 "Abmiro Solutions": {
 "emails": [
 "info@abmiro.com"
@@ -219,13 +226,6 @@
 "+91 70208 25494"
 ],
 "website": "https://abmiro.com"
-},
-"pattern": {
-"emails": [
-"hello@pattern.com"
-],
-"phones": [],
-"website": "https://www.pattern.com"
 },
 "wppmedia": {
 "emails": [
@@ -250,54 +250,18 @@
 ],
 "website": "https://hmadworld.com"
 },
-"Wipro": {
+"Echo Booom": {
 "emails": [
-"info@wipro.com"
+"contact@echobooom.com",
+"info@echobooom.com"
 ],
 "phones": [
-"+91 86286 28022",
-"+91 82801 66500",
-"+91 20 4625 6700",
-"+91 20 2293 3700"
+"1800 267 4999",
+"+91 60033 68630",
+"+91 93245 81564",
+"+91 85911 94032"
 ],
-"website": "https://www.wipro.com"
-},
-"Nitrous": {
-"emails": [
-"info@nitrous.tv"
-],
-"phones": [],
-"website": "https://www.nitrous.tv"
-},
-"CrelioHealth": {
-"emails": [
-"info@creliohealth.com"
-],
-"phones": [],
-"website": "https://creliohealth.com"
-},
-"Unbore Foods Pvt. Ltd.": {
-"emails": [
-"info@unborefoods.com",
-"sales@unborefoods.com"
-],
-"phones": [
-"+91 76187 83680"
-],
-"website": "https://www.unborefoods.com"
-},
-"CrowdStrike": {
-"emails": [
-"info@crowdstrike.com",
-"recruiting@crowdstrike.com"
-],
-"phones": [
-"+91 88851 28906",
-"+91 80092 50324",
-"+91 80086 53222",
-"+91 64987 17815"
-],
-"website": "https://www.crowdstrike.com"
+"website": "https://echobooom.com"
 },
 "Ugaoo": {
 "emails": [
@@ -314,19 +278,6 @@
 ],
 "phones": [],
 "website": "https://enlyft.com"
-},
-"Echo Booom": {
-"emails": [
-"contact@echobooom.com",
-"info@echobooom.com"
-],
-"phones": [
-"1800 267 4999",
-"+91 60033 68630",
-"+91 93245 81564",
-"+91 85911 94032"
-],
-"website": "https://echobooom.com"
 },
 "Zensar Technologies": {
 "emails": [
@@ -351,6 +302,18 @@
 ],
 "phones": [],
 "website": "https://tyzergroup.com"
+},
+"Wipro": {
+"emails": [
+"info@wipro.com"
+],
+"phones": [
+"+91 86286 28022",
+"+91 82801 66500",
+"+91 20 4625 6700",
+"+91 20 2293 3700"
+],
+"website": "https://www.wipro.com"
 },
 "LOTL Infra": {
 "emails": [
@@ -392,6 +355,16 @@
 "phones": [],
 "website": "https://www.tresvista.com"
 },
+"Unbore Foods Pvt. Ltd.": {
+"emails": [
+"info@unborefoods.com",
+"sales@unborefoods.com"
+],
+"phones": [
+"+91 76187 83680"
+],
+"website": "https://www.unborefoods.com"
+},
 "PaperTrue": {
 "emails": [
 "support@papertrue.com"
@@ -399,22 +372,12 @@
 "phones": [],
 "website": "https://www.papertrue.com"
 },
-"Leapswitch Networks Pvt Ltd": {
+"CrelioHealth": {
 "emails": [
-"sales@leapswitch.com",
-"support@leapswitch.com"
-],
-"phones": [
-"+91 95996 56657"
-],
-"website": "https://www.leapswitch.com"
-},
-"PrimeTalentBridge": {
-"emails": [
-"hr@primetalentbridge.com"
+"info@creliohealth.com"
 ],
 "phones": [],
-"website": "https://primetalentbridge.com"
+"website": "https://creliohealth.com"
 },
 "Fidel Softech": {
 "emails": [
@@ -633,6 +596,16 @@
 ],
 "phones": [],
 "website": "https://www.stonex.it"
+},
+"Leapswitch Networks Pvt Ltd": {
+"emails": [
+"sales@leapswitch.com",
+"support@leapswitch.com"
+],
+"phones": [
+"+91 95996 56657"
+],
+"website": "https://www.leapswitch.com"
 },
 "QuinStreet": {
 "emails": [],

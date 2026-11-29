@@ -1,4 +1,15 @@
 {
+"Jiostar": {
+"emails": [
+"hello@jiostar.com"
+],
+"phones": [
+"+91 22 6630 5555",
+"+91 22 6265 4451",
+"+91 22 6265 4040"
+],
+"website": "https://www.jiostar.com"
+},
 "eClerx": {
 "emails": [
 "info@eclerx.com"
@@ -75,17 +86,6 @@
 "+91 22 4321 8866"
 ],
 "website": "https://axismyindia.org"
-},
-"Jiostar": {
-"emails": [
-"hello@jiostar.com"
-],
-"phones": [
-"+91 22 6630 5555",
-"+91 22 6265 4451",
-"+91 22 6265 4040"
-],
-"website": "https://www.jiostar.com"
 },
 "Axium Global": {
 "emails": [
@@ -193,17 +193,6 @@
 ],
 "website": "https://iide.co"
 },
-"CliqHR Recruitment Services": {
-"emails": [
-"careers@cliqhr.co.in",
-"careers@cliqhr.com",
-"inquiry@cliqhr.com"
-],
-"phones": [
-"+91 80569 69674"
-],
-"website": "https://www.cliqhr.com"
-},
 "Arting Digital": {
 "emails": [
 "info@artingdigital.com"
@@ -235,6 +224,26 @@
 ],
 "website": "https://brightfutureas.com"
 },
+"Expertrons": {
+"emails": [
+"support@expertrons.com"
+],
+"phones": [
+"+91 72087 60080"
+],
+"website": "https://www.expertrons.com"
+},
+"CliqHR Recruitment Services": {
+"emails": [
+"careers@cliqhr.co.in",
+"careers@cliqhr.com",
+"inquiry@cliqhr.com"
+],
+"phones": [
+"+91 80569 69674"
+],
+"website": "https://www.cliqhr.com"
+},
 "Tripjack": {
 "emails": [],
 "phones": [
@@ -253,15 +262,6 @@
 "+91 79491 07812"
 ],
 "website": "https://kukufm.com"
-},
-"Expertrons": {
-"emails": [
-"support@expertrons.com"
-],
-"phones": [
-"+91 72087 60080"
-],
-"website": "https://www.expertrons.com"
 },
 "Talent Linked Consultancy": {
 "emails": [
@@ -338,86 +338,6 @@
 "+91 22 2656 7000"
 ],
 "website": "https://www.unitedwaymumbai.org"
-},
-"Skechers": {
-"emails": [],
-"phones": [
-"+91 87449 89691",
-"+91 61223 30417",
-"+91 99996 04703",
-"+91 61222 70823"
-],
-"website": "https://www.skechers.in"
-},
-"Productsup": {
-"emails": [
-"hello@productsup.com"
-],
-"phones": [],
-"website": "https://www.productsup.com"
-},
-"Medtronic": {
-"emails": [],
-"phones": [
-"1800 551 5544",
-"1800 929 4043"
-],
-"website": "https://www.medtronic.com"
-},
-"Hinduja Hospital": {
-"emails": [],
-"phones": [
-"+91 22 6766 8181",
-"+91 22 4510 8181",
-"+91 22 2445 2575",
-"+91 98208 85000"
-],
-"website": "https://www.hindujahospital.com"
-},
-"Boolean Staffing Recruitment Solutions Pvt Ltd": {
-"emails": [
-"hr@booleanstaffing.com",
-"info@booleans.biz"
-],
-"phones": [
-"+91 97722 44015",
-"+91 83839 29716"
-],
-"website": "https://www.booleanstaffing.com"
-},
-"HelloKindred": {
-"emails": [],
-"phones": [
-"+91 95600 01527"
-],
-"website": "https://hellokindred.com"
-},
-"NR Consulting": {
-"emails": [
-"info@nrconsulting.com"
-],
-"phones": [],
-"website": "https://nrconsulting.com"
-},
-"Zoom": {
-"emails": [],
-"phones": [
-"+91 89846 25290"
-],
-"website": "https://www.zoom.com.br"
-},
-"CrowdStrike": {
-"emails": [
-"info@crowdstrike.com",
-"recruiting@crowdstrike.com"
-],
-"phones": [
-"+91 88851 28906",
-"+91 80092 50324",
-"+91 80086 53222",
-"+91 64987 17815"
-],
-"website": "https://www.crowdstrike.com"
 },
 "Motilal Oswal Financial Services Ltd": {
 "emails": [],
@@ -517,6 +437,16 @@
 ],
 "website": "https://gujaratstarawards.com"
 },
+"Hdb Financial Services": {
+"emails": [],
+"phones": [
+"+91 80698 56108",
+"+91 22 4911 6300",
+"+91 80109 21485",
+"+91 70072 56603"
+],
+"website": "https://www.hdbfs.com"
+},
 "Dhan (Raise)": {
 "emails": [],
 "phones": [
@@ -530,16 +460,6 @@
 ],
 "phones": [],
 "website": "https://workerstown.com"
-},
-"Hdb Financial Services": {
-"emails": [],
-"phones": [
-"+91 80698 56108",
-"+91 22 4911 6300",
-"+91 80109 21485",
-"+91 70072 56603"
-],
-"website": "https://www.hdbfs.com"
 },
 "Headsup Corporation": {
 "emails": [
@@ -568,6 +488,15 @@
 ],
 "website": "https://www.awdiz.in"
 },
+"Content Whale": {
+"emails": [
+"business@content-whale.com"
+],
+"phones": [
+"+91 96531 49289"
+],
+"website": "https://content-whale.com"
+},
 "Prudent Tech IT Solutions": {
 "emails": [
 "info@prudenttec.com",
@@ -577,15 +506,6 @@
 "+91 97735 53292"
 ],
 "website": "https://prudenttec.com"
-},
-"Content Whale": {
-"emails": [
-"business@content-whale.com"
-],
-"phones": [
-"+91 96531 49289"
-],
-"website": "https://content-whale.com"
 },
 "Purple Flicks": {
 "emails": [
@@ -605,27 +525,6 @@
 ],
 "website": "https://www.unifyndlabs.com"
 },
-"Velocity Consultancy": {
-"emails": [
-"info@velocityconsultancy.com"
-],
-"phones": [
-"+91 93215 92734"
-],
-"website": "https://www.velocityconsultancy.com"
-},
-"Asian Heart Institute": {
-"emails": [
-"info@ahirc.com"
-],
-"phones": [
-"+91 22 6698 6666",
-"+91 98200 27691",
-"+91 99208 00600",
-"+91 22 6698 6536"
-],
-"website": "https://asianheartinstitute.org"
-},
 "Ease My Expo": {
 "emails": [
 "hello@easemyexpo.in"
@@ -644,6 +543,27 @@
 "+91 70195 80822"
 ],
 "website": "https://crizzen.com"
+},
+"Asian Heart Institute": {
+"emails": [
+"info@ahirc.com"
+],
+"phones": [
+"+91 22 6698 6666",
+"+91 98200 27691",
+"+91 99208 00600",
+"+91 22 6698 6536"
+],
+"website": "https://asianheartinstitute.org"
+},
+"Velocity Consultancy": {
+"emails": [
+"info@velocityconsultancy.com"
+],
+"phones": [
+"+91 93215 92734"
+],
+"website": "https://www.velocityconsultancy.com"
 },
 "Prime Star Hr": {
 "emails": [],
@@ -672,19 +592,19 @@
 ],
 "website": "https://hudsonmanpower.com"
 },
-"Finnovate": {
-"emails": [
-"hello@finnovate.in"
-],
-"phones": [],
-"website": "https://www.finnovate.in"
-},
 "Kerten Hospitality": {
 "emails": [
 "info@kertenhospitality.com"
 ],
 "phones": [],
 "website": "https://www.kertenhospitality.com"
+},
+"Finnovate": {
+"emails": [
+"hello@finnovate.in"
+],
+"phones": [],
+"website": "https://www.finnovate.in"
 },
 "Elchemy": {
 "emails": [
@@ -693,16 +613,37 @@
 "phones": [],
 "website": "https://elchemy.com"
 },
-"CATKing Educare": {
+"Axis Bank": {
+"emails": [],
+"phones": [
+"+91 70361 65000"
+],
+"website": "https://www.axis.bank.in"
+},
+"BookEventz": {
+"emails": [],
+"phones": [
+"+91 99675 81110"
+],
+"website": "https://www.bookeventz.com"
+},
+"Triangular Dots": {
 "emails": [
-"enquire@catking.in",
-"hr@catking.in",
-"support@catking.in"
+"contact@triangulardots.com"
 ],
 "phones": [
-"+91 74788 82888"
+"+91 98923 23460"
 ],
-"website": "https://catking.in"
+"website": "https://www.triangulardots.com"
+},
+"Redragaa": {
+"emails": [
+"sales@redragaa.com"
+],
+"phones": [
+"+91 89768 18567"
+],
+"website": "https://redragaa.com"
 },
 "Filmymantra": {
 "emails": [
@@ -716,12 +657,16 @@
 ],
 "website": "https://filmymantra.com"
 },
-"Havas": {
+"CATKing Educare": {
 "emails": [
-"connect@havas.com"
+"enquire@catking.in",
+"hr@catking.in",
+"support@catking.in"
 ],
-"phones": [],
-"website": "https://www.havas.com"
+"phones": [
+"+91 74788 82888"
+],
+"website": "https://catking.in"
 },
 "DENTATHOME PRIVATE LIMITED": {
 "emails": [
@@ -731,6 +676,13 @@
 "+91 87880 21573"
 ],
 "website": "https://dentathome.com"
+},
+"Havas": {
+"emails": [
+"connect@havas.com"
+],
+"phones": [],
+"website": "https://www.havas.com"
 },
 "Proximity Works": {
 "emails": [
@@ -827,20 +779,6 @@
 ],
 "website": "https://cyberfrat.com"
 },
-"Axis Bank": {
-"emails": [],
-"phones": [
-"+91 70361 65000"
-],
-"website": "https://www.axis.bank.in"
-},
-"BookEventz": {
-"emails": [],
-"phones": [
-"+91 99675 81110"
-],
-"website": "https://www.bookeventz.com"
-},
 "Merakie Experiential Solutions": {
 "emails": [],
 "phones": [
@@ -881,15 +819,6 @@
 ],
 "website": "https://digitallybugged.com"
 },
-"Redragaa": {
-"emails": [
-"sales@redragaa.com"
-],
-"phones": [
-"+91 89768 18567"
-],
-"website": "https://redragaa.com"
-},
 "Leapswitch Networks Pvt Ltd": {
 "emails": [
 "sales@leapswitch.com",
@@ -900,15 +829,6 @@
 ],
 "website": "https://www.leapswitch.com"
 },
-"Triangular Dots": {
-"emails": [
-"contact@triangulardots.com"
-],
-"phones": [
-"+91 98923 23460"
-],
-"website": "https://www.triangulardots.com"
-},
 "Tulum Coffee": {
 "emails": [
 "business@tulum.coffee"
@@ -917,16 +837,5 @@
 "+91 85910 61071"
 ],
 "website": "https://www.tulum.coffee"
-},
-"3 Dots Design Private Limited": {
-"emails": [
-"contact@3dotsdesign.in",
-"hr@3dotsdesign.in"
-],
-"phones": [
-"+91 95116 96411",
-"+91 20 2566 5266"
-],
-"website": "https://www.3dotsdesign.in"
 }
 }
