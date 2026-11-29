@@ -1,4 +1,72 @@
 {
+"eClerx": {
+"emails": [
+"info@eclerx.com"
+],
+"phones": [],
+"website": "https://eclerx.com"
+},
+"DC Consultants": {
+"emails": [
+"hr@dcglobalworkforce.com",
+"info@dcconsultants.in"
+],
+"phones": [
+"+91 99873 87111",
+"+91 22 4123 4377"
+],
+"website": "https://dcglobalworkforce.com"
+},
+"Anther Human Resource Solutions": {
+"emails": [],
+"phones": [
+"+91 22 7963 8662",
+"+91 98193 43454"
+],
+"website": "https://anther.co.in"
+},
+"Sattva Consulting": {
+"emails": [
+"careers@sattva.co.in"
+],
+"phones": [],
+"website": "https://www.sattva.co.in"
+},
+"Group Bayport": {
+"emails": [
+"info@groupbayport.com"
+],
+"phones": [],
+"website": "https://groupbayport.com"
+},
+"Mantras2Success": {
+"emails": [],
+"phones": [
+"+91 93139 26687"
+],
+"website": "https://www.mantras2success.com"
+},
+"HSBC": {
+"emails": [],
+"phones": [
+"+91 20 7991 8888"
+],
+"website": "https://www.hsbc.com"
+},
+"Talent Vision Services": {
+"emails": [],
+"phones": [
+"+91 97112 15991"
+],
+"website": "https://talentvisionservices.com"
+},
+"Citigroup": {
+"emails": [],
+"phones": [
+"+91 75769 27164"
+],
+"website": "https://www.citigroup.com"
+},
 "Axis My India": {
 "emails": [
 "info@axismyindia.org"
@@ -54,17 +122,6 @@
 ],
 "website": "https://trigent.com"
 },
-"DC Consultants": {
-"emails": [
-"hr@dcglobalworkforce.com",
-"info@dcconsultants.in"
-],
-"phones": [
-"+91 99873 87111",
-"+91 22 4123 4377"
-],
-"website": "https://dcglobalworkforce.com"
-},
 "Kroll": {
 "emails": [],
 "phones": [
@@ -90,13 +147,6 @@
 "1800 668 0732"
 ],
 "website": "https://www.gehealthcare.com"
-},
-"Citigroup": {
-"emails": [],
-"phones": [
-"+91 75769 27164"
-],
-"website": "https://www.citigroup.com"
 },
 "BlackRock": {
 "emails": [],
@@ -143,15 +193,6 @@
 ],
 "website": "https://iide.co"
 },
-"Arting Digital": {
-"emails": [
-"info@artingdigital.com"
-],
-"phones": [
-"+91 84274 18828"
-],
-"website": "https://artingdigital.com"
-},
 "CliqHR Recruitment Services": {
 "emails": [
 "careers@cliqhr.co.in",
@@ -162,6 +203,15 @@
 "+91 80569 69674"
 ],
 "website": "https://www.cliqhr.com"
+},
+"Arting Digital": {
+"emails": [
+"info@artingdigital.com"
+],
+"phones": [
+"+91 84274 18828"
+],
+"website": "https://artingdigital.com"
 },
 "Aurum PropTech": {
 "emails": [
@@ -421,13 +471,6 @@
 ],
 "website": "https://www.crest.in"
 },
-"eClerx": {
-"emails": [
-"info@eclerx.com"
-],
-"phones": [],
-"website": "https://eclerx.com"
-},
 "Aditi Tracking": {
 "emails": [
 "info@adititracking.com"
@@ -464,26 +507,6 @@
 ],
 "website": "https://7sigmaexperiences.com"
 },
-"Ungrammary": {
-"emails": [
-"hr@ungrammary.com"
-],
-"phones": [
-"+91 84338 84571",
-"+91 98233 49503"
-],
-"website": "https://www.ungrammary.com"
-},
-"BC Web Wise Pvt Ltd": {
-"emails": [
-"info@bcwebwise.com"
-],
-"phones": [
-"+91 93216 99422",
-"+91 22 6767 4000"
-],
-"website": "https://www.bcwebwise.com"
-},
 "Daily Shipping Times": {
 "emails": [],
 "phones": [
@@ -493,23 +516,6 @@
 "+91 88793 72343"
 ],
 "website": "https://gujaratstarawards.com"
-},
-"Salesforce": {
-"emails": [],
-"phones": [
-"1800 664 9073"
-],
-"website": "https://www.salesforce.com"
-},
-"KGK Group": {
-"emails": [
-"contact@kgkrealty.com",
-"enquiry.brazil@kgkmail.com",
-"enquiry.diaao@kgkmail.com",
-"enquiry.diabe@kgkmail.com"
-],
-"phones": [],
-"website": "https://www.kgkgroup.com"
 },
 "Dhan (Raise)": {
 "emails": [],
@@ -599,6 +605,15 @@
 ],
 "website": "https://www.unifyndlabs.com"
 },
+"Velocity Consultancy": {
+"emails": [
+"info@velocityconsultancy.com"
+],
+"phones": [
+"+91 93215 92734"
+],
+"website": "https://www.velocityconsultancy.com"
+},
 "Asian Heart Institute": {
 "emails": [
 "info@ahirc.com"
@@ -610,15 +625,6 @@
 "+91 22 6698 6536"
 ],
 "website": "https://asianheartinstitute.org"
-},
-"Velocity Consultancy": {
-"emails": [
-"info@velocityconsultancy.com"
-],
-"phones": [
-"+91 93215 92734"
-],
-"website": "https://www.velocityconsultancy.com"
 },
 "Ease My Expo": {
 "emails": [
@@ -656,13 +662,6 @@
 ],
 "website": "https://www.teamnest.com"
 },
-"Finnovate": {
-"emails": [
-"hello@finnovate.in"
-],
-"phones": [],
-"website": "https://www.finnovate.in"
-},
 "Hudson Manpower": {
 "emails": [
 "hr@hudsonmanpower.com",
@@ -672,6 +671,13 @@
 "+91 80874 51874"
 ],
 "website": "https://hudsonmanpower.com"
+},
+"Finnovate": {
+"emails": [
+"hello@finnovate.in"
+],
+"phones": [],
+"website": "https://www.finnovate.in"
 },
 "Kerten Hospitality": {
 "emails": [
@@ -687,6 +693,17 @@
 "phones": [],
 "website": "https://elchemy.com"
 },
+"CATKing Educare": {
+"emails": [
+"enquire@catking.in",
+"hr@catking.in",
+"support@catking.in"
+],
+"phones": [
+"+91 74788 82888"
+],
+"website": "https://catking.in"
+},
 "Filmymantra": {
 "emails": [
 "info@filmymantra.com"
@@ -699,16 +716,12 @@
 ],
 "website": "https://filmymantra.com"
 },
-"CATKing Educare": {
+"Havas": {
 "emails": [
-"enquire@catking.in",
-"hr@catking.in",
-"support@catking.in"
+"connect@havas.com"
 ],
-"phones": [
-"+91 74788 82888"
-],
-"website": "https://catking.in"
+"phones": [],
+"website": "https://www.havas.com"
 },
 "DENTATHOME PRIVATE LIMITED": {
 "emails": [
@@ -718,13 +731,6 @@
 "+91 87880 21573"
 ],
 "website": "https://dentathome.com"
-},
-"Havas": {
-"emails": [
-"connect@havas.com"
-],
-"phones": [],
-"website": "https://www.havas.com"
 },
 "Proximity Works": {
 "emails": [
@@ -770,6 +776,13 @@
 ],
 "website": "https://www.one75mbhrm.com"
 },
+"PRAGMATIKE": {
+"emails": [
+"info@techinnovations.com"
+],
+"phones": [],
+"website": "https://www.pragmatike.com"
+},
 "Viewpoint Public Relations": {
 "emails": [
 "hello@inuvikhub.com"
@@ -788,6 +801,13 @@
 "+91 96944 46633"
 ],
 "website": "https://royalimplant.com"
+},
+"TimesPro": {
+"emails": [],
+"phones": [
+"1800 120 2020"
+],
+"website": "https://timespro.com"
 },
 "Mitr HR Private Limited": {
 "emails": [
@@ -827,20 +847,6 @@
 "+91 98198 26698"
 ],
 "website": "https://merakie.in"
-},
-"PRAGMATIKE": {
-"emails": [
-"info@techinnovations.com"
-],
-"phones": [],
-"website": "https://www.pragmatike.com"
-},
-"TimesPro": {
-"emails": [],
-"phones": [
-"1800 120 2020"
-],
-"website": "https://timespro.com"
 },
 "Nabhya Ayurveda": {
 "emails": [

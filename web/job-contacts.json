@@ -1,4 +1,37 @@
 {
+"DC Consultants": {
+"emails": [
+"hr@dcglobalworkforce.com",
+"info@dcconsultants.in"
+],
+"phones": [
+"+91 99873 87111",
+"+91 22 4123 4377"
+],
+"website": "https://dcglobalworkforce.com"
+},
+"SBI Card": {
+"emails": [],
+"phones": [
+"+91 80393 56050",
+"1800 180 1290"
+],
+"website": "https://www.sbicard.com"
+},
+"Highrise Solutions LLP": {
+"emails": [
+"info@highrisesolutions.in"
+],
+"phones": [],
+"website": "https://www.highrisesolutions.in"
+},
+"Employee Hire": {
+"emails": [
+"jobs.ecomm1@gmail.com"
+],
+"phones": [],
+"website": "https://www.employee-hire.com"
+},
 "Futurism Technologies": {
 "emails": [],
 "phones": [
@@ -104,32 +137,6 @@
 "phones": [],
 "website": "https://nonstopio.com"
 },
-"Purple Corp": {
-"emails": [
-"info@purplecorp.in"
-],
-"phones": [
-"+91 92281 72966"
-],
-"website": "https://purplecorp.in"
-},
-"Sellability": {
-"emails": [
-"career@sellability.in",
-"connect@sellability.in"
-],
-"phones": [
-"+91 92091 95848"
-],
-"website": "https://sellability.in"
-},
-"Highrise Solutions LLP": {
-"emails": [
-"info@highrisesolutions.in"
-],
-"phones": [],
-"website": "https://www.highrisesolutions.in"
-},
 "Monsoonfish": {
 "emails": [
 "hello@monsoonfish.com"
@@ -148,6 +155,25 @@
 "+91 70830 63378"
 ],
 "website": "https://hmadworld.com"
+},
+"Purple Corp": {
+"emails": [
+"info@purplecorp.in"
+],
+"phones": [
+"+91 92281 72966"
+],
+"website": "https://purplecorp.in"
+},
+"Sellability": {
+"emails": [
+"career@sellability.in",
+"connect@sellability.in"
+],
+"phones": [
+"+91 92091 95848"
+],
+"website": "https://sellability.in"
 },
 "Arting Digital": {
 "emails": [
@@ -185,13 +211,6 @@
 "phones": [],
 "website": "https://www.nvidia.com"
 },
-"pattern": {
-"emails": [
-"hello@pattern.com"
-],
-"phones": [],
-"website": "https://www.pattern.com"
-},
 "Abmiro Solutions": {
 "emails": [
 "info@abmiro.com"
@@ -200,6 +219,13 @@
 "+91 70208 25494"
 ],
 "website": "https://abmiro.com"
+},
+"pattern": {
+"emails": [
+"hello@pattern.com"
+],
+"phones": [],
+"website": "https://www.pattern.com"
 },
 "wppmedia": {
 "emails": [
@@ -273,19 +299,6 @@
 ],
 "website": "https://www.crowdstrike.com"
 },
-"Echo Booom": {
-"emails": [
-"contact@echobooom.com",
-"info@echobooom.com"
-],
-"phones": [
-"1800 267 4999",
-"+91 60033 68630",
-"+91 93245 81564",
-"+91 85911 94032"
-],
-"website": "https://echobooom.com"
-},
 "Ugaoo": {
 "emails": [
 "support@ugaoo.com"
@@ -301,6 +314,19 @@
 ],
 "phones": [],
 "website": "https://enlyft.com"
+},
+"Echo Booom": {
+"emails": [
+"contact@echobooom.com",
+"info@echobooom.com"
+],
+"phones": [
+"1800 267 4999",
+"+91 60033 68630",
+"+91 93245 81564",
+"+91 85911 94032"
+],
+"website": "https://echobooom.com"
 },
 "Zensar Technologies": {
 "emails": [
@@ -560,6 +586,16 @@
 ],
 "website": "https://stratadigitalgeeks.in"
 },
+"Birlasoft": {
+"emails": [],
+"phones": [
+"+91 20 2616 0084",
+"+91 20 2616 1629",
+"+91 20 6652 5000",
+"+91 98991 95348"
+],
+"website": "https://www.birlasoft.com"
+},
 "Gsource Technologies": {
 "emails": [
 "info@gsourcedata.com"
@@ -590,16 +626,6 @@
 ],
 "website": "https://www.kirloskaroilengines.com"
 },
-"Birlasoft": {
-"emails": [],
-"phones": [
-"+91 20 2616 0084",
-"+91 20 2616 1629",
-"+91 20 6652 5000",
-"+91 98991 95348"
-],
-"website": "https://www.birlasoft.com"
-},
 "StoneX": {
 "emails": [
 "hr@stonex.it",
@@ -615,30 +641,6 @@
 "+91 65057 87632"
 ],
 "website": "https://www.quinstreet.com"
-},
-"HyrEzy Talent Solutions": {
-"emails": [],
-"phones": [
-"+91 99990 13222"
-],
-"website": "https://hyrezy.com"
-},
-"nCircle Tech Pvt. Ltd.": {
-"emails": [
-"info@ncircletech.com"
-],
-"phones": [
-"+91 20 6694 1900"
-],
-"website": "https://ncircletech.com"
-},
-"GE HealthCare": {
-"emails": [],
-"phones": [
-"1800 437 1171",
-"1800 668 0732"
-],
-"website": "https://www.gehealthcare.com"
 },
 "Druva": {
 "emails": [],
