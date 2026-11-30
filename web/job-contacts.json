@@ -1,4 +1,95 @@
 {
+"Employee Hire": {
+"emails": [
+"jobs.ecomm1@gmail.com"
+],
+"phones": [],
+"website": "https://www.employee-hire.com"
+},
+"Tata Teleservices": {
+"emails": [],
+"phones": [
+"1800 266 1800",
+"1800 410 1800",
+"1800 266 1515"
+],
+"website": "https://www.tatatelebusiness.com"
+},
+"DC Consultants": {
+"emails": [
+"hr@dcglobalworkforce.com",
+"info@dcconsultants.in"
+],
+"phones": [
+"+91 99873 87111",
+"+91 22 4123 4377"
+],
+"website": "https://dcglobalworkforce.com"
+},
+"Aarna Systems | Performance Driven Digital Marketing Agency": {
+"emails": [
+"info@aarnasystems.com"
+],
+"phones": [
+"+91 61798 21744",
+"+91 85529 41234"
+],
+"website": "https://www.aarnasystems.com"
+},
+"Bajaj Finance": {
+"emails": [],
+"phones": [
+"+91 20 6910 5935",
+"+91 96070 25035",
+"+91 20 7187 8321",
+"+91 20 7187 8060"
+],
+"website": "https://www.bajajhousingfinance.in"
+},
+"Muthoot Fincorp": {
+"emails": [],
+"phones": [
+"1800 102 1616"
+],
+"website": "https://muthootfincorp.com:443"
+},
+"IntegriChain": {
+"emails": [
+"sales@integrichain.com",
+"support@integrichain.com"
+],
+"phones": [],
+"website": "https://www.integrichain.com"
+},
+"Wipro": {
+"emails": [
+"info@wipro.com"
+],
+"phones": [
+"+91 86286 28022",
+"+91 82801 66500",
+"+91 20 4625 6700",
+"+91 20 2293 3700"
+],
+"website": "https://www.wipro.com"
+},
+"Medtronic": {
+"emails": [],
+"phones": [
+"1800 551 5544",
+"1800 929 4043"
+],
+"website": "https://www.medtronic.com"
+},
+"Abmiro": {
+"emails": [
+"info@abmiro.com"
+],
+"phones": [
+"+91 70208 25494"
+],
+"website": "https://abmiro.com"
+},
 "PadCare Labs": {
 "emails": [
 "info@padcarelabs.com",
@@ -25,39 +116,6 @@
 ],
 "website": "https://www.amuratech.com"
 },
-"Wipro": {
-"emails": [
-"info@wipro.com"
-],
-"phones": [
-"+91 86286 28022",
-"+91 82801 66500",
-"+91 20 4625 6700",
-"+91 20 2293 3700"
-],
-"website": "https://www.wipro.com"
-},
-"Bajaj Finance": {
-"emails": [],
-"phones": [
-"+91 20 6910 5935",
-"+91 96070 25035",
-"+91 20 7187 8321",
-"+91 20 7187 8060"
-],
-"website": "https://www.bajajhousingfinance.in"
-},
-"DC Consultants": {
-"emails": [
-"hr@dcglobalworkforce.com",
-"info@dcconsultants.in"
-],
-"phones": [
-"+91 99873 87111",
-"+91 22 4123 4377"
-],
-"website": "https://dcglobalworkforce.com"
-},
 "SBI Card": {
 "emails": [],
 "phones": [
@@ -73,13 +131,6 @@
 "phones": [],
 "website": "https://www.highrisesolutions.in"
 },
-"Employee Hire": {
-"emails": [
-"jobs.ecomm1@gmail.com"
-],
-"phones": [],
-"website": "https://www.employee-hire.com"
-},
 "Futurism Technologies": {
 "emails": [],
 "phones": [
@@ -87,16 +138,6 @@
 "+91 20 6712 0700"
 ],
 "website": "https://www.futurismtechnologies.com"
-},
-"Aarna Systems": {
-"emails": [
-"info@aarnasystems.com"
-],
-"phones": [
-"+91 61798 21744",
-"+91 85529 41234"
-],
-"website": "https://www.aarnasystems.com"
 },
 "Vidushi Infotech": {
 "emails": [
@@ -149,15 +190,6 @@
 "phones": [],
 "website": "https://nonstopio.com"
 },
-"Purple Corp": {
-"emails": [
-"info@purplecorp.in"
-],
-"phones": [
-"+91 92281 72966"
-],
-"website": "https://purplecorp.in"
-},
 "Monsoonfish": {
 "emails": [
 "hello@monsoonfish.com"
@@ -176,6 +208,15 @@
 "+91 70830 63378"
 ],
 "website": "https://hmadworld.com"
+},
+"Purple Corp": {
+"emails": [
+"info@purplecorp.in"
+],
+"phones": [
+"+91 92281 72966"
+],
+"website": "https://purplecorp.in"
 },
 "Sellability": {
 "emails": [
@@ -196,6 +237,13 @@
 ],
 "website": "https://artingdigital.com"
 },
+"Finnovate": {
+"emails": [
+"hello@finnovate.in"
+],
+"phones": [],
+"website": "https://www.finnovate.in"
+},
 "Cybage Software Pvt. Ltd": {
 "emails": [
 "business@cybage.com"
@@ -205,13 +253,6 @@
 "+91 20 6604 1700"
 ],
 "website": "https://www.cybage.com"
-},
-"Finnovate": {
-"emails": [
-"hello@finnovate.in"
-],
-"phones": [],
-"website": "https://www.finnovate.in"
 },
 "NVIDIA": {
 "emails": [
@@ -230,29 +271,6 @@
 "phones": [],
 "website": "https://www.pattern.com"
 },
-"Abmiro Solutions": {
-"emails": [
-"info@abmiro.com"
-],
-"phones": [
-"+91 70208 25494"
-],
-"website": "https://abmiro.com"
-},
-"wppmedia": {
-"emails": [
-"contact.thailand@groupm.com",
-"hello.groupmsweden@groupm.com",
-"marketing@wppmedia.com"
-],
-"phones": [
-"+91 96265 85800",
-"+91 20 1149 9987",
-"+91 97440 32477",
-"+91 96522 26078"
-],
-"website": "https://www.wppmedia.com"
-},
 "HM Ad-World": {
 "emails": [
 "marketing@hmadworld.com"
@@ -262,18 +280,19 @@
 ],
 "website": "https://hmadworld.com"
 },
-"Echo Booom": {
+"CrelioHealth": {
 "emails": [
-"contact@echobooom.com",
-"info@echobooom.com"
+"info@creliohealth.com"
 ],
-"phones": [
-"1800 267 4999",
-"+91 60033 68630",
-"+91 93245 81564",
-"+91 85911 94032"
+"phones": [],
+"website": "https://creliohealth.com"
+},
+"Nitrous": {
+"emails": [
+"info@nitrous.tv"
 ],
-"website": "https://echobooom.com"
+"phones": [],
+"website": "https://www.nitrous.tv"
 },
 "Ugaoo": {
 "emails": [
@@ -290,6 +309,19 @@
 ],
 "phones": [],
 "website": "https://enlyft.com"
+},
+"Echo Booom": {
+"emails": [
+"contact@echobooom.com",
+"info@echobooom.com"
+],
+"phones": [
+"1800 267 4999",
+"+91 60033 68630",
+"+91 93245 81564",
+"+91 85911 94032"
+],
+"website": "https://echobooom.com"
 },
 "Zensar Technologies": {
 "emails": [
@@ -325,36 +357,6 @@
 ],
 "website": "https://lotlinfra.com"
 },
-"Citigroup": {
-"emails": [],
-"phones": [
-"+91 75769 27164"
-],
-"website": "https://www.citigroup.com"
-},
-"eClerx": {
-"emails": [
-"info@eclerx.com"
-],
-"phones": [],
-"website": "https://eclerx.com"
-},
-"Benchmark IT Solutions India Pvt Ltd": {
-"emails": [
-"info@benchmarkit.solutions"
-],
-"phones": [
-"+91 87999 62270"
-],
-"website": "https://www.benchmarkit.solutions"
-},
-"TresVista": {
-"emails": [
-"info@tresvista.com"
-],
-"phones": [],
-"website": "https://www.tresvista.com"
-},
 "Unbore Foods Pvt. Ltd.": {
 "emails": [
 "info@unborefoods.com",
@@ -372,12 +374,15 @@
 "phones": [],
 "website": "https://www.papertrue.com"
 },
-"CrelioHealth": {
+"Leapswitch Networks Pvt Ltd": {
 "emails": [
-"info@creliohealth.com"
+"sales@leapswitch.com",
+"support@leapswitch.com"
 ],
-"phones": [],
-"website": "https://creliohealth.com"
+"phones": [
+"+91 95996 56657"
+],
+"website": "https://www.leapswitch.com"
 },
 "Fidel Softech": {
 "emails": [
@@ -387,6 +392,13 @@
 "+91 20 4900 7800"
 ],
 "website": "https://www.fidelsoftech.com"
+},
+"TresVista": {
+"emails": [
+"info@tresvista.com"
+],
+"phones": [],
+"website": "https://www.tresvista.com"
 },
 "Pericles Ventures Private Limited": {
 "emails": [
@@ -413,13 +425,6 @@
 "+91 99991 01493"
 ],
 "website": "https://www.tulipgroup.in"
-},
-"Muthoot Fincorp": {
-"emails": [],
-"phones": [
-"1800 102 1616"
-],
-"website": "https://muthootfincorp.com:443"
 },
 "Osumare": {
 "emails": [
@@ -580,23 +585,14 @@
 "phones": [],
 "website": "https://www.copods.co"
 },
-"Leapswitch Networks Pvt Ltd": {
+"Benchmarkit": {
 "emails": [
-"sales@leapswitch.com",
-"support@leapswitch.com"
+"info@benchmarkit.solutions"
 ],
 "phones": [
-"+91 95996 56657"
+"+91 87999 62270"
 ],
-"website": "https://www.leapswitch.com"
-},
-"QuinStreet": {
-"emails": [],
-"phones": [
-"+91 20 4010 4200",
-"+91 65057 87632"
-],
-"website": "https://www.quinstreet.com"
+"website": "https://www.benchmarkit.solutions"
 },
 "Druva": {
 "emails": [],
