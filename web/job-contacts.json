@@ -1,4 +1,37 @@
 {
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@bdc.is",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
+},
+"PadCare Labs": {
+"emails": [
+"info@padcarelabs.com",
+"talent@padcarelabs.com"
+],
+"phones": [
+"+91 90228 22458"
+],
+"website": "https://www.padcarelabs.com"
+},
+"CrowdStrike India Private Limited": {
+"emails": [
+"info@crowdstrike.com",
+"recruiting@crowdstrike.com"
+],
+"phones": [
+"+91 88851 28906",
+"+91 80092 50324",
+"+91 80086 53222",
+"+91 64987 17815"
+],
+"website": "https://www.crowdstrike.com"
+},
 "Employee Hire": {
 "emails": [
 "jobs.ecomm1@gmail.com"
@@ -90,16 +123,6 @@
 ],
 "website": "https://abmiro.com"
 },
-"PadCare Labs": {
-"emails": [
-"info@padcarelabs.com",
-"talent@padcarelabs.com"
-],
-"phones": [
-"+91 90228 22458"
-],
-"website": "https://www.padcarelabs.com"
-},
 "Workers Town": {
 "emails": [
 "info@workerstown.com"
@@ -190,6 +213,25 @@
 "phones": [],
 "website": "https://nonstopio.com"
 },
+"Sellability": {
+"emails": [
+"career@sellability.in",
+"connect@sellability.in"
+],
+"phones": [
+"+91 92091 95848"
+],
+"website": "https://sellability.in"
+},
+"Purple Corp": {
+"emails": [
+"info@purplecorp.in"
+],
+"phones": [
+"+91 92281 72966"
+],
+"website": "https://purplecorp.in"
+},
 "Monsoonfish": {
 "emails": [
 "hello@monsoonfish.com"
@@ -209,25 +251,6 @@
 ],
 "website": "https://hmadworld.com"
 },
-"Purple Corp": {
-"emails": [
-"info@purplecorp.in"
-],
-"phones": [
-"+91 92281 72966"
-],
-"website": "https://purplecorp.in"
-},
-"Sellability": {
-"emails": [
-"career@sellability.in",
-"connect@sellability.in"
-],
-"phones": [
-"+91 92091 95848"
-],
-"website": "https://sellability.in"
-},
 "Arting Digital": {
 "emails": [
 "info@artingdigital.com"
@@ -236,13 +259,6 @@
 "+91 84274 18828"
 ],
 "website": "https://artingdigital.com"
-},
-"Finnovate": {
-"emails": [
-"hello@finnovate.in"
-],
-"phones": [],
-"website": "https://www.finnovate.in"
 },
 "Cybage Software Pvt. Ltd": {
 "emails": [
@@ -254,15 +270,12 @@
 ],
 "website": "https://www.cybage.com"
 },
-"NVIDIA": {
+"Finnovate": {
 "emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@bdc.is",
-"sales@digitalrealty.com"
+"hello@finnovate.in"
 ],
 "phones": [],
-"website": "https://www.nvidia.com"
+"website": "https://www.finnovate.in"
 },
 "pattern": {
 "emails": [
@@ -294,6 +307,19 @@
 "phones": [],
 "website": "https://www.nitrous.tv"
 },
+"Echo Booom": {
+"emails": [
+"contact@echobooom.com",
+"info@echobooom.com"
+],
+"phones": [
+"1800 267 4999",
+"+91 60033 68630",
+"+91 93245 81564",
+"+91 85911 94032"
+],
+"website": "https://echobooom.com"
+},
 "Ugaoo": {
 "emails": [
 "support@ugaoo.com"
@@ -309,19 +335,6 @@
 ],
 "phones": [],
 "website": "https://enlyft.com"
-},
-"Echo Booom": {
-"emails": [
-"contact@echobooom.com",
-"info@echobooom.com"
-],
-"phones": [
-"1800 267 4999",
-"+91 60033 68630",
-"+91 93245 81564",
-"+91 85911 94032"
-],
-"website": "https://echobooom.com"
 },
 "Zensar Technologies": {
 "emails": [
@@ -357,6 +370,13 @@
 ],
 "website": "https://lotlinfra.com"
 },
+"PaperTrue": {
+"emails": [
+"support@papertrue.com"
+],
+"phones": [],
+"website": "https://www.papertrue.com"
+},
 "Unbore Foods Pvt. Ltd.": {
 "emails": [
 "info@unborefoods.com",
@@ -366,13 +386,6 @@
 "+91 76187 83680"
 ],
 "website": "https://www.unborefoods.com"
-},
-"PaperTrue": {
-"emails": [
-"support@papertrue.com"
-],
-"phones": [],
-"website": "https://www.papertrue.com"
 },
 "Leapswitch Networks Pvt Ltd": {
 "emails": [
@@ -456,17 +469,13 @@
 ],
 "website": "https://www.kotak.bank.in"
 },
-"Shri Educare Limited": {
+"Copods": {
 "emails": [
-"hr@shrieducare.com"
+"careers@copods.co",
+"hello@copods.co"
 ],
-"phones": [
-"+91 95551 51317",
-"+91 92171 75526",
-"+91 97113 25264",
-"+91 99586 15221"
-],
-"website": "https://shrieducare.com"
+"phones": [],
+"website": "https://www.copods.co"
 },
 "Codiastic Soft Private Limited": {
 "emails": [
@@ -576,14 +585,6 @@
 ],
 "phones": [],
 "website": "https://www.stonex.it"
-},
-"Copods": {
-"emails": [
-"careers@copods.co",
-"hello@copods.co"
-],
-"phones": [],
-"website": "https://www.copods.co"
 },
 "Benchmarkit": {
 "emails": [
