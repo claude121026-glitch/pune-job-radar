@@ -1,4 +1,12 @@
 {
+"Copods": {
+"emails": [
+"careers@copods.co",
+"hello@copods.co"
+],
+"phones": [],
+"website": "https://www.copods.co"
+},
 "NVIDIA": {
 "emails": [
 "sales@alignedenergy.com",
@@ -213,25 +221,6 @@
 "phones": [],
 "website": "https://nonstopio.com"
 },
-"Sellability": {
-"emails": [
-"career@sellability.in",
-"connect@sellability.in"
-],
-"phones": [
-"+91 92091 95848"
-],
-"website": "https://sellability.in"
-},
-"Purple Corp": {
-"emails": [
-"info@purplecorp.in"
-],
-"phones": [
-"+91 92281 72966"
-],
-"website": "https://purplecorp.in"
-},
 "Monsoonfish": {
 "emails": [
 "hello@monsoonfish.com"
@@ -250,6 +239,25 @@
 "+91 70830 63378"
 ],
 "website": "https://hmadworld.com"
+},
+"Purple Corp": {
+"emails": [
+"info@purplecorp.in"
+],
+"phones": [
+"+91 92281 72966"
+],
+"website": "https://purplecorp.in"
+},
+"Sellability": {
+"emails": [
+"career@sellability.in",
+"connect@sellability.in"
+],
+"phones": [
+"+91 92091 95848"
+],
+"website": "https://sellability.in"
 },
 "Arting Digital": {
 "emails": [
@@ -336,29 +344,13 @@
 "phones": [],
 "website": "https://enlyft.com"
 },
-"Zensar Technologies": {
+"Zensar": {
 "emails": [
 "careers@zensar.com",
 "info@zensar.com"
 ],
 "phones": [],
 "website": "https://www.zensar.com"
-},
-"Bynry": {
-"emails": [
-"contact@bynry.io"
-],
-"phones": [
-"+91 93252 51217"
-],
-"website": "https://www.bynry.com"
-},
-"TYZER TECHNOLOGIES": {
-"emails": [
-"info@tyzergroup.com"
-],
-"phones": [],
-"website": "https://tyzergroup.com"
 },
 "LOTL Infra": {
 "emails": [
@@ -370,13 +362,6 @@
 ],
 "website": "https://lotlinfra.com"
 },
-"PaperTrue": {
-"emails": [
-"support@papertrue.com"
-],
-"phones": [],
-"website": "https://www.papertrue.com"
-},
 "Unbore Foods Pvt. Ltd.": {
 "emails": [
 "info@unborefoods.com",
@@ -386,6 +371,13 @@
 "+91 76187 83680"
 ],
 "website": "https://www.unborefoods.com"
+},
+"PaperTrue": {
+"emails": [
+"support@papertrue.com"
+],
+"phones": [],
+"website": "https://www.papertrue.com"
 },
 "Leapswitch Networks Pvt Ltd": {
 "emails": [
@@ -468,14 +460,6 @@
 "1800 209 9191"
 ],
 "website": "https://www.kotak.bank.in"
-},
-"Copods": {
-"emails": [
-"careers@copods.co",
-"hello@copods.co"
-],
-"phones": [],
-"website": "https://www.copods.co"
 },
 "Codiastic Soft Private Limited": {
 "emails": [
