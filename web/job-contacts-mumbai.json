@@ -1,4 +1,155 @@
 {
+"GE HealthCare": {
+"emails": [],
+"phones": [
+"1800 437 1171",
+"1800 668 0732"
+],
+"website": "https://www.gehealthcare.com"
+},
+"communicateindia": {
+"emails": [
+"info@communicateindia.com"
+],
+"phones": [
+"+91 98198 61124"
+],
+"website": "https://www.communicateindia.com"
+},
+"SyncUp": {
+"emails": [
+"support@syncup.in"
+],
+"phones": [],
+"website": "https://www.syncup.in"
+},
+"2coms": {
+"emails": [],
+"phones": [
+"+91 80487 66688",
+"+91 81011 22022",
+"+91 91473 33168"
+],
+"website": "https://2coms.com"
+},
+"Mashreq Bank": {
+"emails": [],
+"phones": [
+"+91 97144 24444"
+],
+"website": "https://www.mashreq.com"
+},
+"CrowdStrike": {
+"emails": [
+"info@crowdstrike.com",
+"recruiting@crowdstrike.com"
+],
+"phones": [
+"+91 88851 28906",
+"+91 80092 50324",
+"+91 80086 53222",
+"+91 64987 17815"
+],
+"website": "https://www.crowdstrike.com"
+},
+"Kroll": {
+"emails": [],
+"phones": [
+"+91 80003 20833",
+"+91 80010 13633",
+"+91 80076 12318",
+"+91 20 3885 0882"
+],
+"website": "https://www.kroll.com"
+},
+"eClerx": {
+"emails": [
+"info@eclerx.com"
+],
+"phones": [],
+"website": "https://eclerx.com"
+},
+"RX Global": {
+"emails": [
+"info@rxbitec.com",
+"inquiry@reedexpo.com"
+],
+"phones": [
+"+91 66268 67299"
+],
+"website": "https://rxglobal.com"
+},
+"Neo4j": {
+"emails": [],
+"phones": [
+"+91 65685 90336",
+"+91 68275 21210"
+],
+"website": "https://neo4j.com"
+},
+"OLIVER Agency": {
+"emails": [
+"hello@oliveragency.com.au"
+],
+"phones": [],
+"website": "https://oliveragency.com.au"
+},
+"Dynatrace": {
+"emails": [
+"sales@dynatrace.com"
+],
+"phones": [],
+"website": "https://www.dynatrace.com"
+},
+"Citigroup": {
+"emails": [],
+"phones": [
+"+91 75769 27164"
+],
+"website": "https://www.citigroup.com"
+},
+"Fruitbowl Digital": {
+"emails": [
+"careers@fruitbowldigital.com",
+"hello@fruitbowldigital.com"
+],
+"phones": [
+"+91 80698 57850"
+],
+"website": "https://www.fruitbowldigital.com"
+},
+"Headsup Corporation": {
+"emails": [
+"info@headsupcorporation.com"
+],
+"phones": [],
+"website": "https://headsupcorporation.com"
+},
+"Alliance Recruitment Agency": {
+"emails": [],
+"phones": [
+"+91 89800 18741"
+],
+"website": "https://www.allianceinternational.co.in"
+},
+"SEED Global Education": {
+"emails": [
+"info@seedglobaleducation.com"
+],
+"phones": [
+"+91 85916 24998"
+],
+"website": "https://seedglobaleducation.com"
+},
+"Talent Zone Consultant": {
+"emails": [
+"info@talentzoneconsultant.com"
+],
+"phones": [
+"+91 78928 03570"
+],
+"website": "https://www.talentzoneconsultant.com"
+},
 "Aditi Tracking": {
 "emails": [
 "info@adititracking.com"
@@ -63,6 +214,13 @@
 ],
 "website": "https://axismyindia.org"
 },
+"Dhan (Raise)": {
+"emails": [],
+"phones": [
+"+91 86557 40961"
+],
+"website": "https://dhan.co"
+},
 "Elchemy": {
 "emails": [
 "hr@elchemy.com"
@@ -70,12 +228,12 @@
 "phones": [],
 "website": "https://elchemy.com"
 },
-"Dhan (Raise)": {
+"Axis Bank": {
 "emails": [],
 "phones": [
-"+91 86557 40961"
+"+91 70361 65000"
 ],
-"website": "https://dhan.co"
+"website": "https://www.axis.bank.in"
 },
 "IIDE": {
 "emails": [],
@@ -86,13 +244,6 @@
 "+91 70457 84741"
 ],
 "website": "https://iide.co"
-},
-"Axis Bank": {
-"emails": [],
-"phones": [
-"+91 70361 65000"
-],
-"website": "https://www.axis.bank.in"
 },
 "Jiostar": {
 "emails": [
@@ -183,22 +334,6 @@
 ],
 "website": "https://echobooom.com"
 },
-"SyncUp": {
-"emails": [
-"support@syncup.in"
-],
-"phones": [],
-"website": "https://www.syncup.in"
-},
-"communicateindia": {
-"emails": [
-"info@communicateindia.com"
-],
-"phones": [
-"+91 98198 61124"
-],
-"website": "https://www.communicateindia.com"
-},
 "Legrand": {
 "emails": [
 "hello.ocl@ocl.com",
@@ -236,16 +371,6 @@
 "1800 474 2737"
 ],
 "website": "https://www.blackrock.com"
-},
-"Fruitbowl Digital": {
-"emails": [
-"careers@fruitbowldigital.com",
-"hello@fruitbowldigital.com"
-],
-"phones": [
-"+91 80698 57850"
-],
-"website": "https://www.fruitbowldigital.com"
 },
 "Kuku FM": {
 "emails": [
@@ -331,76 +456,6 @@
 ],
 "website": "https://anther.co.in"
 },
-"Salesforce": {
-"emails": [],
-"phones": [
-"1800 664 9073"
-],
-"website": "https://www.salesforce.com"
-},
-"HSBC": {
-"emails": [],
-"phones": [
-"+91 20 7991 8888"
-],
-"website": "https://www.hsbc.com"
-},
-"Signode": {
-"emails": [],
-"phones": [
-"1800 323 2464",
-"1800 527 1499"
-],
-"website": "https://www.signode.com"
-},
-"Suncorp Solutions": {
-"emails": [],
-"phones": [
-"+91 93231 25404"
-],
-"website": "https://www.suncorpsolutions.in"
-},
-"Blue Ocean Corporation India PVT LTD": {
-"emails": [
-"info@blueoceanacademyegypt.com",
-"info@blueoceancorporation.com",
-"info@blueoceancorporation.in",
-"info@blueoceancorporation.uk"
-],
-"phones": [
-"+91 20 3411 7234",
-"+91 91112 09151",
-"+91 20 4932 6692"
-],
-"website": "https://blueoceancorporation.com"
-},
-"Talental Consultings": {
-"emails": [
-"info@talentalconsultings.in"
-],
-"phones": [
-"+91 86858 32859"
-],
-"website": "https://talentalconsultings.com"
-},
-"CliqHR Recruitment Services": {
-"emails": [
-"careers@cliqhr.co.in",
-"careers@cliqhr.com",
-"inquiry@cliqhr.com"
-],
-"phones": [
-"+91 80569 69674"
-],
-"website": "https://www.cliqhr.com"
-},
-"eClerx": {
-"emails": [
-"info@eclerx.com"
-],
-"phones": [],
-"website": "https://eclerx.com"
-},
 "Sattva Consulting": {
 "emails": [
 "careers@sattva.co.in"
@@ -414,20 +469,6 @@
 ],
 "phones": [],
 "website": "https://groupbayport.com"
-},
-"Talent Vision Services": {
-"emails": [],
-"phones": [
-"+91 97112 15991"
-],
-"website": "https://talentvisionservices.com"
-},
-"Citigroup": {
-"emails": [],
-"phones": [
-"+91 75769 27164"
-],
-"website": "https://www.citigroup.com"
 },
 "Axium Global": {
 "emails": [
@@ -445,43 +486,16 @@
 "phones": [],
 "website": "https://www.stayvista.com"
 },
-"Trigent Software Private Limited": {
+"CliqHR Recruitment Services": {
 "emails": [
-"hr@trigent.com",
-"info@trigent.com",
-"sales@trigent.com"
+"careers@cliqhr.co.in",
+"careers@cliqhr.com",
+"inquiry@cliqhr.com"
 ],
 "phones": [
-"+91 80222 63000",
-"+91 80221 57000"
+"+91 80569 69674"
 ],
-"website": "https://trigent.com"
-},
-"Kroll": {
-"emails": [],
-"phones": [
-"+91 80003 20833",
-"+91 80010 13633",
-"+91 80076 12318",
-"+91 20 3885 0882"
-],
-"website": "https://www.kroll.com"
-},
-"Russell Investments": {
-"emails": [],
-"phones": [
-"1800 426 7969",
-"1800 787 7354"
-],
-"website": "https://russellinvestments.com"
-},
-"GE HealthCare": {
-"emails": [],
-"phones": [
-"1800 437 1171",
-"1800 668 0732"
-],
-"website": "https://www.gehealthcare.com"
+"website": "https://www.cliqhr.com"
 },
 "Arting Digital": {
 "emails": [
@@ -520,22 +534,12 @@
 ],
 "website": "https://www.capesindia.com"
 },
-"Expertrons": {
-"emails": [
-"support@expertrons.com"
-],
-"phones": [
-"+91 72087 60080"
-],
-"website": "https://www.expertrons.com"
-},
-"Zscaler": {
+"Suncorp Solutions": {
 "emails": [],
 "phones": [
-"+91 72040 52718",
-"+91 70872 16963"
+"+91 93231 25404"
 ],
-"website": "https://www.zscaler.com:443"
+"website": "https://www.suncorpsolutions.in"
 },
 "Modicle Studios": {
 "emails": [
@@ -546,55 +550,6 @@
 "+91 98675 91630"
 ],
 "website": "https://modiclestudios.com"
-},
-"Skechers": {
-"emails": [],
-"phones": [
-"+91 87449 89691",
-"+91 61223 30417",
-"+91 99996 04703",
-"+91 61222 70823"
-],
-"website": "https://www.skechers.in"
-},
-"Productsup": {
-"emails": [
-"hello@productsup.com"
-],
-"phones": [],
-"website": "https://www.productsup.com"
-},
-"Medtronic": {
-"emails": [],
-"phones": [
-"1800 551 5544",
-"1800 929 4043"
-],
-"website": "https://www.medtronic.com"
-},
-"Hinduja Hospital": {
-"emails": [],
-"phones": [
-"+91 22 6766 8181",
-"+91 22 4510 8181",
-"+91 22 2445 2575",
-"+91 98208 85000"
-],
-"website": "https://www.hindujahospital.com"
-},
-"HelloKindred": {
-"emails": [],
-"phones": [
-"+91 95600 01527"
-],
-"website": "https://hellokindred.com"
-},
-"NR Consulting": {
-"emails": [
-"info@nrconsulting.com"
-],
-"phones": [],
-"website": "https://nrconsulting.com"
 },
 "Motilal Oswal Financial Services Ltd": {
 "emails": [],
@@ -643,6 +598,14 @@
 ],
 "website": "https://gujaratstarawards.com"
 },
+"Zscaler": {
+"emails": [],
+"phones": [
+"+91 72040 52718",
+"+91 70872 16963"
+],
+"website": "https://www.zscaler.com:443"
+},
 "Awdiz": {
 "emails": [
 "contact@awdiz.in"
@@ -671,6 +634,15 @@
 "+91 99671 54869"
 ],
 "website": "https://purpleflicks.com"
+},
+"Unifynd Labs (U.LABS)": {
+"emails": [
+"hello@unifyndlabs.com"
+],
+"phones": [
+"+91 22 6741 1191"
+],
+"website": "https://www.unifyndlabs.com"
 },
 "Crizzen": {
 "emails": [
@@ -723,6 +695,16 @@
 "phones": [],
 "website": "https://www.kertenhospitality.com"
 },
+"Leapswitch Networks Pvt Ltd": {
+"emails": [
+"sales@leapswitch.com",
+"support@leapswitch.com"
+],
+"phones": [
+"+91 95996 56657"
+],
+"website": "https://www.leapswitch.com"
+},
 "Simit Bhagat Studios": {
 "emails": [
 "hello@simitbhagatstudios.com"
@@ -736,24 +718,6 @@
 ],
 "phones": [],
 "website": "https://www.havas.com"
-},
-"Acetech Ecommerce Limited": {
-"emails": [
-"info@acetechcommerce.com",
-"info@acetechecommerce.com"
-],
-"phones": [
-"+91 70662 63636",
-"+91 84849 93426"
-],
-"website": "https://acetechecommerce.com"
-},
-"PRAGMATIKE": {
-"emails": [
-"info@techinnovations.com"
-],
-"phones": [],
-"website": "https://www.pragmatike.com"
 },
 "Viewpoint Public Relations": {
 "emails": [
@@ -779,6 +743,24 @@
 "+91 89768 18567"
 ],
 "website": "https://redragaa.com"
+},
+"Acetech Ecommerce Limited": {
+"emails": [
+"info@acetechcommerce.com",
+"info@acetechecommerce.com"
+],
+"phones": [
+"+91 70662 63636",
+"+91 84849 93426"
+],
+"website": "https://acetechecommerce.com"
+},
+"PRAGMATIKE": {
+"emails": [
+"info@techinnovations.com"
+],
+"phones": [],
+"website": "https://www.pragmatike.com"
 },
 "Filmymantra": {
 "emails": [
@@ -854,29 +836,11 @@
 ],
 "website": "https://nabhyaayurveda.com"
 },
-"Unifynd Labs (U.LABS)": {
-"emails": [
-"hello@unifyndlabs.com"
-],
-"phones": [
-"+91 22 6741 1191"
-],
-"website": "https://www.unifyndlabs.com"
-},
 "Merakie Experiential Solutions": {
 "emails": [],
 "phones": [
 "+91 98198 26698"
 ],
 "website": "https://merakie.in"
-},
-"Triangular Dots": {
-"emails": [
-"contact@triangulardots.com"
-],
-"phones": [
-"+91 98923 23460"
-],
-"website": "https://www.triangulardots.com"
 }
 }
