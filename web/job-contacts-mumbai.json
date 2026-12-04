@@ -1,13 +1,23 @@
 {
-"Hdb Financial Services": {
+"Kotak Mahindra Bank": {
 "emails": [],
 "phones": [
-"+91 80698 56108",
-"+91 22 4911 6300",
-"+91 80109 21485",
-"+91 70072 56603"
+"1800 209 0000",
+"+91 22 6204 2001",
+"1800 209 8800",
+"1800 266 4545"
 ],
-"website": "https://www.hdbfs.com"
+"website": "https://www.kotak.bank.in"
+},
+"Hudson Manpower": {
+"emails": [
+"hr@hudsonmanpower.com",
+"info@hudsonmanpower.com"
+],
+"phones": [
+"+91 80874 51874"
+],
+"website": "https://hudsonmanpower.com"
 },
 "Fruitbowl Digital": {
 "emails": [
@@ -19,12 +29,105 @@
 ],
 "website": "https://www.fruitbowldigital.com"
 },
-"Dhan (Raise)": {
+"SyncUp": {
+"emails": [
+"support@syncup.in"
+],
+"phones": [],
+"website": "https://www.syncup.in"
+},
+"Crest Ventures Ltd": {
+"emails": [
+"contact@mitconcredentia.in"
+],
+"phones": [
+"+91 22 4334 7000",
+"+91 89769 69869",
+"+91 22 4918 6270",
+"+91 98334 20217"
+],
+"website": "https://www.crest.in"
+},
+"WPP Media": {
+"emails": [
+"contact.thailand@groupm.com",
+"hello.groupmsweden@groupm.com",
+"marketing@wppmedia.com"
+],
+"phones": [
+"+91 96265 85800",
+"+91 20 1149 9987",
+"+91 97440 32477",
+"+91 96522 26078"
+],
+"website": "https://www.wppmedia.com"
+},
+"Right Advisors": {
+"emails": [
+"info@rightadvisors.com",
+"jobs@rightadvisors.com",
+"support@rightadvisors.com"
+],
+"phones": [
+"+91 74283 70081",
+"+91 92893 77280"
+],
+"website": "https://rightadvisors.com"
+},
+"r3 Consultant": {
 "emails": [],
 "phones": [
-"+91 86557 40961"
+"+91 95799 96349",
+"+91 98509 81051"
 ],
-"website": "https://dhan.co"
+"website": "https://r3consultant.com"
+},
+"IIDE": {
+"emails": [],
+"phones": [
+"+91 96199 58615",
+"+91 81083 08300",
+"+91 99673 44387",
+"+91 70457 84741"
+],
+"website": "https://iide.co"
+},
+"Axium Global": {
+"emails": [
+"info@axiumglobal.com"
+],
+"phones": [
+"+91 73036 56657"
+],
+"website": "https://www.axiumglobal.com"
+},
+"Aditi Tracking": {
+"emails": [
+"info@adititracking.com"
+],
+"phones": [
+"+91 96373 96373"
+],
+"website": "https://www.adititracking.com"
+},
+"Team Pumpkin": {
+"emails": [
+"hr@teampumpkin.com"
+],
+"phones": [
+"+91 22 4149 8285",
+"+91 86866 64066"
+],
+"website": "https://teampumpkin.com"
+},
+"CyberFrat": {
+"emails": [
+"info@cyberfrat.com"
+],
+"phones": [
+"+91 89270 02700"
+],
+"website": "https://cyberfrat.com"
 },
 "Alliance Recruitment Agency": {
 "emails": [],
@@ -33,23 +136,22 @@
 ],
 "website": "https://www.allianceinternational.co.in"
 },
-"SEED Global Education": {
-"emails": [
-"info@seedglobaleducation.com"
-],
+"Dhan (Raise)": {
+"emails": [],
 "phones": [
-"+91 85916 24998"
+"+91 86557 40961"
 ],
-"website": "https://seedglobaleducation.com"
+"website": "https://dhan.co"
 },
-"Talent Zone Consultant": {
-"emails": [
-"info@talentzoneconsultant.com"
-],
+"Hdb Financial Services": {
+"emails": [],
 "phones": [
-"+91 78928 03570"
+"+91 80698 56108",
+"+91 22 4911 6300",
+"+91 80109 21485",
+"+91 70072 56603"
 ],
-"website": "https://www.talentzoneconsultant.com"
+"website": "https://www.hdbfs.com"
 },
 "GE HealthCare": {
 "emails": [],
@@ -68,13 +170,6 @@
 ],
 "website": "https://www.communicateindia.com"
 },
-"SyncUp": {
-"emails": [
-"support@syncup.in"
-],
-"phones": [],
-"website": "https://www.syncup.in"
-},
 "2coms": {
 "emails": [],
 "phones": [
@@ -90,6 +185,24 @@
 "+91 97144 24444"
 ],
 "website": "https://www.mashreq.com"
+},
+"SEED Global Education": {
+"emails": [
+"info@seedglobaleducation.com"
+],
+"phones": [
+"+91 85916 24998"
+],
+"website": "https://seedglobaleducation.com"
+},
+"Talent Zone Consultant": {
+"emails": [
+"info@talentzoneconsultant.com"
+],
+"phones": [
+"+91 78928 03570"
+],
+"website": "https://www.talentzoneconsultant.com"
 },
 "CrowdStrike": {
 "emails": [
@@ -167,15 +280,6 @@
 "phones": [],
 "website": "https://headsupcorporation.com"
 },
-"Aditi Tracking": {
-"emails": [
-"info@adititracking.com"
-],
-"phones": [
-"+91 96373 96373"
-],
-"website": "https://www.adititracking.com"
-},
 "Content Whale": {
 "emails": [
 "business@content-whale.com"
@@ -213,29 +317,19 @@
 ],
 "website": "https://axismyindia.org"
 },
-"Elchemy": {
-"emails": [
-"hr@elchemy.com"
-],
-"phones": [],
-"website": "https://elchemy.com"
-},
-"IIDE": {
-"emails": [],
-"phones": [
-"+91 96199 58615",
-"+91 81083 08300",
-"+91 99673 44387",
-"+91 70457 84741"
-],
-"website": "https://iide.co"
-},
 "Axis Bank": {
 "emails": [],
 "phones": [
 "+91 70361 65000"
 ],
 "website": "https://www.axis.bank.in"
+},
+"Elchemy": {
+"emails": [
+"hr@elchemy.com"
+],
+"phones": [],
+"website": "https://elchemy.com"
 },
 "Prime Star Hr": {
 "emails": [],
@@ -256,16 +350,6 @@
 ],
 "website": "https://www.jiostar.com"
 },
-"NVIDIA": {
-"emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@bdc.is",
-"sales@digitalrealty.com"
-],
-"phones": [],
-"website": "https://www.nvidia.com"
-},
 "Growisto": {
 "emails": [],
 "phones": [
@@ -283,16 +367,6 @@
 ],
 "website": "https://tripjack.com:443"
 },
-"Hudson Manpower": {
-"emails": [
-"hr@hudsonmanpower.com",
-"info@hudsonmanpower.com"
-],
-"phones": [
-"+91 80874 51874"
-],
-"website": "https://hudsonmanpower.com"
-},
 "Caresmith India": {
 "emails": [
 "support@caresmith.com"
@@ -308,6 +382,16 @@
 "+91 70455 19999"
 ],
 "website": "https://drdento.com"
+},
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@bdc.is",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
 },
 "Bright Future": {
 "emails": [
@@ -334,44 +418,6 @@
 ],
 "website": "https://echobooom.com"
 },
-"Legrand": {
-"emails": [
-"hello.ocl@ocl.com",
-"info@focalpointlights.com",
-"info@kenall.com",
-"info@starlinepower.com"
-],
-"phones": [
-"+91 87729 53472",
-"+91 77324 79494",
-"1800 433 6745",
-"1800 934 5432"
-],
-"website": "https://www.legrand.us"
-},
-"Pilgrim": {
-"emails": [],
-"phones": [
-"+91 74000 97974"
-],
-"website": "https://discoverpilgrim.com"
-},
-"Sm Networks Ltd": {
-"emails": [
-"sales@smnetworks.co.in"
-],
-"phones": [],
-"website": "https://smnetworks.co.in"
-},
-"BlackRock": {
-"emails": [],
-"phones": [
-"1800 441 7762",
-"1800 882 0052",
-"1800 474 2737"
-],
-"website": "https://www.blackrock.com"
-},
 "Kuku FM": {
 "emails": [
 "support@kukufm.com"
@@ -380,90 +426,6 @@
 "+91 79491 07812"
 ],
 "website": "https://kukufm.com"
-},
-"DC Consultants": {
-"emails": [
-"hr@dcglobalworkforce.com",
-"info@dcconsultants.in"
-],
-"phones": [
-"+91 99873 87111",
-"+91 22 4123 4377"
-],
-"website": "https://dcglobalworkforce.com"
-},
-"Ketto": {
-"emails": [
-"info@ketto.org"
-],
-"phones": [
-"+91 22 3357 8152",
-"+91 99300 88522"
-],
-"website": "https://www.ketto.org"
-},
-"Mantras2Success": {
-"emails": [],
-"phones": [
-"+91 93139 26687"
-],
-"website": "https://www.mantras2success.com"
-},
-"Pplanet HR Services": {
-"emails": [
-"info@pplanethr.com"
-],
-"phones": [],
-"website": "https://pplanethr.com"
-},
-"Onsitego": {
-"emails": [
-"enquiry@onsite.co.in",
-"hr@onsite.co.in",
-"talent@onsite.co.in"
-],
-"phones": [],
-"website": "https://onsitego.com"
-},
-"Mitr HR Private Limited": {
-"emails": [
-"contact@mitrhr.com"
-],
-"phones": [
-"+91 98184 34567"
-],
-"website": "https://www.mitrhr.com"
-},
-"Anther Human Resource Solutions": {
-"emails": [],
-"phones": [
-"+91 22 7963 8662",
-"+91 98193 43454"
-],
-"website": "https://anther.co.in"
-},
-"Sattva Consulting": {
-"emails": [
-"careers@sattva.co.in"
-],
-"phones": [],
-"website": "https://www.sattva.co.in"
-},
-"Group Bayport": {
-"emails": [
-"info@groupbayport.com"
-],
-"phones": [],
-"website": "https://groupbayport.com"
-},
-"Axium Global": {
-"emails": [
-"info@axiumglobal.com"
-],
-"phones": [
-"+91 73036 56657"
-],
-"website": "https://www.axiumglobal.com"
 },
 "StayVista": {
 "emails": [
@@ -520,6 +482,14 @@
 ],
 "website": "https://www.capesindia.com"
 },
+"Zscaler": {
+"emails": [],
+"phones": [
+"+91 72040 52718",
+"+91 70872 16963"
+],
+"website": "https://www.zscaler.com:443"
+},
 "Suncorp Solutions": {
 "emails": [],
 "phones": [
@@ -565,15 +535,6 @@
 ],
 "website": "https://www.bluesncoppers.com"
 },
-"7 SIGMA EXPERIENCES PVT LTD": {
-"emails": [
-"info@7sigmaexperiences.com"
-],
-"phones": [
-"+91 22 4002 6944"
-],
-"website": "https://7sigmaexperiences.com"
-},
 "Daily Shipping Times": {
 "emails": [],
 "phones": [
@@ -583,14 +544,6 @@
 "+91 88793 72343"
 ],
 "website": "https://gujaratstarawards.com"
-},
-"Zscaler": {
-"emails": [],
-"phones": [
-"+91 72040 52718",
-"+91 70872 16963"
-],
-"website": "https://www.zscaler.com:443"
 },
 "Awdiz": {
 "emails": [
@@ -612,14 +565,14 @@
 ],
 "website": "https://prudenttec.com"
 },
-"Velocity Consultancy": {
+"Unifynd Labs (U.LABS)": {
 "emails": [
-"info@velocityconsultancy.com"
+"hello@unifyndlabs.com"
 ],
 "phones": [
-"+91 93215 92734"
+"+91 22 6741 1191"
 ],
-"website": "https://www.velocityconsultancy.com"
+"website": "https://www.unifyndlabs.com"
 },
 "Crizzen": {
 "emails": [
@@ -640,6 +593,15 @@
 ],
 "website": "https://www.easemyexpo.com"
 },
+"Velocity Consultancy": {
+"emails": [
+"info@velocityconsultancy.com"
+],
+"phones": [
+"+91 93215 92734"
+],
+"website": "https://www.velocityconsultancy.com"
+},
 "TeamNest": {
 "emails": [
 "sales@teamnest.com"
@@ -656,67 +618,6 @@
 "phones": [],
 "website": "https://www.finnovate.in"
 },
-"Kerten Hospitality": {
-"emails": [
-"info@kertenhospitality.com"
-],
-"phones": [],
-"website": "https://www.kertenhospitality.com"
-},
-"WPP Media": {
-"emails": [
-"contact.thailand@groupm.com",
-"hello.groupmsweden@groupm.com",
-"marketing@wppmedia.com"
-],
-"phones": [
-"+91 96265 85800",
-"+91 20 1149 9987",
-"+91 97440 32477",
-"+91 96522 26078"
-],
-"website": "https://www.wppmedia.com"
-},
-"Simit Bhagat Studios": {
-"emails": [
-"hello@simitbhagatstudios.com"
-],
-"phones": [],
-"website": "https://simitbhagatstudios.com"
-},
-"Leapswitch Networks Pvt Ltd": {
-"emails": [
-"sales@leapswitch.com",
-"support@leapswitch.com"
-],
-"phones": [
-"+91 95996 56657"
-],
-"website": "https://www.leapswitch.com"
-},
-"Havas": {
-"emails": [
-"connect@havas.com"
-],
-"phones": [],
-"website": "https://www.havas.com"
-},
-"Viewpoint Public Relations": {
-"emails": [
-"hello@inuvikhub.com"
-],
-"phones": [
-"+91 22 6501 0895"
-],
-"website": "https://viewpointpublicrelations.com"
-},
-"TimesPro": {
-"emails": [],
-"phones": [
-"1800 120 2020"
-],
-"website": "https://timespro.com"
-},
 "BookEventz": {
 "emails": [],
 "phones": [
@@ -732,42 +633,6 @@
 "+91 89768 18567"
 ],
 "website": "https://redragaa.com"
-},
-"Purple Flicks": {
-"emails": [
-"info@purpleflicks.com"
-],
-"phones": [
-"+91 99671 54869"
-],
-"website": "https://purpleflicks.com"
-},
-"Unifynd Labs (U.LABS)": {
-"emails": [
-"hello@unifyndlabs.com"
-],
-"phones": [
-"+91 22 6741 1191"
-],
-"website": "https://www.unifyndlabs.com"
-},
-"Acetech Ecommerce Limited": {
-"emails": [
-"info@acetechcommerce.com",
-"info@acetechecommerce.com"
-],
-"phones": [
-"+91 70662 63636",
-"+91 84849 93426"
-],
-"website": "https://acetechecommerce.com"
-},
-"PRAGMATIKE": {
-"emails": [
-"info@techinnovations.com"
-],
-"phones": [],
-"website": "https://www.pragmatike.com"
 },
 "Filmymantra": {
 "emails": [
@@ -801,12 +666,86 @@
 ],
 "website": "https://dentathome.com"
 },
+"Havas": {
+"emails": [
+"connect@havas.com"
+],
+"phones": [],
+"website": "https://www.havas.com"
+},
 "Proximity Works": {
 "emails": [
 "hello@proximity.tech"
 ],
 "phones": [],
 "website": "https://proximity.tech"
+},
+"Leapswitch Networks Pvt Ltd": {
+"emails": [
+"sales@leapswitch.com",
+"support@leapswitch.com"
+],
+"phones": [
+"+91 95996 56657"
+],
+"website": "https://www.leapswitch.com"
+},
+"Simit Bhagat Studios": {
+"emails": [
+"hello@simitbhagatstudios.com"
+],
+"phones": [],
+"website": "https://simitbhagatstudios.com"
+},
+"Viewpoint Public Relations": {
+"emails": [
+"hello@inuvikhub.com"
+],
+"phones": [
+"+91 22 6501 0895"
+],
+"website": "https://viewpointpublicrelations.com"
+},
+"Kerten Hospitality": {
+"emails": [
+"info@kertenhospitality.com"
+],
+"phones": [],
+"website": "https://www.kertenhospitality.com"
+},
+"TimesPro": {
+"emails": [],
+"phones": [
+"1800 120 2020"
+],
+"website": "https://timespro.com"
+},
+"Purple Flicks": {
+"emails": [
+"info@purpleflicks.com"
+],
+"phones": [
+"+91 99671 54869"
+],
+"website": "https://purpleflicks.com"
+},
+"Acetech Ecommerce Limited": {
+"emails": [
+"info@acetechcommerce.com",
+"info@acetechecommerce.com"
+],
+"phones": [
+"+91 70662 63636",
+"+91 84849 93426"
+],
+"website": "https://acetechecommerce.com"
+},
+"PRAGMATIKE": {
+"emails": [
+"info@techinnovations.com"
+],
+"phones": [],
+"website": "https://www.pragmatike.com"
 },
 "SD Scents": {
 "emails": [

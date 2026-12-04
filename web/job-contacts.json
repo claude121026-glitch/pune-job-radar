@@ -1,13 +1,104 @@
 {
-"NVIDIA": {
+"Kotak Mahindra Bank": {
+"emails": [],
+"phones": [
+"1800 209 0000",
+"1800 209 8800",
+"1800 266 4545",
+"1800 209 9191"
+],
+"website": "https://www.kotak.bank.in"
+},
+"SBI Card": {
+"emails": [],
+"phones": [
+"+91 80393 56050",
+"1800 180 1290"
+],
+"website": "https://www.sbicard.com"
+},
+"Energy Exemplar": {
 "emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@bdc.is",
-"sales@digitalrealty.com"
+"support@energyexemplar.com"
 ],
 "phones": [],
-"website": "https://www.nvidia.com"
+"website": "https://www.energyexemplar.com"
+},
+"Tata Teleservices": {
+"emails": [],
+"phones": [
+"1800 266 1800",
+"1800 410 1800",
+"1800 266 1515"
+],
+"website": "https://www.tatatelebusiness.com"
+},
+"Prometteur Solutions": {
+"emails": [
+"sales@prometteursolutions.com"
+],
+"phones": [
+"+91 80875 55678",
+"+91 64696 93055",
+"+91 84888 40799"
+],
+"website": "https://prometteursolutions.com"
+},
+"Gsource Technologies": {
+"emails": [
+"info@gsourcedata.com"
+],
+"phones": [
+"+91 20 6744 4000"
+],
+"website": "https://www.gsourcedata.com"
+},
+"CrowdStrike India Private Limited": {
+"emails": [
+"info@crowdstrike.com",
+"recruiting@crowdstrike.com"
+],
+"phones": [
+"+91 88851 28906",
+"+91 80092 50324",
+"+91 80086 53222",
+"+91 64987 17815"
+],
+"website": "https://www.crowdstrike.com"
+},
+"Coditude": {
+"emails": [
+"info@coditude.com"
+],
+"phones": [],
+"website": "https://www.coditude.com"
+},
+"Ncircletech": {
+"emails": [
+"info@ncircletech.com"
+],
+"phones": [
+"+91 20 6694 1900"
+],
+"website": "https://ncircletech.com"
+},
+"BASF": {
+"emails": [],
+"phones": [
+"1800 962 7831",
+"1800 443 6460",
+"1800 825 3000",
+"1800 426 8696"
+],
+"website": "https://www.basf.com"
+},
+"Zensar": {
+"emails": [
+"careers@zensar.com",
+"info@zensar.com"
+],
+"phones": [],
+"website": "https://www.zensar.com"
 },
 "Echo Booom": {
 "emails": [
@@ -29,16 +120,6 @@
 "phones": [],
 "website": "https://workerstown.com"
 },
-"Bajaj Finance": {
-"emails": [],
-"phones": [
-"+91 20 6910 5935",
-"+91 96070 25035",
-"+91 20 7187 8321",
-"+91 20 7187 8060"
-],
-"website": "https://www.bajajhousingfinance.in"
-},
 "Birlasoft": {
 "emails": [],
 "phones": [
@@ -49,6 +130,26 @@
 ],
 "website": "https://www.birlasoft.com"
 },
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@bdc.is",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
+},
+"Bajaj Finance": {
+"emails": [],
+"phones": [
+"+91 20 6910 5935",
+"+91 96070 25035",
+"+91 20 7187 8321",
+"+91 20 7187 8060"
+],
+"website": "https://www.bajajhousingfinance.in"
+},
 "Zscaler": {
 "emails": [],
 "phones": [
@@ -56,6 +157,34 @@
 "+91 70872 16963"
 ],
 "website": "https://www.zscaler.com:443"
+},
+"ZMTechnologies": {
+"emails": [
+"sales@zmtechnologies.com"
+],
+"phones": [
+"+91 70660 28888"
+],
+"website": "https://zmtechnologies.com"
+},
+"Aarna Systems": {
+"emails": [
+"info@aarnasystems.com"
+],
+"phones": [
+"+91 61798 21744",
+"+91 85529 41234"
+],
+"website": "https://www.aarnasystems.com"
+},
+"Exemplar Global Resources": {
+"emails": [
+"info@exemplar.co.in"
+],
+"phones": [
+"+91 79865 73918"
+],
+"website": "https://exemplar.co.in"
 },
 "UniAthena": {
 "emails": [],
@@ -89,15 +218,12 @@
 ],
 "website": "https://www.phoenix.gov"
 },
-"ABS InfoTech Pvt. Ltd.": {
+"CrelioHealth": {
 "emails": [
-"info@absinfotech.co.in"
+"info@creliohealth.com"
 ],
-"phones": [
-"+91 91302 49995",
-"+91 97303 29207"
-],
-"website": "https://absinfotech.co.in"
+"phones": [],
+"website": "https://creliohealth.com"
 },
 "Tulip Group": {
 "emails": [
@@ -118,34 +244,15 @@
 ],
 "website": "https://www.lodhagroup.com"
 },
-"CrowdStrike": {
+"ABS InfoTech Pvt. Ltd.": {
 "emails": [
-"info@crowdstrike.com",
-"recruiting@crowdstrike.com"
+"info@absinfotech.co.in"
 ],
 "phones": [
-"+91 88851 28906",
-"+91 80092 50324",
-"+91 80086 53222",
-"+91 64987 17815"
+"+91 91302 49995",
+"+91 97303 29207"
 ],
-"website": "https://www.crowdstrike.com"
-},
-"CrelioHealth": {
-"emails": [
-"info@creliohealth.com"
-],
-"phones": [],
-"website": "https://creliohealth.com"
-},
-"ZMTechnologies": {
-"emails": [
-"sales@zmtechnologies.com"
-],
-"phones": [
-"+91 70660 28888"
-],
-"website": "https://zmtechnologies.com"
+"website": "https://absinfotech.co.in"
 },
 "Johnson Controls": {
 "emails": [
@@ -159,32 +266,6 @@
 ],
 "website": "https://www.johnsoncontrols.com"
 },
-"Aarna Systems": {
-"emails": [
-"info@aarnasystems.com"
-],
-"phones": [
-"+91 61798 21744",
-"+91 85529 41234"
-],
-"website": "https://www.aarnasystems.com"
-},
-"Exemplar Global Resources": {
-"emails": [
-"info@exemplar.co.in"
-],
-"phones": [
-"+91 79865 73918"
-],
-"website": "https://exemplar.co.in"
-},
-"Energy Exemplar": {
-"emails": [
-"support@energyexemplar.com"
-],
-"phones": [],
-"website": "https://www.energyexemplar.com"
-},
 "Arting Digital": {
 "emails": [
 "info@artingdigital.com"
@@ -193,13 +274,6 @@
 "+91 84274 18828"
 ],
 "website": "https://artingdigital.com"
-},
-"ProcDNA": {
-"emails": [
-"info@procdna.com"
-],
-"phones": [],
-"website": "https://www.procdna.com"
 },
 "Sistema.bio": {
 "emails": [
@@ -211,6 +285,13 @@
 "+91 96076 06660"
 ],
 "website": "https://sistema.bio"
+},
+"ProcDNA": {
+"emails": [
+"info@procdna.com"
+],
+"phones": [],
+"website": "https://www.procdna.com"
 },
 "TresVista": {
 "emails": [
@@ -230,14 +311,17 @@
 ],
 "website": "https://payatu.ai"
 },
-"Gsource Technologies": {
+"Wipro": {
 "emails": [
-"info@gsourcedata.com"
+"info@wipro.com"
 ],
 "phones": [
-"+91 20 6744 4000"
+"+91 86286 28022",
+"+91 82801 66500",
+"+91 20 4625 6700",
+"+91 20 2293 3700"
 ],
-"website": "https://www.gsourcedata.com"
+"website": "https://www.wipro.com"
 },
 "Amura Marketing Technologies": {
 "emails": [
@@ -256,18 +340,6 @@
 "+91 20 4900 7800"
 ],
 "website": "https://www.fidelsoftech.com"
-},
-"Wipro": {
-"emails": [
-"info@wipro.com"
-],
-"phones": [
-"+91 86286 28022",
-"+91 82801 66500",
-"+91 20 4625 6700",
-"+91 20 2293 3700"
-],
-"website": "https://www.wipro.com"
 },
 "PadCare Labs": {
 "emails": [
@@ -312,6 +384,13 @@
 ],
 "website": "https://www.bynry.com"
 },
+"Muthoot Fincorp": {
+"emails": [],
+"phones": [
+"1800 102 1616"
+],
+"website": "https://muthootfincorp.com:443"
+},
 "Vidushi Infotech": {
 "emails": [
 "info@vidushiinfotech.com"
@@ -331,13 +410,6 @@
 "+91 94809 48290"
 ],
 "website": "https://www.kirloskaroilengines.com"
-},
-"Muthoot Fincorp": {
-"emails": [],
-"phones": [
-"1800 102 1616"
-],
-"website": "https://muthootfincorp.com:443"
 },
 "Xoriant": {
 "emails": [
@@ -372,16 +444,6 @@
 "phones": [],
 "website": "https://nice-services.aero"
 },
-"Kotak Mahindra Bank": {
-"emails": [],
-"phones": [
-"1800 209 0000",
-"1800 209 8800",
-"1800 266 4545",
-"1800 209 9191"
-],
-"website": "https://www.kotak.bank.in"
-},
 "Fulcrum Digital": {
 "emails": [
 "info@fulcrumdigital.com"
@@ -400,15 +462,6 @@
 "phones": [],
 "website": "https://www.copods.co"
 },
-"Tata Teleservices": {
-"emails": [],
-"phones": [
-"1800 266 1800",
-"1800 410 1800",
-"1800 266 1515"
-],
-"website": "https://www.tatatelebusiness.com"
-},
 "Employee Hire": {
 "emails": [
 "jobs.ecomm1@gmail.com"
@@ -426,14 +479,6 @@
 "+91 22 4123 4377"
 ],
 "website": "https://dcglobalworkforce.com"
-},
-"SBI Card": {
-"emails": [],
-"phones": [
-"+91 80393 56050",
-"1800 180 1290"
-],
-"website": "https://www.sbicard.com"
 },
 "Highrise Solutions LLP": {
 "emails": [
@@ -481,25 +526,6 @@
 ],
 "website": "https://sellability.in"
 },
-"Monsoonfish": {
-"emails": [
-"hello@monsoonfish.com"
-],
-"phones": [
-"+91 98903 88405",
-"+91 98908 51978"
-],
-"website": "https://monsoonfish.com"
-},
-"HM AD World P Ltd": {
-"emails": [
-"marketing@hmadworld.com"
-],
-"phones": [
-"+91 70830 63378"
-],
-"website": "https://hmadworld.com"
-},
 "Cybage Software Pvt. Ltd": {
 "emails": [
 "business@cybage.com"
@@ -524,15 +550,6 @@
 "phones": [],
 "website": "https://www.pattern.com"
 },
-"Abmiro Solutions": {
-"emails": [
-"info@abmiro.com"
-],
-"phones": [
-"+91 70208 25494"
-],
-"website": "https://abmiro.com"
-},
 "HM Ad-World": {
 "emails": [
 "marketing@hmadworld.com"
@@ -542,13 +559,12 @@
 ],
 "website": "https://hmadworld.com"
 },
-"Zensar": {
+"PaperTrue": {
 "emails": [
-"careers@zensar.com",
-"info@zensar.com"
+"support@papertrue.com"
 ],
 "phones": [],
-"website": "https://www.zensar.com"
+"website": "https://www.papertrue.com"
 },
 "Unbore Foods Pvt. Ltd.": {
 "emails": [
@@ -596,6 +612,15 @@
 "+91 70282 56863"
 ],
 "website": "https://www.codiasticsoft.com"
+},
+"HM AD World P Limited": {
+"emails": [
+"marketing@hmadworld.com"
+],
+"phones": [
+"+91 70830 63378"
+],
+"website": "https://hmadworld.com"
 },
 "Stories BySudhir Private Limited": {
 "emails": [],
