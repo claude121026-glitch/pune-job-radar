@@ -1,4 +1,57 @@
 {
+"Jiostar India Private Limited": {
+"emails": [
+"hello@jiostar.com"
+],
+"phones": [
+"+91 22 6630 5555",
+"+91 22 6265 4451",
+"+91 22 6265 4040"
+],
+"website": "https://www.jiostar.com"
+},
+"communicateindia": {
+"emails": [
+"info@communicateindia.com"
+],
+"phones": [
+"+91 98198 61124"
+],
+"website": "https://www.communicateindia.com"
+},
+"Aditi Tracking": {
+"emails": [
+"info@adititracking.com"
+],
+"phones": [
+"+91 96373 96373"
+],
+"website": "https://www.adititracking.com"
+},
+"Team Pumpkin": {
+"emails": [
+"hr@teampumpkin.com"
+],
+"phones": [
+"+91 22 4149 8285",
+"+91 86866 64066"
+],
+"website": "https://teampumpkin.com"
+},
+"Alliance Recruitment Agency": {
+"emails": [],
+"phones": [
+"+91 89800 18741"
+],
+"website": "https://www.allianceinternational.co.in"
+},
+"Dhan (Raise)": {
+"emails": [],
+"phones": [
+"+91 86557 40961"
+],
+"website": "https://dhan.co"
+},
 "Kotak Mahindra Bank": {
 "emails": [],
 "phones": [
@@ -101,25 +154,6 @@
 ],
 "website": "https://www.axiumglobal.com"
 },
-"Aditi Tracking": {
-"emails": [
-"info@adititracking.com"
-],
-"phones": [
-"+91 96373 96373"
-],
-"website": "https://www.adititracking.com"
-},
-"Team Pumpkin": {
-"emails": [
-"hr@teampumpkin.com"
-],
-"phones": [
-"+91 22 4149 8285",
-"+91 86866 64066"
-],
-"website": "https://teampumpkin.com"
-},
 "CyberFrat": {
 "emails": [
 "info@cyberfrat.com"
@@ -128,20 +162,6 @@
 "+91 89270 02700"
 ],
 "website": "https://cyberfrat.com"
-},
-"Alliance Recruitment Agency": {
-"emails": [],
-"phones": [
-"+91 89800 18741"
-],
-"website": "https://www.allianceinternational.co.in"
-},
-"Dhan (Raise)": {
-"emails": [],
-"phones": [
-"+91 86557 40961"
-],
-"website": "https://dhan.co"
 },
 "Hdb Financial Services": {
 "emails": [],
@@ -152,39 +172,6 @@
 "+91 70072 56603"
 ],
 "website": "https://www.hdbfs.com"
-},
-"GE HealthCare": {
-"emails": [],
-"phones": [
-"1800 437 1171",
-"1800 668 0732"
-],
-"website": "https://www.gehealthcare.com"
-},
-"communicateindia": {
-"emails": [
-"info@communicateindia.com"
-],
-"phones": [
-"+91 98198 61124"
-],
-"website": "https://www.communicateindia.com"
-},
-"2coms": {
-"emails": [],
-"phones": [
-"+91 80487 66688",
-"+91 81011 22022",
-"+91 91473 33168"
-],
-"website": "https://2coms.com"
-},
-"Mashreq Bank": {
-"emails": [],
-"phones": [
-"+91 97144 24444"
-],
-"website": "https://www.mashreq.com"
 },
 "SEED Global Education": {
 "emails": [
@@ -203,6 +190,30 @@
 "+91 78928 03570"
 ],
 "website": "https://www.talentzoneconsultant.com"
+},
+"GE HealthCare": {
+"emails": [],
+"phones": [
+"1800 437 1171",
+"1800 668 0732"
+],
+"website": "https://www.gehealthcare.com"
+},
+"2coms": {
+"emails": [],
+"phones": [
+"+91 80487 66688",
+"+91 81011 22022",
+"+91 91473 33168"
+],
+"website": "https://2coms.com"
+},
+"Mashreq Bank": {
+"emails": [],
+"phones": [
+"+91 97144 24444"
+],
+"website": "https://www.mashreq.com"
 },
 "CrowdStrike": {
 "emails": [
@@ -317,19 +328,19 @@
 ],
 "website": "https://axismyindia.org"
 },
-"Axis Bank": {
-"emails": [],
-"phones": [
-"+91 70361 65000"
-],
-"website": "https://www.axis.bank.in"
-},
 "Elchemy": {
 "emails": [
 "hr@elchemy.com"
 ],
 "phones": [],
 "website": "https://elchemy.com"
+},
+"Axis Bank": {
+"emails": [],
+"phones": [
+"+91 70361 65000"
+],
+"website": "https://www.axis.bank.in"
 },
 "Prime Star Hr": {
 "emails": [],
@@ -338,17 +349,6 @@
 "+91 90041 18289"
 ],
 "website": "https://www.primestarhr.com"
-},
-"Jiostar": {
-"emails": [
-"hello@jiostar.com"
-],
-"phones": [
-"+91 22 6630 5555",
-"+91 22 6265 4451",
-"+91 22 6265 4040"
-],
-"website": "https://www.jiostar.com"
 },
 "Growisto": {
 "emails": [],
@@ -392,31 +392,6 @@
 ],
 "phones": [],
 "website": "https://www.nvidia.com"
-},
-"Bright Future": {
-"emails": [
-"info@brightfutureas.com",
-"support@brightfutureas.com"
-],
-"phones": [
-"+91 77018 82533",
-"+91 89207 97870",
-"+91 92116 22303"
-],
-"website": "https://brightfutureas.com"
-},
-"Echo Booom": {
-"emails": [
-"contact@echobooom.com",
-"info@echobooom.com"
-],
-"phones": [
-"1800 267 4999",
-"+91 60033 68630",
-"+91 93245 81564",
-"+91 85911 94032"
-],
-"website": "https://echobooom.com"
 },
 "Kuku FM": {
 "emails": [
@@ -464,6 +439,18 @@
 ],
 "website": "https://www.aurumproptech.in"
 },
+"Bright Future": {
+"emails": [
+"info@brightfutureas.com",
+"support@brightfutureas.com"
+],
+"phones": [
+"+91 77018 82533",
+"+91 89207 97870",
+"+91 92116 22303"
+],
+"website": "https://brightfutureas.com"
+},
 "Talent Linked Consultancy": {
 "emails": [
 "hr@talentlinkedconsultancy.com"
@@ -472,15 +459,6 @@
 "+91 72083 14993"
 ],
 "website": "https://talentlinkedconsultancy.com"
-},
-"Capes India": {
-"emails": [
-"hello@capesindia.com"
-],
-"phones": [
-"+91 93266 39530"
-],
-"website": "https://www.capesindia.com"
 },
 "Zscaler": {
 "emails": [],
@@ -496,16 +474,6 @@
 "+91 93231 25404"
 ],
 "website": "https://www.suncorpsolutions.in"
-},
-"Modicle Studios": {
-"emails": [
-"hello@modiclestudios.com"
-],
-"phones": [
-"+91 70218 66225",
-"+91 98675 91630"
-],
-"website": "https://modiclestudios.com"
 },
 "Motilal Oswal Financial Services Ltd": {
 "emails": [],
@@ -565,15 +533,6 @@
 ],
 "website": "https://prudenttec.com"
 },
-"Unifynd Labs (U.LABS)": {
-"emails": [
-"hello@unifyndlabs.com"
-],
-"phones": [
-"+91 22 6741 1191"
-],
-"website": "https://www.unifyndlabs.com"
-},
 "Crizzen": {
 "emails": [
 "info@crizzen.com"
@@ -583,6 +542,15 @@
 "+91 70195 80822"
 ],
 "website": "https://crizzen.com"
+},
+"Unifynd Labs (U.LABS)": {
+"emails": [
+"hello@unifyndlabs.com"
+],
+"phones": [
+"+91 22 6741 1191"
+],
+"website": "https://www.unifyndlabs.com"
 },
 "Ease My Expo": {
 "emails": [
@@ -617,13 +585,6 @@
 ],
 "phones": [],
 "website": "https://www.finnovate.in"
-},
-"BookEventz": {
-"emails": [],
-"phones": [
-"+91 99675 81110"
-],
-"website": "https://www.bookeventz.com"
 },
 "Redragaa": {
 "emails": [
@@ -706,6 +667,13 @@
 ],
 "website": "https://viewpointpublicrelations.com"
 },
+"BookEventz": {
+"emails": [],
+"phones": [
+"+91 99675 81110"
+],
+"website": "https://www.bookeventz.com"
+},
 "Kerten Hospitality": {
 "emails": [
 "info@kertenhospitality.com"
@@ -746,33 +714,5 @@
 ],
 "phones": [],
 "website": "https://www.pragmatike.com"
-},
-"SD Scents": {
-"emails": [
-"sales@sdscents.com"
-],
-"phones": [
-"+91 73046 11336"
-],
-"website": "https://www.sdscents.com"
-},
-"Royal Dental Clinics Private Limited": {
-"emails": [
-"info@royaldentalclinics.com"
-],
-"phones": [
-"+91 98204 46633",
-"+91 96944 46633"
-],
-"website": "https://royalimplant.com"
-},
-"Nabhya Ayurveda": {
-"emails": [
-"support@nabhyaayurveda.com"
-],
-"phones": [
-"+91 90826 28964"
-],
-"website": "https://nabhyaayurveda.com"
 }
 }

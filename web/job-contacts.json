@@ -1,4 +1,50 @@
 {
+"Prometteur Solutions": {
+"emails": [
+"sales@prometteursolutions.com"
+],
+"phones": [
+"+91 80875 55678",
+"+91 64696 93055",
+"+91 84888 40799"
+],
+"website": "https://prometteursolutions.com"
+},
+"Gsource Technologies": {
+"emails": [
+"info@gsourcedata.com"
+],
+"phones": [
+"+91 20 6744 4000"
+],
+"website": "https://www.gsourcedata.com"
+},
+"Coditude": {
+"emails": [
+"info@coditude.com"
+],
+"phones": [],
+"website": "https://www.coditude.com"
+},
+"Ncircletech": {
+"emails": [
+"info@ncircletech.com"
+],
+"phones": [
+"+91 20 6694 1900"
+],
+"website": "https://ncircletech.com"
+},
+"BASF": {
+"emails": [],
+"phones": [
+"1800 962 7831",
+"1800 443 6460",
+"1800 825 3000",
+"1800 426 8696"
+],
+"website": "https://www.basf.com"
+},
 "Kotak Mahindra Bank": {
 "emails": [],
 "phones": [
@@ -33,26 +79,6 @@
 ],
 "website": "https://www.tatatelebusiness.com"
 },
-"Prometteur Solutions": {
-"emails": [
-"sales@prometteursolutions.com"
-],
-"phones": [
-"+91 80875 55678",
-"+91 64696 93055",
-"+91 84888 40799"
-],
-"website": "https://prometteursolutions.com"
-},
-"Gsource Technologies": {
-"emails": [
-"info@gsourcedata.com"
-],
-"phones": [
-"+91 20 6744 4000"
-],
-"website": "https://www.gsourcedata.com"
-},
 "CrowdStrike India Private Limited": {
 "emails": [
 "info@crowdstrike.com",
@@ -65,32 +91,6 @@
 "+91 64987 17815"
 ],
 "website": "https://www.crowdstrike.com"
-},
-"Coditude": {
-"emails": [
-"info@coditude.com"
-],
-"phones": [],
-"website": "https://www.coditude.com"
-},
-"Ncircletech": {
-"emails": [
-"info@ncircletech.com"
-],
-"phones": [
-"+91 20 6694 1900"
-],
-"website": "https://ncircletech.com"
-},
-"BASF": {
-"emails": [],
-"phones": [
-"1800 962 7831",
-"1800 443 6460",
-"1800 825 3000",
-"1800 426 8696"
-],
-"website": "https://www.basf.com"
 },
 "Zensar": {
 "emails": [
@@ -158,6 +158,57 @@
 ],
 "website": "https://www.zscaler.com:443"
 },
+"UniAthena": {
+"emails": [],
+"phones": [
+"+91 97155 87954"
+],
+"website": "https://uniathena.com"
+},
+"StoneX": {
+"emails": [
+"hr@stonex.it",
+"info@stonex.it"
+],
+"phones": [],
+"website": "https://www.stonex.it"
+},
+"Tulip Group": {
+"emails": [
+"info@tulipgroup.in",
+"sales@tulipgroup.in"
+],
+"phones": [
+"+91 99991 01493"
+],
+"website": "https://www.tulipgroup.in"
+},
+"Madhive": {
+"emails": [
+"contact@madhive.com"
+],
+"phones": [],
+"website": "https://www.madhive.com"
+},
+"Phoenix": {
+"emails": [],
+"phones": [
+"+91 60226 23111",
+"+91 60226 26251",
+"+91 60249 55700",
+"+91 80036 78939"
+],
+"website": "https://www.phoenix.gov"
+},
+"Lodha": {
+"emails": [
+"careers@lodhagroup.com"
+],
+"phones": [
+"+91 82910 26005"
+],
+"website": "https://www.lodhagroup.com"
+},
 "ZMTechnologies": {
 "emails": [
 "sales@zmtechnologies.com"
@@ -186,63 +237,12 @@
 ],
 "website": "https://exemplar.co.in"
 },
-"UniAthena": {
-"emails": [],
-"phones": [
-"+91 97155 87954"
-],
-"website": "https://uniathena.com"
-},
-"StoneX": {
-"emails": [
-"hr@stonex.it",
-"info@stonex.it"
-],
-"phones": [],
-"website": "https://www.stonex.it"
-},
-"Madhive": {
-"emails": [
-"contact@madhive.com"
-],
-"phones": [],
-"website": "https://www.madhive.com"
-},
-"Phoenix": {
-"emails": [],
-"phones": [
-"+91 60226 23111",
-"+91 60226 26251",
-"+91 60249 55700",
-"+91 80036 78939"
-],
-"website": "https://www.phoenix.gov"
-},
 "CrelioHealth": {
 "emails": [
 "info@creliohealth.com"
 ],
 "phones": [],
 "website": "https://creliohealth.com"
-},
-"Tulip Group": {
-"emails": [
-"info@tulipgroup.in",
-"sales@tulipgroup.in"
-],
-"phones": [
-"+91 99991 01493"
-],
-"website": "https://www.tulipgroup.in"
-},
-"Lodha": {
-"emails": [
-"careers@lodhagroup.com"
-],
-"phones": [
-"+91 82910 26005"
-],
-"website": "https://www.lodhagroup.com"
 },
 "ABS InfoTech Pvt. Ltd.": {
 "emails": [
@@ -323,15 +323,6 @@
 ],
 "website": "https://www.wipro.com"
 },
-"Amura Marketing Technologies": {
-"emails": [
-"enquire@amuratech.com"
-],
-"phones": [
-"+91 85302 33394"
-],
-"website": "https://www.amuratech.com"
-},
 "Fidel Softech": {
 "emails": [
 "sales@fidelsoftech.com"
@@ -340,6 +331,15 @@
 "+91 20 4900 7800"
 ],
 "website": "https://www.fidelsoftech.com"
+},
+"Amura Marketing Technologies": {
+"emails": [
+"enquire@amuratech.com"
+],
+"phones": [
+"+91 85302 33394"
+],
+"website": "https://www.amuratech.com"
 },
 "PadCare Labs": {
 "emails": [
@@ -411,49 +411,6 @@
 ],
 "website": "https://www.kirloskaroilengines.com"
 },
-"Xoriant": {
-"emails": [
-"careers@xoriant.com"
-],
-"phones": [
-"+91 80466 61666",
-"+91 83067 30589",
-"+91 22 4748 6984",
-"+91 22 4577 4026"
-],
-"website": "https://www.xoriant.com"
-},
-"WPP Media": {
-"emails": [
-"contact.thailand@groupm.com",
-"hello.groupmsweden@groupm.com",
-"marketing@wppmedia.com"
-],
-"phones": [
-"+91 96265 85800",
-"+91 20 1149 9987",
-"+91 97440 32477",
-"+91 96522 26078"
-],
-"website": "https://www.wppmedia.com"
-},
-"NICE": {
-"emails": [
-"info@nice-services.aero"
-],
-"phones": [],
-"website": "https://nice-services.aero"
-},
-"Fulcrum Digital": {
-"emails": [
-"info@fulcrumdigital.com"
-],
-"phones": [
-"+91 22 6675 6270",
-"+91 20 6676 6000"
-],
-"website": "https://fulcrumdigital.com"
-},
 "Copods": {
 "emails": [
 "careers@copods.co",
@@ -507,6 +464,13 @@
 ],
 "website": "https://kozycorner.in"
 },
+"NICE": {
+"emails": [
+"info@nice-services.aero"
+],
+"phones": [],
+"website": "https://nice-services.aero"
+},
 "Purple Corp": {
 "emails": [
 "info@purplecorp.in"
@@ -535,13 +499,6 @@
 "+91 20 6604 1700"
 ],
 "website": "https://www.cybage.com"
-},
-"Finnovate": {
-"emails": [
-"hello@finnovate.in"
-],
-"phones": [],
-"website": "https://www.finnovate.in"
 },
 "pattern": {
 "emails": [
