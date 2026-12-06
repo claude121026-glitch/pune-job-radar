@@ -1,4 +1,51 @@
 {
+"Ketto": {
+"emails": [
+"info@ketto.org"
+],
+"phones": [
+"+91 22 3357 8152",
+"+91 99300 88522"
+],
+"website": "https://www.ketto.org"
+},
+"Sid's Farm": {
+"emails": [],
+"phones": [
+"+91 80080 02152"
+],
+"website": "https://sidsfarm.com"
+},
+"Mitr HR Private Limited": {
+"emails": [
+"contact@mitrhr.com"
+],
+"phones": [
+"+91 98184 34567"
+],
+"website": "https://www.mitrhr.com"
+},
+"SyncUp": {
+"emails": [
+"support@syncup.in"
+],
+"phones": [],
+"website": "https://www.syncup.in"
+},
+"Pilgrim": {
+"emails": [],
+"phones": [
+"+91 74000 97974"
+],
+"website": "https://discoverpilgrim.com"
+},
+"Citigroup": {
+"emails": [],
+"phones": [
+"+91 75769 27164"
+],
+"website": "https://www.citigroup.com"
+},
 "Aditi Tracking": {
 "emails": [
 "info@adititracking.com"
@@ -38,16 +85,6 @@
 ],
 "website": "https://www.booleanstaffing.com"
 },
-"Ketto": {
-"emails": [
-"info@ketto.org"
-],
-"phones": [
-"+91 22 3357 8152",
-"+91 99300 88522"
-],
-"website": "https://www.ketto.org"
-},
 "Mintel": {
 "emails": [
 "hello@mintel.com"
@@ -80,13 +117,6 @@
 ],
 "website": "https://www.fruitbowldigital.com"
 },
-"SyncUp": {
-"emails": [
-"support@syncup.in"
-],
-"phones": [],
-"website": "https://www.syncup.in"
-},
 "IIDE": {
 "emails": [],
 "phones": [
@@ -113,6 +143,13 @@
 ],
 "website": "https://www.allianceinternational.co.in"
 },
+"Dhan (Raise)": {
+"emails": [],
+"phones": [
+"+91 86557 40961"
+],
+"website": "https://dhan.co"
+},
 "CyberFrat": {
 "emails": [
 "info@cyberfrat.com"
@@ -121,13 +158,6 @@
 "+91 89270 02700"
 ],
 "website": "https://cyberfrat.com"
-},
-"Dhan (Raise)": {
-"emails": [],
-"phones": [
-"+91 86557 40961"
-],
-"website": "https://dhan.co"
 },
 "Hudson Manpower": {
 "emails": [
@@ -252,82 +282,6 @@
 ],
 "website": "https://www.mashreq.com"
 },
-"CrowdStrike": {
-"emails": [
-"info@crowdstrike.com",
-"recruiting@crowdstrike.com"
-],
-"phones": [
-"+91 88851 28906",
-"+91 80092 50324",
-"+91 80086 53222",
-"+91 64987 17815"
-],
-"website": "https://www.crowdstrike.com"
-},
-"Kroll": {
-"emails": [],
-"phones": [
-"+91 80003 20833",
-"+91 80010 13633",
-"+91 80076 12318",
-"+91 20 3885 0882"
-],
-"website": "https://www.kroll.com"
-},
-"eClerx": {
-"emails": [
-"info@eclerx.com"
-],
-"phones": [],
-"website": "https://eclerx.com"
-},
-"RX Global": {
-"emails": [
-"info@rxbitec.com",
-"inquiry@reedexpo.com"
-],
-"phones": [
-"+91 66268 67299"
-],
-"website": "https://rxglobal.com"
-},
-"Neo4j": {
-"emails": [],
-"phones": [
-"+91 65685 90336",
-"+91 68275 21210"
-],
-"website": "https://neo4j.com"
-},
-"OLIVER Agency": {
-"emails": [
-"hello@oliveragency.com.au"
-],
-"phones": [],
-"website": "https://oliveragency.com.au"
-},
-"Dynatrace": {
-"emails": [
-"sales@dynatrace.com"
-],
-"phones": [],
-"website": "https://www.dynatrace.com"
-},
-"Citigroup": {
-"emails": [],
-"phones": [
-"+91 75769 27164"
-],
-"website": "https://www.citigroup.com"
-},
-"Headsup Corporation": {
-"emails": [
-"info@headsupcorporation.com"
-],
-"phones": [],
-"website": "https://headsupcorporation.com"
-},
 "Content Whale": {
 "emails": [
 "business@content-whale.com"
@@ -365,13 +319,6 @@
 ],
 "website": "https://axismyindia.org"
 },
-"Axis Bank": {
-"emails": [],
-"phones": [
-"+91 70361 65000"
-],
-"website": "https://www.axis.bank.in"
-},
 "Elchemy": {
 "emails": [
 "hr@elchemy.com"
@@ -379,14 +326,12 @@
 "phones": [],
 "website": "https://elchemy.com"
 },
-"NVIDIA": {
-"emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@digitalrealty.com"
+"Axis Bank": {
+"emails": [],
+"phones": [
+"+91 70361 65000"
 ],
-"phones": [],
-"website": "https://www.nvidia.com"
+"website": "https://www.axis.bank.in"
 },
 "Trip Jack": {
 "emails": [],
@@ -413,6 +358,15 @@
 "+91 70455 19999"
 ],
 "website": "https://drdento.com"
+},
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
 },
 "Growisto": {
 "emails": [],
@@ -458,6 +412,15 @@
 "phones": [],
 "website": "https://www.stayvista.com"
 },
+"Arting Digital": {
+"emails": [
+"info@artingdigital.com"
+],
+"phones": [
+"+91 84274 18828"
+],
+"website": "https://artingdigital.com"
+},
 "CliqHR Recruitment Services": {
 "emails": [
 "careers@cliqhr.co.in",
@@ -468,15 +431,6 @@
 "+91 80569 69674"
 ],
 "website": "https://www.cliqhr.com"
-},
-"Arting Digital": {
-"emails": [
-"info@artingdigital.com"
-],
-"phones": [
-"+91 84274 18828"
-],
-"website": "https://artingdigital.com"
 },
 "Aurum PropTech": {
 "emails": [
@@ -643,15 +597,6 @@
 ],
 "website": "https://www.easemyexpo.com"
 },
-"Unifynd Labs (U.LABS)": {
-"emails": [
-"hello@unifyndlabs.com"
-],
-"phones": [
-"+91 22 6741 1191"
-],
-"website": "https://www.unifyndlabs.com"
-},
 "Velocity Consultancy": {
 "emails": [
 "info@velocityconsultancy.com"
@@ -660,6 +605,15 @@
 "+91 93215 92734"
 ],
 "website": "https://www.velocityconsultancy.com"
+},
+"Unifynd Labs (U.LABS)": {
+"emails": [
+"hello@unifyndlabs.com"
+],
+"phones": [
+"+91 22 6741 1191"
+],
+"website": "https://www.unifyndlabs.com"
 },
 "TeamNest": {
 "emails": [
@@ -693,6 +647,13 @@
 ],
 "website": "https://catking.in"
 },
+"Evogue Media LLP": {
+"emails": [
+"info@evoguemedia.com"
+],
+"phones": [],
+"website": "https://evoguemedia.com"
+},
 "Havas": {
 "emails": [
 "connect@havas.com"
@@ -709,13 +670,6 @@
 "+91 96199 19458"
 ],
 "website": "https://dentathome.com"
-},
-"Evogue Media LLP": {
-"emails": [
-"info@evoguemedia.com"
-],
-"phones": [],
-"website": "https://evoguemedia.com"
 },
 "Proximity Works": {
 "emails": [

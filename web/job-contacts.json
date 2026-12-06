@@ -1,4 +1,32 @@
 {
+"Sid's Farm": {
+"emails": [],
+"phones": [
+"+91 80080 02152"
+],
+"website": "https://sidsfarm.com"
+},
+"TYZER TECHNOLOGIES": {
+"emails": [
+"info@tyzergroup.com"
+],
+"phones": [],
+"website": "https://tyzergroup.com"
+},
+"Deutsche Bank": {
+"emails": [],
+"phones": [
+"+91 69910 10000"
+],
+"website": "https://www.deutsche-bank.de"
+},
+"Proconvis Consultants Private Limited": {
+"emails": [],
+"phones": [
+"+91 20 4140 5316"
+],
+"website": "https://proconvis.com"
+},
 "Fulcrum Digital": {
 "emails": [
 "info@fulcrumdigital.com"
@@ -52,6 +80,40 @@
 ],
 "website": "https://www.tresvista.com"
 },
+"Kotak Mahindra Bank": {
+"emails": [],
+"phones": [
+"1800 209 0000",
+"+91 22 6204 2001",
+"1800 209 8800",
+"1800 266 4545"
+],
+"website": "https://www.kotak.bank.in"
+},
+"SBI Card": {
+"emails": [],
+"phones": [
+"+91 80393 56050",
+"1800 180 1290"
+],
+"website": "https://www.sbicard.com"
+},
+"Energy Exemplar": {
+"emails": [
+"support@energyexemplar.com"
+],
+"phones": [],
+"website": "https://www.energyexemplar.com"
+},
+"Tata Teleservices": {
+"emails": [],
+"phones": [
+"1800 266 1800",
+"1800 410 1800",
+"1800 266 1515"
+],
+"website": "https://www.tatatelebusiness.com"
+},
 "Gsource Technologies": {
 "emails": [
 "info@gsourcedata.com"
@@ -87,40 +149,6 @@
 ],
 "website": "https://www.basf.com"
 },
-"Kotak Mahindra Bank": {
-"emails": [],
-"phones": [
-"1800 209 0000",
-"+91 22 6204 2001",
-"1800 209 8800",
-"1800 266 4545"
-],
-"website": "https://www.kotak.bank.in"
-},
-"SBI Card": {
-"emails": [],
-"phones": [
-"+91 80393 56050",
-"1800 180 1290"
-],
-"website": "https://www.sbicard.com"
-},
-"Energy Exemplar": {
-"emails": [
-"support@energyexemplar.com"
-],
-"phones": [],
-"website": "https://www.energyexemplar.com"
-},
-"Tata Teleservices": {
-"emails": [],
-"phones": [
-"1800 266 1800",
-"1800 410 1800",
-"1800 266 1515"
-],
-"website": "https://www.tatatelebusiness.com"
-},
 "Zensar": {
 "emails": [
 "careers@zensar.com",
@@ -141,16 +169,6 @@
 "+91 64987 17815"
 ],
 "website": "https://www.crowdstrike.com"
-},
-"NVIDIA": {
-"emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@bdc.is",
-"sales@digitalrealty.com"
-],
-"phones": [],
-"website": "https://www.nvidia.com"
 },
 "Echo Booom": {
 "emails": [
@@ -182,6 +200,16 @@
 ],
 "website": "https://www.bajajhousingfinance.in"
 },
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@bdc.is",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
+},
 "Birlasoft": {
 "emails": [],
 "phones": [
@@ -200,6 +228,25 @@
 ],
 "website": "https://www.zscaler.com:443"
 },
+"ZMTechnologies": {
+"emails": [
+"sales@zmtechnologies.com"
+],
+"phones": [
+"+91 70660 28888"
+],
+"website": "https://zmtechnologies.com"
+},
+"Aarna Systems": {
+"emails": [
+"info@aarnasystems.com"
+],
+"phones": [
+"+91 61798 21744",
+"+91 85529 41234"
+],
+"website": "https://www.aarnasystems.com"
+},
 "UniAthena": {
 "emails": [],
 "phones": [
@@ -215,6 +262,16 @@
 ],
 "phones": [],
 "website": "https://www.stonex.it"
+},
+"Tulip Group": {
+"emails": [
+"info@tulipgroup.in",
+"sales@tulipgroup.in"
+],
+"phones": [
+"+91 99991 01493"
+],
+"website": "https://www.tulipgroup.in"
 },
 "Madhive": {
 "emails": [
@@ -239,35 +296,6 @@
 ],
 "phones": [],
 "website": "https://creliohealth.com"
-},
-"Tulip Group": {
-"emails": [
-"info@tulipgroup.in",
-"sales@tulipgroup.in"
-],
-"phones": [
-"+91 99991 01493"
-],
-"website": "https://www.tulipgroup.in"
-},
-"ZMTechnologies": {
-"emails": [
-"sales@zmtechnologies.com"
-],
-"phones": [
-"+91 70660 28888"
-],
-"website": "https://zmtechnologies.com"
-},
-"Aarna Systems": {
-"emails": [
-"info@aarnasystems.com"
-],
-"phones": [
-"+91 61798 21744",
-"+91 85529 41234"
-],
-"website": "https://www.aarnasystems.com"
 },
 "Lodha": {
 "emails": [
@@ -300,18 +328,6 @@
 ],
 "website": "https://absinfotech.co.in"
 },
-"Johnson Controls": {
-"emails": [
-"inquiry@jci.com"
-],
-"phones": [
-"+91 86622 72750",
-"1800 275 5676",
-"+91 88874 67539",
-"+91 80028 92647"
-],
-"website": "https://www.johnsoncontrols.com"
-},
 "Arting Digital": {
 "emails": [
 "info@artingdigital.com"
@@ -320,13 +336,6 @@
 "+91 84274 18828"
 ],
 "website": "https://artingdigital.com"
-},
-"ProcDNA": {
-"emails": [
-"info@procdna.com"
-],
-"phones": [],
-"website": "https://www.procdna.com"
 },
 "Sistema.bio": {
 "emails": [
@@ -338,6 +347,13 @@
 "+91 96076 06660"
 ],
 "website": "https://sistema.bio"
+},
+"ProcDNA": {
+"emails": [
+"info@procdna.com"
+],
+"phones": [],
+"website": "https://www.procdna.com"
 },
 "Payatu": {
 "emails": [
@@ -416,12 +432,15 @@
 ],
 "website": "https://www.teamplus.in"
 },
-"Sid's Farm": {
-"emails": [],
-"phones": [
-"+91 80080 02152"
+"Bynry": {
+"emails": [
+"contact@bynry.io",
+"jobs@bynry.io"
 ],
-"website": "https://sidsfarm.com"
+"phones": [
+"+91 93252 51217"
+],
+"website": "https://www.bynry.com"
 },
 "Vidushi Infotech": {
 "emails": [
@@ -432,16 +451,6 @@
 "+91 90850 41974"
 ],
 "website": "https://vidushiinfotech.com"
-},
-"Bynry": {
-"emails": [
-"contact@bynry.io",
-"jobs@bynry.io"
-],
-"phones": [
-"+91 93252 51217"
-],
-"website": "https://www.bynry.com"
 },
 "BrandMuscle": {
 "emails": [],
@@ -457,6 +466,24 @@
 ],
 "phones": [],
 "website": "https://www.copods.co"
+},
+"Employee Hire": {
+"emails": [
+"jobs.ecomm1@gmail.com"
+],
+"phones": [],
+"website": "https://www.employee-hire.com"
+},
+"DC Consultants": {
+"emails": [
+"hr@dcglobalworkforce.com",
+"info@dcconsultants.in"
+],
+"phones": [
+"+91 99873 87111",
+"+91 22 4123 4377"
+],
+"website": "https://dcglobalworkforce.com"
 },
 "IntegriChain": {
 "emails": [
@@ -489,24 +516,6 @@
 "+91 70208 25494"
 ],
 "website": "https://abmiro.com"
-},
-"Employee Hire": {
-"emails": [
-"jobs.ecomm1@gmail.com"
-],
-"phones": [],
-"website": "https://www.employee-hire.com"
-},
-"DC Consultants": {
-"emails": [
-"hr@dcglobalworkforce.com",
-"info@dcconsultants.in"
-],
-"phones": [
-"+91 99873 87111",
-"+91 22 4123 4377"
-],
-"website": "https://dcglobalworkforce.com"
 },
 "Highrise Solutions LLP": {
 "emails": [
@@ -542,6 +551,15 @@
 ],
 "website": "https://indovance.com"
 },
+"Purple Corp": {
+"emails": [
+"info@purplecorp.in"
+],
+"phones": [
+"+91 92281 72966"
+],
+"website": "https://purplecorp.in"
+},
 "Sellability": {
 "emails": [
 "career@sellability.in",
@@ -551,15 +569,6 @@
 "+91 92091 95848"
 ],
 "website": "https://sellability.in"
-},
-"Purple Corp": {
-"emails": [
-"info@purplecorp.in"
-],
-"phones": [
-"+91 92281 72966"
-],
-"website": "https://purplecorp.in"
 },
 "Cybage Software Pvt. Ltd": {
 "emails": [
