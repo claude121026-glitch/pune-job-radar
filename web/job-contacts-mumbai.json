@@ -1,4 +1,26 @@
 {
+"JioStar": {
+"emails": [
+"hello@jiostar.com"
+],
+"phones": [
+"+91 22 6630 5555",
+"+91 22 6265 4451",
+"+91 22 6265 4040"
+],
+"website": "https://www.jiostar.com"
+},
+"Boolean Staffing Recruitment Solutions Pvt Ltd": {
+"emails": [
+"hr@booleanstaffing.com",
+"info@booleans.biz"
+],
+"phones": [
+"+91 97722 44015",
+"+91 83839 29716"
+],
+"website": "https://www.booleanstaffing.com"
+},
 "Team Pumpkin": {
 "emails": [
 "hr@teampumpkin.com"
@@ -92,17 +114,6 @@
 "+91 89800 18741"
 ],
 "website": "https://www.allianceinternational.co.in"
-},
-"Jiostar India Private Limited": {
-"emails": [
-"hello@jiostar.com"
-],
-"phones": [
-"+91 22 6630 5555",
-"+91 22 6265 4451",
-"+91 22 6265 4040"
-],
-"website": "https://www.jiostar.com"
 },
 "Hudson Manpower": {
 "emails": [
@@ -204,15 +215,6 @@
 ],
 "website": "https://www.hdbfs.com"
 },
-"SEED Global Education": {
-"emails": [
-"info@seedglobaleducation.com"
-],
-"phones": [
-"+91 85916 24998"
-],
-"website": "https://seedglobaleducation.com"
-},
 "Talent Zone Consultant": {
 "emails": [
 "info@talentzoneconsultant.com"
@@ -221,6 +223,15 @@
 "+91 78928 03570"
 ],
 "website": "https://www.talentzoneconsultant.com"
+},
+"SEED Global Education": {
+"emails": [
+"info@seedglobaleducation.com"
+],
+"phones": [
+"+91 85916 24998"
+],
+"website": "https://seedglobaleducation.com"
 },
 "GE HealthCare": {
 "emails": [],
@@ -331,6 +342,22 @@
 ],
 "website": "https://content-whale.com"
 },
+"Axis My India": {
+"emails": [
+"info@axismyindia.org"
+],
+"phones": [
+"+91 22 4321 8866"
+],
+"website": "https://axismyindia.org"
+},
+"Workers Town": {
+"emails": [
+"info@workerstown.com"
+],
+"phones": [],
+"website": "https://workerstown.com"
+},
 "Asian Heart Institute": {
 "emails": [
 "info@ahirc.com"
@@ -342,22 +369,6 @@
 "+91 22 6698 6536"
 ],
 "website": "https://asianheartinstitute.org"
-},
-"Workers Town": {
-"emails": [
-"info@workerstown.com"
-],
-"phones": [],
-"website": "https://workerstown.com"
-},
-"Axis My India": {
-"emails": [
-"info@axismyindia.org"
-],
-"phones": [
-"+91 22 4321 8866"
-],
-"website": "https://axismyindia.org"
 },
 "Elchemy": {
 "emails": [
@@ -433,6 +444,27 @@
 ],
 "website": "https://kukufm.com"
 },
+"Suncorp Solutions": {
+"emails": [],
+"phones": [
+"+91 93231 25404"
+],
+"website": "https://www.suncorpsolutions.in"
+},
+"Blue Ocean Corporation India PVT LTD": {
+"emails": [
+"info@blueoceanacademyegypt.com",
+"info@blueoceancorporation.com",
+"info@blueoceancorporation.in",
+"info@blueoceancorporation.uk"
+],
+"phones": [
+"+91 20 3411 7234",
+"+91 91112 09151",
+"+91 20 4932 6692"
+],
+"website": "https://blueoceancorporation.com"
+},
 "StayVista": {
 "emails": [
 "careers@stayvista.com"
@@ -499,12 +531,63 @@
 ],
 "website": "https://www.zscaler.com:443"
 },
-"Suncorp Solutions": {
+"Skechers": {
 "emails": [],
 "phones": [
-"+91 93231 25404"
+"+91 87449 89691",
+"+91 61223 30417",
+"+91 99996 04703",
+"+91 61222 70823"
 ],
-"website": "https://www.suncorpsolutions.in"
+"website": "https://www.skechers.in"
+},
+"Productsup": {
+"emails": [
+"hello@productsup.com"
+],
+"phones": [],
+"website": "https://www.productsup.com"
+},
+"Medtronic": {
+"emails": [],
+"phones": [
+"1800 551 5544",
+"1800 929 4043"
+],
+"website": "https://www.medtronic.com"
+},
+"Hinduja Hospital": {
+"emails": [],
+"phones": [
+"+91 22 6766 8181",
+"+91 22 4510 8181",
+"+91 22 2445 2575",
+"+91 98208 85000"
+],
+"website": "https://www.hindujahospital.com"
+},
+"BlackRock": {
+"emails": [],
+"phones": [
+"1800 441 7762",
+"1800 882 0052",
+"1800 474 2737"
+],
+"website": "https://www.blackrock.com"
+},
+"HelloKindred": {
+"emails": [],
+"phones": [
+"+91 95600 01527"
+],
+"website": "https://hellokindred.com"
+},
+"NR Consulting": {
+"emails": [
+"info@nrconsulting.com"
+],
+"phones": [],
+"website": "https://nrconsulting.com"
 },
 "Motilal Oswal Financial Services Ltd": {
 "emails": [],
@@ -574,31 +657,6 @@
 ],
 "website": "https://www.easemyexpo.com"
 },
-"Velocity Consultancy": {
-"emails": [
-"info@velocityconsultancy.com"
-],
-"phones": [
-"+91 93215 92734"
-],
-"website": "https://www.velocityconsultancy.com"
-},
-"TeamNest": {
-"emails": [
-"sales@teamnest.com"
-],
-"phones": [
-"+91 91378 66322"
-],
-"website": "https://www.teamnest.com"
-},
-"Finnovate": {
-"emails": [
-"hello@finnovate.in"
-],
-"phones": [],
-"website": "https://www.finnovate.in"
-},
 "Filmymantra": {
 "emails": [
 "info@filmymantra.com"
@@ -622,21 +680,14 @@
 ],
 "website": "https://catking.in"
 },
-"DENTATHOME PRIVATE LIMITED": {
+"Velocity Consultancy": {
 "emails": [
-"info@dentathome.com"
+"info@velocityconsultancy.com"
 ],
 "phones": [
-"+91 87880 21573"
+"+91 93215 92734"
 ],
-"website": "https://dentathome.com"
-},
-"Havas": {
-"emails": [
-"connect@havas.com"
-],
-"phones": [],
-"website": "https://www.havas.com"
+"website": "https://www.velocityconsultancy.com"
 },
 "Leapswitch Networks Pvt Ltd": {
 "emails": [
@@ -655,6 +706,13 @@
 "phones": [],
 "website": "https://simitbhagatstudios.com"
 },
+"Havas": {
+"emails": [
+"connect@havas.com"
+],
+"phones": [],
+"website": "https://www.havas.com"
+},
 "Viewpoint Public Relations": {
 "emails": [
 "hello@inuvikhub.com"
@@ -663,6 +721,31 @@
 "+91 22 6501 0895"
 ],
 "website": "https://viewpointpublicrelations.com"
+},
+"TeamNest": {
+"emails": [
+"sales@teamnest.com"
+],
+"phones": [
+"+91 91378 66322"
+],
+"website": "https://www.teamnest.com"
+},
+"Finnovate": {
+"emails": [
+"hello@finnovate.in"
+],
+"phones": [],
+"website": "https://www.finnovate.in"
+},
+"DENTATHOME PRIVATE LIMITED": {
+"emails": [
+"info@dentathome.com"
+],
+"phones": [
+"+91 87880 21573"
+],
+"website": "https://dentathome.com"
 },
 "TimesPro": {
 "emails": [],

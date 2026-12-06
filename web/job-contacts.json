@@ -1,4 +1,14 @@
 {
+"Fulcrum Digital": {
+"emails": [
+"info@fulcrumdigital.com"
+],
+"phones": [
+"+91 22 6675 6270",
+"+91 20 6676 6000"
+],
+"website": "https://fulcrumdigital.com"
+},
 "Dheya Career Mentors": {
 "emails": [],
 "phones": [
@@ -42,6 +52,31 @@
 ],
 "website": "https://www.tresvista.com"
 },
+"Coditude": {
+"emails": [
+"info@coditude.com"
+],
+"phones": [],
+"website": "https://www.coditude.com"
+},
+"Ncircletech": {
+"emails": [
+"info@ncircletech.com"
+],
+"phones": [
+"+91 20 6694 1900"
+],
+"website": "https://ncircletech.com"
+},
+"Gsource Technologies": {
+"emails": [
+"info@gsourcedata.com"
+],
+"phones": [
+"+91 20 6744 4000"
+],
+"website": "https://www.gsourcedata.com"
+},
 "Kotak Mahindra Bank": {
 "emails": [],
 "phones": [
@@ -75,31 +110,6 @@
 "1800 266 1515"
 ],
 "website": "https://www.tatatelebusiness.com"
-},
-"Gsource Technologies": {
-"emails": [
-"info@gsourcedata.com"
-],
-"phones": [
-"+91 20 6744 4000"
-],
-"website": "https://www.gsourcedata.com"
-},
-"Coditude": {
-"emails": [
-"info@coditude.com"
-],
-"phones": [],
-"website": "https://www.coditude.com"
-},
-"Ncircletech": {
-"emails": [
-"info@ncircletech.com"
-],
-"phones": [
-"+91 20 6694 1900"
-],
-"website": "https://ncircletech.com"
 },
 "BASF": {
 "emails": [],
@@ -190,6 +200,39 @@
 ],
 "website": "https://www.zscaler.com:443"
 },
+"UniAthena": {
+"emails": [],
+"phones": [
+"+91 97155 87954"
+],
+"website": "https://uniathena.com"
+},
+"StoneX": {
+"emails": [
+"hr@stonex.it",
+"info@stonex.it",
+"sales@stonexamerica.com"
+],
+"phones": [],
+"website": "https://www.stonex.it"
+},
+"Madhive": {
+"emails": [
+"contact@madhive.com"
+],
+"phones": [],
+"website": "https://www.madhive.com"
+},
+"Tulip Group": {
+"emails": [
+"info@tulipgroup.in",
+"sales@tulipgroup.in"
+],
+"phones": [
+"+91 99991 01493"
+],
+"website": "https://www.tulipgroup.in"
+},
 "ZMTechnologies": {
 "emails": [
 "sales@zmtechnologies.com"
@@ -209,39 +252,6 @@
 ],
 "website": "https://www.aarnasystems.com"
 },
-"UniAthena": {
-"emails": [],
-"phones": [
-"+91 97155 87954"
-],
-"website": "https://uniathena.com"
-},
-"StoneX": {
-"emails": [
-"hr@stonex.it",
-"info@stonex.it",
-"sales@stonexamerica.com"
-],
-"phones": [],
-"website": "https://www.stonex.it"
-},
-"Tulip Group": {
-"emails": [
-"info@tulipgroup.in",
-"sales@tulipgroup.in"
-],
-"phones": [
-"+91 99991 01493"
-],
-"website": "https://www.tulipgroup.in"
-},
-"Madhive": {
-"emails": [
-"contact@madhive.com"
-],
-"phones": [],
-"website": "https://www.madhive.com"
-},
 "Phoenix": {
 "emails": [],
 "phones": [
@@ -257,7 +267,10 @@
 "careers@lodhagroup.com"
 ],
 "phones": [
-"+91 82910 26005"
+"+91 22 6716 1111",
+"+91 82910 26005",
+"+91 22 6133 4400",
+"+91 22 6773 7373"
 ],
 "website": "https://www.lodhagroup.com"
 },
@@ -308,13 +321,6 @@
 ],
 "website": "https://artingdigital.com"
 },
-"ProcDNA": {
-"emails": [
-"info@procdna.com"
-],
-"phones": [],
-"website": "https://www.procdna.com"
-},
 "Sistema.bio": {
 "emails": [
 "info@biosostenible.ar",
@@ -325,6 +331,13 @@
 "+91 96076 06660"
 ],
 "website": "https://sistema.bio"
+},
+"ProcDNA": {
+"emails": [
+"info@procdna.com"
+],
+"phones": [],
+"website": "https://www.procdna.com"
 },
 "Payatu": {
 "emails": [
@@ -403,13 +416,6 @@
 ],
 "website": "https://www.teamplus.in"
 },
-"Sid's Farm": {
-"emails": [],
-"phones": [
-"+91 80080 02152"
-],
-"website": "https://sidsfarm.com"
-},
 "Bynry": {
 "emails": [
 "contact@bynry.io",
@@ -430,6 +436,13 @@
 ],
 "website": "https://vidushiinfotech.com"
 },
+"Sid's Farm": {
+"emails": [],
+"phones": [
+"+91 80080 02152"
+],
+"website": "https://sidsfarm.com"
+},
 "BrandMuscle": {
 "emails": [],
 "phones": [
@@ -444,6 +457,31 @@
 ],
 "phones": [],
 "website": "https://www.copods.co"
+},
+"IntegriChain": {
+"emails": [
+"sales@integrichain.com",
+"support@integrichain.com"
+],
+"phones": [],
+"website": "https://www.integrichain.com"
+},
+"Medtronic": {
+"emails": [],
+"phones": [
+"1800 551 5544",
+"1800 929 4043"
+],
+"website": "https://www.medtronic.com"
+},
+"Abmiro": {
+"emails": [
+"info@abmiro.com"
+],
+"phones": [
+"+91 70208 25494"
+],
+"website": "https://abmiro.com"
 },
 "Employee Hire": {
 "emails": [
@@ -535,7 +573,7 @@
 ],
 "website": "https://hmadworld.com"
 },
-"pattern": {
+"Pattern": {
 "emails": [
 "hello@pattern.com"
 ],
@@ -558,6 +596,16 @@
 ],
 "phones": [],
 "website": "https://www.papertrue.com"
+},
+"Leapswitch Networks Pvt Ltd": {
+"emails": [
+"sales@leapswitch.com",
+"support@leapswitch.com"
+],
+"phones": [
+"+91 95996 56657"
+],
+"website": "https://www.leapswitch.com"
 },
 "Moh Maaya Media": {
 "emails": [
