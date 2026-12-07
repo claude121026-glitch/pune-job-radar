@@ -163,13 +163,6 @@
 ],
 "website": "https://www.allianceinternational.co.in"
 },
-"Dhan (Raise)": {
-"emails": [],
-"phones": [
-"+91 86557 40961"
-],
-"website": "https://dhan.co"
-},
 "CyberFrat": {
 "emails": [
 "info@cyberfrat.com"
@@ -178,6 +171,13 @@
 "+91 89270 02700"
 ],
 "website": "https://cyberfrat.com"
+},
+"Dhan (Raise)": {
+"emails": [],
+"phones": [
+"+91 86557 40961"
+],
+"website": "https://dhan.co"
 },
 "Hudson Manpower": {
 "emails": [
@@ -260,15 +260,6 @@
 ],
 "website": "https://www.hdbfs.com"
 },
-"Talent Zone Consultant": {
-"emails": [
-"info@talentzoneconsultant.com"
-],
-"phones": [
-"+91 78928 03570"
-],
-"website": "https://www.talentzoneconsultant.com"
-},
 "SEED Global Education": {
 "emails": [
 "info@seedglobaleducation.com"
@@ -277,6 +268,15 @@
 "+91 85916 24998"
 ],
 "website": "https://seedglobaleducation.com"
+},
+"Talent Zone Consultant": {
+"emails": [
+"info@talentzoneconsultant.com"
+],
+"phones": [
+"+91 78928 03570"
+],
+"website": "https://www.talentzoneconsultant.com"
 },
 "GE HealthCare": {
 "emails": [],
@@ -311,22 +311,6 @@
 ],
 "website": "https://content-whale.com"
 },
-"Axis My India": {
-"emails": [
-"info@axismyindia.org"
-],
-"phones": [
-"+91 22 4321 8866"
-],
-"website": "https://axismyindia.org"
-},
-"Workers Town": {
-"emails": [
-"info@workerstown.com"
-],
-"phones": [],
-"website": "https://workerstown.com"
-},
 "Asian Heart Institute": {
 "emails": [
 "info@ahirc.com"
@@ -338,6 +322,22 @@
 "+91 22 6698 6536"
 ],
 "website": "https://asianheartinstitute.org"
+},
+"Workers Town": {
+"emails": [
+"info@workerstown.com"
+],
+"phones": [],
+"website": "https://workerstown.com"
+},
+"Axis My India": {
+"emails": [
+"info@axismyindia.org"
+],
+"phones": [
+"+91 22 4321 8866"
+],
+"website": "https://axismyindia.org"
 },
 "Elchemy": {
 "emails": [
@@ -353,14 +353,12 @@
 ],
 "website": "https://www.axis.bank.in"
 },
-"NVIDIA": {
-"emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@digitalrealty.com"
+"Growisto": {
+"emails": [],
+"phones": [
+"+91 88282 72657"
 ],
-"phones": [],
-"website": "https://www.nvidia.com"
+"website": "https://www.growisto.com"
 },
 "Trip Jack": {
 "emails": [],
@@ -388,12 +386,14 @@
 ],
 "website": "https://drdento.com"
 },
-"Growisto": {
-"emails": [],
-"phones": [
-"+91 88282 72657"
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@digitalrealty.com"
 ],
-"website": "https://www.growisto.com"
+"phones": [],
+"website": "https://www.nvidia.com"
 },
 "Kuku FM": {
 "emails": [
@@ -432,15 +432,6 @@
 "phones": [],
 "website": "https://www.stayvista.com"
 },
-"Arting Digital": {
-"emails": [
-"info@artingdigital.com"
-],
-"phones": [
-"+91 84274 18828"
-],
-"website": "https://artingdigital.com"
-},
 "CliqHR Recruitment Services": {
 "emails": [
 "careers@cliqhr.co.in",
@@ -451,6 +442,15 @@
 "+91 80569 69674"
 ],
 "website": "https://www.cliqhr.com"
+},
+"Arting Digital": {
+"emails": [
+"info@artingdigital.com"
+],
+"phones": [
+"+91 84274 18828"
+],
+"website": "https://artingdigital.com"
 },
 "Aurum PropTech": {
 "emails": [
@@ -598,6 +598,59 @@
 ],
 "website": "https://prudenttec.com"
 },
+"Unifynd Labs (U.LABS)": {
+"emails": [
+"hello@unifyndlabs.com"
+],
+"phones": [
+"+91 22 6741 1191"
+],
+"website": "https://www.unifyndlabs.com"
+},
+"Crizzen": {
+"emails": [
+"info@crizzen.com"
+],
+"phones": [
+"+91 85050 55225",
+"+91 70195 80822"
+],
+"website": "https://crizzen.com"
+},
+"Ease My Expo": {
+"emails": [
+"hello@easemyexpo.in"
+],
+"phones": [
+"+91 78998 70113"
+],
+"website": "https://www.easemyexpo.com"
+},
+"Velocity Consultancy": {
+"emails": [
+"info@velocityconsultancy.com"
+],
+"phones": [
+"+91 93215 92734"
+],
+"website": "https://www.velocityconsultancy.com"
+},
+"TeamNest": {
+"emails": [
+"sales@teamnest.com"
+],
+"phones": [
+"+91 91378 66322"
+],
+"website": "https://www.teamnest.com"
+},
+"Finnovate": {
+"emails": [
+"hello@finnovate.in"
+],
+"phones": [],
+"website": "https://www.finnovate.in"
+},
 "Filmymantra": {
 "emails": [
 "info@filmymantra.com"
@@ -621,6 +674,13 @@
 ],
 "website": "https://catking.in"
 },
+"Evogue Media LLP": {
+"emails": [
+"info@evoguemedia.com"
+],
+"phones": [],
+"website": "https://evoguemedia.com"
+},
 "Havas": {
 "emails": [
 "connect@havas.com"
@@ -628,23 +688,22 @@
 "phones": [],
 "website": "https://www.havas.com"
 },
-"Ease My Expo": {
+"DENTATHOME PRIVATE LIMITED": {
 "emails": [
-"hello@easemyexpo.in"
+"info@dentathome.com"
 ],
 "phones": [
-"+91 78998 70113"
+"+91 87880 21573",
+"+91 96199 19458"
 ],
-"website": "https://www.easemyexpo.com"
+"website": "https://dentathome.com"
 },
-"Velocity Consultancy": {
+"Proximity Works": {
 "emails": [
-"info@velocityconsultancy.com"
+"hello@proximity.tech"
 ],
-"phones": [
-"+91 93215 92734"
-],
-"website": "https://www.velocityconsultancy.com"
+"phones": [],
+"website": "https://proximity.tech"
 },
 "Leapswitch Networks Pvt Ltd": {
 "emails": [
@@ -672,65 +731,6 @@
 ],
 "website": "https://viewpointpublicrelations.com"
 },
-"Crizzen": {
-"emails": [
-"info@crizzen.com"
-],
-"phones": [
-"+91 85050 55225",
-"+91 70195 80822"
-],
-"website": "https://crizzen.com"
-},
-"Unifynd Labs (U.LABS)": {
-"emails": [
-"hello@unifyndlabs.com"
-],
-"phones": [
-"+91 22 6741 1191"
-],
-"website": "https://www.unifyndlabs.com"
-},
-"TeamNest": {
-"emails": [
-"sales@teamnest.com"
-],
-"phones": [
-"+91 91378 66322"
-],
-"website": "https://www.teamnest.com"
-},
-"Evogue Media LLP": {
-"emails": [
-"info@evoguemedia.com"
-],
-"phones": [],
-"website": "https://evoguemedia.com"
-},
-"DENTATHOME PRIVATE LIMITED": {
-"emails": [
-"info@dentathome.com"
-],
-"phones": [
-"+91 87880 21573",
-"+91 96199 19458"
-],
-"website": "https://dentathome.com"
-},
-"Proximity Works": {
-"emails": [
-"hello@proximity.tech"
-],
-"phones": [],
-"website": "https://proximity.tech"
-},
-"Finnovate": {
-"emails": [
-"hello@finnovate.in"
-],
-"phones": [],
-"website": "https://www.finnovate.in"
-},
 "TimesPro": {
 "emails": [],
 "phones": [
@@ -746,12 +746,5 @@
 "+91 89768 18567"
 ],
 "website": "https://redragaa.com"
-},
-"Kerten Hospitality": {
-"emails": [
-"info@kertenhospitality.com"
-],
-"phones": [],
-"website": "https://www.kertenhospitality.com"
 }
 }
