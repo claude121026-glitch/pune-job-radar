@@ -1,4 +1,35 @@
 {
+"Veena World": {
+"emails": [],
+"phones": [
+"1800 313 5555",
+"+91 88799 72221"
+],
+"website": "https://www.veenaworld.com:443"
+},
+"Beiersdorf": {
+"emails": [
+"contact.at0064@beiersdorf.com",
+"contact.ath@beiersdorf.com",
+"contact.bratislava@beiersdorf.com",
+"contact.brussels@beiersdorf.com"
+],
+"phones": [
+"+91 92333 02559"
+],
+"website": "https://www.beiersdorf.com"
+},
+"JioStar": {
+"emails": [
+"hello@jiostar.com"
+],
+"phones": [
+"+91 22 6630 5555",
+"+91 22 6265 4451",
+"+91 22 6265 4040"
+],
+"website": "https://www.jiostar.com"
+},
 "Ketto": {
 "emails": [
 "info@ketto.org"
@@ -62,17 +93,6 @@
 "+91 70394 99499"
 ],
 "website": "https://atomberg.com"
-},
-"JioStar": {
-"emails": [
-"hello@jiostar.com"
-],
-"phones": [
-"+91 22 6630 5555",
-"+91 22 6265 4451",
-"+91 22 6265 4040"
-],
-"website": "https://www.jiostar.com"
 },
 "Boolean Staffing Recruitment Solutions Pvt Ltd": {
 "emails": [
@@ -240,15 +260,6 @@
 ],
 "website": "https://www.hdbfs.com"
 },
-"SEED Global Education": {
-"emails": [
-"info@seedglobaleducation.com"
-],
-"phones": [
-"+91 85916 24998"
-],
-"website": "https://seedglobaleducation.com"
-},
 "Talent Zone Consultant": {
 "emails": [
 "info@talentzoneconsultant.com"
@@ -257,6 +268,15 @@
 "+91 78928 03570"
 ],
 "website": "https://www.talentzoneconsultant.com"
+},
+"SEED Global Education": {
+"emails": [
+"info@seedglobaleducation.com"
+],
+"phones": [
+"+91 85916 24998"
+],
+"website": "https://seedglobaleducation.com"
 },
 "GE HealthCare": {
 "emails": [],
@@ -291,6 +311,22 @@
 ],
 "website": "https://content-whale.com"
 },
+"Axis My India": {
+"emails": [
+"info@axismyindia.org"
+],
+"phones": [
+"+91 22 4321 8866"
+],
+"website": "https://axismyindia.org"
+},
+"Workers Town": {
+"emails": [
+"info@workerstown.com"
+],
+"phones": [],
+"website": "https://workerstown.com"
+},
 "Asian Heart Institute": {
 "emails": [
 "info@ahirc.com"
@@ -302,22 +338,6 @@
 "+91 22 6698 6536"
 ],
 "website": "https://asianheartinstitute.org"
-},
-"Workers Town": {
-"emails": [
-"info@workerstown.com"
-],
-"phones": [],
-"website": "https://workerstown.com"
-},
-"Axis My India": {
-"emails": [
-"info@axismyindia.org"
-],
-"phones": [
-"+91 22 4321 8866"
-],
-"website": "https://axismyindia.org"
 },
 "Elchemy": {
 "emails": [
@@ -332,6 +352,15 @@
 "+91 70361 65000"
 ],
 "website": "https://www.axis.bank.in"
+},
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
 },
 "Trip Jack": {
 "emails": [],
@@ -358,15 +387,6 @@
 "+91 70455 19999"
 ],
 "website": "https://drdento.com"
-},
-"NVIDIA": {
-"emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@digitalrealty.com"
-],
-"phones": [],
-"website": "https://www.nvidia.com"
 },
 "Growisto": {
 "emails": [],
@@ -578,52 +598,6 @@
 ],
 "website": "https://prudenttec.com"
 },
-"Crizzen": {
-"emails": [
-"info@crizzen.com"
-],
-"phones": [
-"+91 85050 55225",
-"+91 70195 80822"
-],
-"website": "https://crizzen.com"
-},
-"Ease My Expo": {
-"emails": [
-"hello@easemyexpo.in"
-],
-"phones": [
-"+91 78998 70113"
-],
-"website": "https://www.easemyexpo.com"
-},
-"Velocity Consultancy": {
-"emails": [
-"info@velocityconsultancy.com"
-],
-"phones": [
-"+91 93215 92734"
-],
-"website": "https://www.velocityconsultancy.com"
-},
-"Unifynd Labs (U.LABS)": {
-"emails": [
-"hello@unifyndlabs.com"
-],
-"phones": [
-"+91 22 6741 1191"
-],
-"website": "https://www.unifyndlabs.com"
-},
-"TeamNest": {
-"emails": [
-"sales@teamnest.com"
-],
-"phones": [
-"+91 91378 66322"
-],
-"website": "https://www.teamnest.com"
-},
 "Filmymantra": {
 "emails": [
 "info@filmymantra.com"
@@ -647,13 +621,6 @@
 ],
 "website": "https://catking.in"
 },
-"Evogue Media LLP": {
-"emails": [
-"info@evoguemedia.com"
-],
-"phones": [],
-"website": "https://evoguemedia.com"
-},
 "Havas": {
 "emails": [
 "connect@havas.com"
@@ -661,22 +628,23 @@
 "phones": [],
 "website": "https://www.havas.com"
 },
-"DENTATHOME PRIVATE LIMITED": {
+"Ease My Expo": {
 "emails": [
-"info@dentathome.com"
+"hello@easemyexpo.in"
 ],
 "phones": [
-"+91 87880 21573",
-"+91 96199 19458"
+"+91 78998 70113"
 ],
-"website": "https://dentathome.com"
+"website": "https://www.easemyexpo.com"
 },
-"Proximity Works": {
+"Velocity Consultancy": {
 "emails": [
-"hello@proximity.tech"
+"info@velocityconsultancy.com"
 ],
-"phones": [],
-"website": "https://proximity.tech"
+"phones": [
+"+91 93215 92734"
+],
+"website": "https://www.velocityconsultancy.com"
 },
 "Leapswitch Networks Pvt Ltd": {
 "emails": [
@@ -703,6 +671,58 @@
 "+91 22 6501 0895"
 ],
 "website": "https://viewpointpublicrelations.com"
+},
+"Crizzen": {
+"emails": [
+"info@crizzen.com"
+],
+"phones": [
+"+91 85050 55225",
+"+91 70195 80822"
+],
+"website": "https://crizzen.com"
+},
+"Unifynd Labs (U.LABS)": {
+"emails": [
+"hello@unifyndlabs.com"
+],
+"phones": [
+"+91 22 6741 1191"
+],
+"website": "https://www.unifyndlabs.com"
+},
+"TeamNest": {
+"emails": [
+"sales@teamnest.com"
+],
+"phones": [
+"+91 91378 66322"
+],
+"website": "https://www.teamnest.com"
+},
+"Evogue Media LLP": {
+"emails": [
+"info@evoguemedia.com"
+],
+"phones": [],
+"website": "https://evoguemedia.com"
+},
+"DENTATHOME PRIVATE LIMITED": {
+"emails": [
+"info@dentathome.com"
+],
+"phones": [
+"+91 87880 21573",
+"+91 96199 19458"
+],
+"website": "https://dentathome.com"
+},
+"Proximity Works": {
+"emails": [
+"hello@proximity.tech"
+],
+"phones": [],
+"website": "https://proximity.tech"
 },
 "Finnovate": {
 "emails": [

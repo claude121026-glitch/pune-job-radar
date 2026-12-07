@@ -1,4 +1,23 @@
 {
+"Wipro": {
+"emails": [
+"info@wipro.com"
+],
+"phones": [
+"+91 86286 28022",
+"+91 82801 66500",
+"+91 20 4625 6700",
+"+91 20 2293 3700"
+],
+"website": "https://www.wipro.com"
+},
+"Proconvis Consultants Private Limited": {
+"emails": [],
+"phones": [
+"+91 20 4140 5316"
+],
+"website": "https://proconvis.com"
+},
 "Sid's Farm": {
 "emails": [],
 "phones": [
@@ -19,13 +38,6 @@
 "+91 69910 10000"
 ],
 "website": "https://www.deutsche-bank.de"
-},
-"Proconvis Consultants Private Limited": {
-"emails": [],
-"phones": [
-"+91 20 4140 5316"
-],
-"website": "https://proconvis.com"
 },
 "Fulcrum Digital": {
 "emails": [
@@ -80,6 +92,31 @@
 ],
 "website": "https://www.tresvista.com"
 },
+"Coditude": {
+"emails": [
+"info@coditude.com"
+],
+"phones": [],
+"website": "https://www.coditude.com"
+},
+"Ncircletech": {
+"emails": [
+"info@ncircletech.com"
+],
+"phones": [
+"+91 20 6694 1900"
+],
+"website": "https://ncircletech.com"
+},
+"Gsource Technologies": {
+"emails": [
+"info@gsourcedata.com"
+],
+"phones": [
+"+91 20 6744 4000"
+],
+"website": "https://www.gsourcedata.com"
+},
 "Kotak Mahindra Bank": {
 "emails": [],
 "phones": [
@@ -114,31 +151,6 @@
 ],
 "website": "https://www.tatatelebusiness.com"
 },
-"Gsource Technologies": {
-"emails": [
-"info@gsourcedata.com"
-],
-"phones": [
-"+91 20 6744 4000"
-],
-"website": "https://www.gsourcedata.com"
-},
-"Coditude": {
-"emails": [
-"info@coditude.com"
-],
-"phones": [],
-"website": "https://www.coditude.com"
-},
-"Ncircletech": {
-"emails": [
-"info@ncircletech.com"
-],
-"phones": [
-"+91 20 6694 1900"
-],
-"website": "https://ncircletech.com"
-},
 "BASF": {
 "emails": [],
 "phones": [
@@ -170,6 +182,16 @@
 ],
 "website": "https://www.crowdstrike.com"
 },
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@bdc.is",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
+},
 "Echo Booom": {
 "emails": [
 "contact@echobooom.com",
@@ -200,16 +222,6 @@
 ],
 "website": "https://www.bajajhousingfinance.in"
 },
-"NVIDIA": {
-"emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@bdc.is",
-"sales@digitalrealty.com"
-],
-"phones": [],
-"website": "https://www.nvidia.com"
-},
 "Birlasoft": {
 "emails": [],
 "phones": [
@@ -227,6 +239,49 @@
 "+91 70872 16963"
 ],
 "website": "https://www.zscaler.com:443"
+},
+"UniAthena": {
+"emails": [],
+"phones": [
+"+91 97155 87954"
+],
+"website": "https://uniathena.com"
+},
+"StoneX": {
+"emails": [
+"hr@stonex.it",
+"info@stonex.it",
+"sales@stonexamerica.com"
+],
+"phones": [],
+"website": "https://www.stonex.it"
+},
+"ABS InfoTech Pvt. Ltd.": {
+"emails": [
+"info@absinfotech.co.in"
+],
+"phones": [
+"+91 91302 49995",
+"+91 97303 29207"
+],
+"website": "https://absinfotech.co.in"
+},
+"Madhive": {
+"emails": [
+"contact@madhive.com"
+],
+"phones": [],
+"website": "https://www.madhive.com"
+},
+"Tulip Group": {
+"emails": [
+"info@tulipgroup.in",
+"sales@tulipgroup.in"
+],
+"phones": [
+"+91 99991 01493"
+],
+"website": "https://www.tulipgroup.in"
 },
 "ZMTechnologies": {
 "emails": [
@@ -246,39 +301,6 @@
 "+91 85529 41234"
 ],
 "website": "https://www.aarnasystems.com"
-},
-"UniAthena": {
-"emails": [],
-"phones": [
-"+91 97155 87954"
-],
-"website": "https://uniathena.com"
-},
-"StoneX": {
-"emails": [
-"hr@stonex.it",
-"info@stonex.it",
-"sales@stonexamerica.com"
-],
-"phones": [],
-"website": "https://www.stonex.it"
-},
-"Tulip Group": {
-"emails": [
-"info@tulipgroup.in",
-"sales@tulipgroup.in"
-],
-"phones": [
-"+91 99991 01493"
-],
-"website": "https://www.tulipgroup.in"
-},
-"Madhive": {
-"emails": [
-"contact@madhive.com"
-],
-"phones": [],
-"website": "https://www.madhive.com"
 },
 "Phoenix": {
 "emails": [],
@@ -318,16 +340,6 @@
 ],
 "website": "https://exemplar.co.in"
 },
-"ABS InfoTech Pvt. Ltd.": {
-"emails": [
-"info@absinfotech.co.in"
-],
-"phones": [
-"+91 91302 49995",
-"+91 97303 29207"
-],
-"website": "https://absinfotech.co.in"
-},
 "Arting Digital": {
 "emails": [
 "info@artingdigital.com"
@@ -366,18 +378,6 @@
 ],
 "website": "https://payatu.ai"
 },
-"Wipro": {
-"emails": [
-"info@wipro.com"
-],
-"phones": [
-"+91 86286 28022",
-"+91 82801 66500",
-"+91 20 4625 6700",
-"+91 20 2293 3700"
-],
-"website": "https://www.wipro.com"
-},
 "Amura Marketing Technologies": {
 "emails": [
 "enquire@amuratech.com"
@@ -405,6 +405,14 @@
 ],
 "website": "https://www.entrata.com"
 },
+"Futurism Technologies": {
+"emails": [],
+"phones": [
+"+91 80006 51200",
+"+91 20 6712 0700"
+],
+"website": "https://www.futurismtechnologies.com"
+},
 "PadCare Labs": {
 "emails": [
 "info@padcarelabs.com",
@@ -414,14 +422,6 @@
 "+91 90228 22458"
 ],
 "website": "https://www.padcarelabs.com"
-},
-"Futurism Technologies": {
-"emails": [],
-"phones": [
-"+91 80006 51200",
-"+91 20 6712 0700"
-],
-"website": "https://www.futurismtechnologies.com"
 },
 "TeamPlus": {
 "emails": [
@@ -467,24 +467,6 @@
 "phones": [],
 "website": "https://www.copods.co"
 },
-"Employee Hire": {
-"emails": [
-"jobs.ecomm1@gmail.com"
-],
-"phones": [],
-"website": "https://www.employee-hire.com"
-},
-"DC Consultants": {
-"emails": [
-"hr@dcglobalworkforce.com",
-"info@dcconsultants.in"
-],
-"phones": [
-"+91 99873 87111",
-"+91 22 4123 4377"
-],
-"website": "https://dcglobalworkforce.com"
-},
 "IntegriChain": {
 "emails": [
 "sales@integrichain.com",
@@ -516,6 +498,24 @@
 "+91 70208 25494"
 ],
 "website": "https://abmiro.com"
+},
+"Employee Hire": {
+"emails": [
+"jobs.ecomm1@gmail.com"
+],
+"phones": [],
+"website": "https://www.employee-hire.com"
+},
+"DC Consultants": {
+"emails": [
+"hr@dcglobalworkforce.com",
+"info@dcconsultants.in"
+],
+"phones": [
+"+91 99873 87111",
+"+91 22 4123 4377"
+],
+"website": "https://dcglobalworkforce.com"
 },
 "Highrise Solutions LLP": {
 "emails": [
@@ -596,13 +596,6 @@
 "phones": [],
 "website": "https://www.pattern.com"
 },
-"PaperTrue": {
-"emails": [
-"support@papertrue.com"
-],
-"phones": [],
-"website": "https://www.papertrue.com"
-},
 "Growloc Private Limited": {
 "emails": [
 "contact@growloc.com"
@@ -611,6 +604,13 @@
 "+91 90110 14488"
 ],
 "website": "https://www.growloc.com"
+},
+"PaperTrue": {
+"emails": [
+"support@papertrue.com"
+],
+"phones": [],
+"website": "https://www.papertrue.com"
 },
 "Unbore Foods Pvt. Ltd.": {
 "emails": [
