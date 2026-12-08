@@ -1,4 +1,39 @@
 {
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@bdc.is",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
+},
+"Aarna Systems | Performance Driven Digital Marketing Agency": {
+"emails": [
+"info@aarnasystems.com"
+],
+"phones": [
+"+91 61798 21744",
+"+91 85529 41234"
+],
+"website": "https://www.aarnasystems.com"
+},
+"r3 Consultant": {
+"emails": [],
+"phones": [
+"+91 95799 96349",
+"+91 98509 81051"
+],
+"website": "https://r3consultant.com"
+},
+"TAO Architecture": {
+"emails": [],
+"phones": [
+"+91 74477 19343"
+],
+"website": "https://taoarchitecture.com"
+},
 "Zensar Technologies": {
 "emails": [
 "careers@zensar.com",
@@ -48,19 +83,19 @@
 ],
 "website": "https://www.wipro.com"
 },
-"TYZER TECHNOLOGIES": {
-"emails": [
-"info@tyzergroup.com"
-],
-"phones": [],
-"website": "https://tyzergroup.com"
-},
 "Proconvis Consultants Private Limited": {
 "emails": [],
 "phones": [
 "+91 20 4140 5316"
 ],
 "website": "https://proconvis.com"
+},
+"TYZER TECHNOLOGIES": {
+"emails": [
+"info@tyzergroup.com"
+],
+"phones": [],
+"website": "https://tyzergroup.com"
 },
 "Deutsche Bank": {
 "emails": [],
@@ -122,40 +157,6 @@
 ],
 "website": "https://www.tresvista.com"
 },
-"Kotak Mahindra Bank": {
-"emails": [],
-"phones": [
-"1800 209 0000",
-"+91 22 6204 2001",
-"1800 209 8800",
-"1800 266 4545"
-],
-"website": "https://www.kotak.bank.in"
-},
-"SBI Card": {
-"emails": [],
-"phones": [
-"+91 80393 56050",
-"1800 180 1290"
-],
-"website": "https://www.sbicard.com"
-},
-"Energy Exemplar": {
-"emails": [
-"support@energyexemplar.com"
-],
-"phones": [],
-"website": "https://www.energyexemplar.com"
-},
-"Tata Teleservices": {
-"emails": [],
-"phones": [
-"1800 266 1800",
-"1800 410 1800",
-"1800 266 1515"
-],
-"website": "https://www.tatatelebusiness.com"
-},
 "Gsource Technologies": {
 "emails": [
 "info@gsourcedata.com"
@@ -190,6 +191,40 @@
 "1800 426 8696"
 ],
 "website": "https://www.basf.com"
+},
+"Kotak Mahindra Bank": {
+"emails": [],
+"phones": [
+"1800 209 0000",
+"+91 22 6204 2001",
+"1800 209 8800",
+"1800 266 4545"
+],
+"website": "https://www.kotak.bank.in"
+},
+"SBI Card": {
+"emails": [],
+"phones": [
+"+91 80393 56050",
+"1800 180 1290"
+],
+"website": "https://www.sbicard.com"
+},
+"Energy Exemplar": {
+"emails": [
+"support@energyexemplar.com"
+],
+"phones": [],
+"website": "https://www.energyexemplar.com"
+},
+"Tata Teleservices": {
+"emails": [],
+"phones": [
+"1800 266 1800",
+"1800 410 1800",
+"1800 266 1515"
+],
+"website": "https://www.tatatelebusiness.com"
 },
 "Echo Booom": {
 "emails": [
@@ -231,16 +266,6 @@
 ],
 "website": "https://www.bajajhousingfinance.in"
 },
-"NVIDIA": {
-"emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@bdc.is",
-"sales@digitalrealty.com"
-],
-"phones": [],
-"website": "https://www.nvidia.com"
-},
 "Zscaler": {
 "emails": [],
 "phones": [
@@ -248,25 +273,6 @@
 "+91 70872 16963"
 ],
 "website": "https://www.zscaler.com:443"
-},
-"ZMTechnologies": {
-"emails": [
-"sales@zmtechnologies.com"
-],
-"phones": [
-"+91 70660 28888"
-],
-"website": "https://zmtechnologies.com"
-},
-"Aarna Systems": {
-"emails": [
-"info@aarnasystems.com"
-],
-"phones": [
-"+91 61798 21744",
-"+91 85529 41234"
-],
-"website": "https://www.aarnasystems.com"
 },
 "UniAthena": {
 "emails": [],
@@ -283,16 +289,6 @@
 ],
 "phones": [],
 "website": "https://www.stonex.it"
-},
-"Tulip Group": {
-"emails": [
-"info@tulipgroup.in",
-"sales@tulipgroup.in"
-],
-"phones": [
-"+91 99991 01493"
-],
-"website": "https://www.tulipgroup.in"
 },
 "Madhive": {
 "emails": [
@@ -311,6 +307,25 @@
 ],
 "website": "https://www.phoenix.gov"
 },
+"ZMTechnologies": {
+"emails": [
+"sales@zmtechnologies.com"
+],
+"phones": [
+"+91 70660 28888"
+],
+"website": "https://zmtechnologies.com"
+},
+"Tulip Group": {
+"emails": [
+"info@tulipgroup.in",
+"sales@tulipgroup.in"
+],
+"phones": [
+"+91 99991 01493"
+],
+"website": "https://www.tulipgroup.in"
+},
 "ABS InfoTech Pvt. Ltd.": {
 "emails": [
 "info@absinfotech.co.in"
@@ -328,18 +343,6 @@
 "phones": [],
 "website": "https://creliohealth.com"
 },
-"Lodha": {
-"emails": [
-"careers@lodhagroup.com"
-],
-"phones": [
-"+91 22 6716 1111",
-"+91 82910 26005",
-"+91 22 6133 4400",
-"+91 22 6773 7373"
-],
-"website": "https://www.lodhagroup.com"
-},
 "Arting Digital": {
 "emails": [
 "info@artingdigital.com"
@@ -348,6 +351,13 @@
 "+91 84274 18828"
 ],
 "website": "https://artingdigital.com"
+},
+"ProcDNA": {
+"emails": [
+"info@procdna.com"
+],
+"phones": [],
+"website": "https://www.procdna.com"
 },
 "Sistema.bio": {
 "emails": [
@@ -359,13 +369,6 @@
 "+91 96076 06660"
 ],
 "website": "https://sistema.bio"
-},
-"ProcDNA": {
-"emails": [
-"info@procdna.com"
-],
-"phones": [],
-"website": "https://www.procdna.com"
 },
 "Payatu": {
 "emails": [
@@ -396,6 +399,14 @@
 ],
 "website": "https://www.fidelsoftech.com"
 },
+"Futurism Technologies": {
+"emails": [],
+"phones": [
+"+91 80006 51200",
+"+91 20 6712 0700"
+],
+"website": "https://www.futurismtechnologies.com"
+},
 "PadCare Labs": {
 "emails": [
 "info@padcarelabs.com",
@@ -405,14 +416,6 @@
 "+91 90228 22458"
 ],
 "website": "https://www.padcarelabs.com"
-},
-"Futurism Technologies": {
-"emails": [],
-"phones": [
-"+91 80006 51200",
-"+91 20 6712 0700"
-],
-"website": "https://www.futurismtechnologies.com"
 },
 "TeamPlus": {
 "emails": [
@@ -501,17 +504,6 @@
 ],
 "website": "https://dcglobalworkforce.com"
 },
-"Indovance Private Limited": {
-"emails": [
-"career@indovance.com",
-"info@indovance.com",
-"support@indovance.com"
-],
-"phones": [
-"+91 91754 46719"
-],
-"website": "https://indovance.com"
-},
 "Kozy Corner": {
 "emails": [],
 "phones": [
@@ -527,6 +519,17 @@
 ],
 "phones": [],
 "website": "https://nice-services.aero"
+},
+"Indovance Private Limited": {
+"emails": [
+"career@indovance.com",
+"info@indovance.com",
+"support@indovance.com"
+],
+"phones": [
+"+91 91754 46719"
+],
+"website": "https://indovance.com"
 },
 "Purple Corp": {
 "emails": [
@@ -583,6 +586,13 @@
 ],
 "website": "https://www.unborefoods.com"
 },
+"PaperTrue": {
+"emails": [
+"support@papertrue.com"
+],
+"phones": [],
+"website": "https://www.papertrue.com"
+},
 "Growloc Private Limited": {
 "emails": [
 "contact@growloc.com"
@@ -591,13 +601,6 @@
 "+91 90110 14488"
 ],
 "website": "https://www.growloc.com"
-},
-"PaperTrue": {
-"emails": [
-"support@papertrue.com"
-],
-"phones": [],
-"website": "https://www.papertrue.com"
 },
 "Leapswitch Networks Pvt Ltd": {
 "emails": [
