@@ -1,13 +1,25 @@
 {
-"NVIDIA": {
+"Mittal": {
 "emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@bdc.is",
-"sales@digitalrealty.com"
+"sales@mittal.com"
 ],
-"phones": [],
-"website": "https://www.nvidia.com"
+"phones": [
+"+91 20 0177 0250"
+],
+"website": "https://www.mittal.com"
+},
+"CrowdStrike": {
+"emails": [
+"info@crowdstrike.com",
+"recruiting@crowdstrike.com"
+],
+"phones": [
+"+91 88851 28906",
+"+91 80092 50324",
+"+91 80086 53222",
+"+91 64987 17815"
+],
+"website": "https://www.crowdstrike.com"
 },
 "Aarna Systems | Performance Driven Digital Marketing Agency": {
 "emails": [
@@ -18,6 +30,16 @@
 "+91 85529 41234"
 ],
 "website": "https://www.aarnasystems.com"
+},
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@bdc.is",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
 },
 "r3 Consultant": {
 "emails": [],
@@ -41,19 +63,6 @@
 ],
 "phones": [],
 "website": "https://www.zensar.com"
-},
-"CrowdStrike": {
-"emails": [
-"info@crowdstrike.com",
-"recruiting@crowdstrike.com"
-],
-"phones": [
-"+91 88851 28906",
-"+91 80092 50324",
-"+91 80086 53222",
-"+91 64987 17815"
-],
-"website": "https://www.crowdstrike.com"
 },
 "Entrata": {
 "emails": [
@@ -127,15 +136,6 @@
 ],
 "phones": [],
 "website": "https://ascendion.com"
-},
-"Verve Square Technologies": {
-"emails": [
-"sales@verve-square.com"
-],
-"phones": [
-"+91 70303 83783"
-],
-"website": "https://vervesquare.com"
 },
 "Prometteur Solutions Pvt. Ltd.": {
 "emails": [
@@ -239,13 +239,6 @@
 ],
 "website": "https://echobooom.com"
 },
-"Workers Town": {
-"emails": [
-"info@workerstown.com"
-],
-"phones": [],
-"website": "https://workerstown.com"
-},
 "Birlasoft": {
 "emails": [],
 "phones": [
@@ -255,6 +248,13 @@
 "+91 98991 95348"
 ],
 "website": "https://www.birlasoft.com"
+},
+"Workers Town": {
+"emails": [
+"info@workerstown.com"
+],
+"phones": [],
+"website": "https://workerstown.com"
 },
 "Bajaj Finance": {
 "emails": [],
@@ -297,6 +297,23 @@
 "phones": [],
 "website": "https://www.madhive.com"
 },
+"ABS InfoTech Pvt. Ltd.": {
+"emails": [
+"info@absinfotech.co.in"
+],
+"phones": [
+"+91 91302 49995",
+"+91 97303 29207"
+],
+"website": "https://absinfotech.co.in"
+},
+"CrelioHealth": {
+"emails": [
+"info@creliohealth.com"
+],
+"phones": [],
+"website": "https://creliohealth.com"
+},
 "Phoenix": {
 "emails": [],
 "phones": [
@@ -326,23 +343,6 @@
 ],
 "website": "https://www.tulipgroup.in"
 },
-"ABS InfoTech Pvt. Ltd.": {
-"emails": [
-"info@absinfotech.co.in"
-],
-"phones": [
-"+91 91302 49995",
-"+91 97303 29207"
-],
-"website": "https://absinfotech.co.in"
-},
-"CrelioHealth": {
-"emails": [
-"info@creliohealth.com"
-],
-"phones": [],
-"website": "https://creliohealth.com"
-},
 "Arting Digital": {
 "emails": [
 "info@artingdigital.com"
@@ -351,13 +351,6 @@
 "+91 84274 18828"
 ],
 "website": "https://artingdigital.com"
-},
-"ProcDNA": {
-"emails": [
-"info@procdna.com"
-],
-"phones": [],
-"website": "https://www.procdna.com"
 },
 "Sistema.bio": {
 "emails": [
@@ -369,6 +362,13 @@
 "+91 96076 06660"
 ],
 "website": "https://sistema.bio"
+},
+"ProcDNA": {
+"emails": [
+"info@procdna.com"
+],
+"phones": [],
+"website": "https://www.procdna.com"
 },
 "Payatu": {
 "emails": [
@@ -399,14 +399,6 @@
 ],
 "website": "https://www.fidelsoftech.com"
 },
-"Futurism Technologies": {
-"emails": [],
-"phones": [
-"+91 80006 51200",
-"+91 20 6712 0700"
-],
-"website": "https://www.futurismtechnologies.com"
-},
 "PadCare Labs": {
 "emails": [
 "info@padcarelabs.com",
@@ -416,6 +408,14 @@
 "+91 90228 22458"
 ],
 "website": "https://www.padcarelabs.com"
+},
+"Futurism Technologies": {
+"emails": [],
+"phones": [
+"+91 80006 51200",
+"+91 20 6712 0700"
+],
+"website": "https://www.futurismtechnologies.com"
 },
 "TeamPlus": {
 "emails": [
@@ -586,13 +586,6 @@
 ],
 "website": "https://www.unborefoods.com"
 },
-"PaperTrue": {
-"emails": [
-"support@papertrue.com"
-],
-"phones": [],
-"website": "https://www.papertrue.com"
-},
 "Growloc Private Limited": {
 "emails": [
 "contact@growloc.com"
@@ -601,6 +594,13 @@
 "+91 90110 14488"
 ],
 "website": "https://www.growloc.com"
+},
+"PaperTrue": {
+"emails": [
+"support@papertrue.com"
+],
+"phones": [],
+"website": "https://www.papertrue.com"
 },
 "Leapswitch Networks Pvt Ltd": {
 "emails": [
@@ -666,15 +666,6 @@
 "+91 92721 95854"
 ],
 "website": "https://stratadigitalgeeks.in"
-},
-"HM AD World P Limited": {
-"emails": [
-"marketing@hmadworld.com"
-],
-"phones": [
-"+91 70830 63378"
-],
-"website": "https://hmadworld.com"
 },
 "Druva": {
 "emails": [],
