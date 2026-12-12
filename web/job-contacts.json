@@ -1,4 +1,107 @@
 {
+"r3 Consultant": {
+"emails": [],
+"phones": [
+"+91 95799 96349",
+"+91 98509 81051"
+],
+"website": "https://r3consultant.com"
+},
+"2coms": {
+"emails": [],
+"phones": [
+"+91 80487 66688",
+"+91 81011 22022",
+"+91 91473 33168"
+],
+"website": "https://2coms.com"
+},
+"Acme Services Private Limited": {
+"emails": [
+"careers@acme-services.in"
+],
+"phones": [
+"+91 22 3513 7518"
+],
+"website": "https://www.acme-services.in"
+},
+"Qualys": {
+"emails": [],
+"phones": [
+"1800 745 4355",
+"+91 64980 10037",
+"1800 130 1946",
+"+91 90289 05640"
+],
+"website": "https://www.qualys.com"
+},
+"Kotak Mahindra Bank": {
+"emails": [],
+"phones": [
+"1800 209 0000",
+"+91 22 6204 2001",
+"1800 209 8800",
+"1800 266 4545"
+],
+"website": "https://www.kotak.bank.in"
+},
+"Legrand": {
+"emails": [
+"hello.ocl@ocl.com",
+"info@focalpointlights.com",
+"info@kenall.com",
+"info@starlinepower.com"
+],
+"phones": [
+"+91 87729 53472",
+"+91 77324 79494",
+"1800 433 6745",
+"1800 934 5432"
+],
+"website": "https://www.legrand.us"
+},
+"Arting Digital Private Limited": {
+"emails": [
+"info@artingdigital.com"
+],
+"phones": [
+"+91 84274 18828"
+],
+"website": "https://artingdigital.com"
+},
+"Bajaj Finance": {
+"emails": [],
+"phones": [
+"+91 22 4529 7300",
+"+91 20 6910 5935",
+"+91 96070 25035",
+"+91 20 7187 8321"
+],
+"website": "https://www.bajajhousingfinance.in"
+},
+"Amura Marketing Technologies": {
+"emails": [
+"enquire@amuratech.com"
+],
+"phones": [
+"+91 85302 33394"
+],
+"website": "https://www.amuratech.com"
+},
+"G2Design Interior": {
+"emails": [],
+"phones": [
+"+91 91687 40555"
+],
+"website": "https://g2designinterior.com"
+},
+"Proconvis Consultants Private Limited": {
+"emails": [],
+"phones": [
+"+91 20 4140 5316"
+],
+"website": "https://proconvis.com"
+},
 "Verve Advisory Private Limited": {
 "emails": [
 "info@verveadvisory.com",
@@ -16,44 +119,12 @@
 ],
 "website": "https://www.tredence.com"
 },
-"Osumare": {
-"emails": [
-"hello@osumare.com",
-"hello@osumare.in",
-"hr@osumare.in"
-],
-"phones": [
-"+91 84598 76226",
-"+91 98904 00646",
-"+91 96041 53943"
-],
-"website": "https://osumare.com"
-},
-"Amura Marketing Technologies": {
-"emails": [
-"enquire@amuratech.com"
-],
-"phones": [
-"+91 85302 33394"
-],
-"website": "https://www.amuratech.com"
-},
 "BeyondWalls": {
 "emails": [
 "support@beyondwalls.com"
 ],
 "phones": [],
 "website": "https://www.beyondwalls.com"
-},
-"Qualys": {
-"emails": [],
-"phones": [
-"1800 745 4355",
-"+91 64980 10037",
-"1800 130 1946",
-"+91 90289 05640"
-],
-"website": "https://www.qualys.com"
 },
 "Simplify360": {
 "emails": [],
@@ -71,6 +142,19 @@
 "+91 70281 11820"
 ],
 "website": "https://baxture.com"
+},
+"Osumare": {
+"emails": [
+"hello@osumare.com",
+"hello@osumare.in",
+"hr@osumare.in"
+],
+"phones": [
+"+91 84598 76226",
+"+91 98904 00646",
+"+91 96041 53943"
+],
+"website": "https://osumare.com"
 },
 "Vidushi Infotech": {
 "emails": [
@@ -115,6 +199,46 @@
 ],
 "website": "https://www.tresvista.com"
 },
+"Tata Teleservices": {
+"emails": [],
+"phones": [
+"1800 266 1800",
+"1800 410 1800",
+"1800 266 1515"
+],
+"website": "https://www.tatatelebusiness.com"
+},
+"Aarna Systems | Performance Driven Digital Marketing Agency": {
+"emails": [
+"info@aarnasystems.com"
+],
+"phones": [
+"+91 61798 21744",
+"+91 85529 41234"
+],
+"website": "https://www.aarnasystems.com"
+},
+"Gsource Technologies Private Limited": {
+"emails": [
+"info@gsourcedata.com"
+],
+"phones": [
+"+91 20 6744 4000"
+],
+"website": "https://www.gsourcedata.com"
+},
+"Johnson Controls": {
+"emails": [
+"inquiry@jci.com"
+],
+"phones": [
+"+91 86622 72750",
+"1800 275 5676",
+"+91 88874 67539",
+"+91 80028 92647"
+],
+"website": "https://www.johnsoncontrols.com"
+},
 "Futurism Technologies": {
 "emails": [],
 "phones": [
@@ -150,25 +274,6 @@
 "+91 20 0177 0250"
 ],
 "website": "https://www.mittal.com"
-},
-"Aarna Systems": {
-"emails": [
-"info@aarnasystems.com"
-],
-"phones": [
-"+91 61798 21744",
-"+91 85529 41234"
-],
-"website": "https://www.aarnasystems.com"
-},
-"Arting Digital": {
-"emails": [
-"info@artingdigital.com"
-],
-"phones": [
-"+91 84274 18828"
-],
-"website": "https://artingdigital.com"
 },
 "UniAthena": {
 "emails": [],
@@ -246,15 +351,6 @@
 ],
 "website": "https://www.tulipgroup.in"
 },
-"Gsource Technologies": {
-"emails": [
-"info@gsourcedata.com"
-],
-"phones": [
-"+91 20 6744 4000"
-],
-"website": "https://www.gsourcedata.com"
-},
 "Madhive": {
 "emails": [
 "contact@madhive.com"
@@ -279,16 +375,6 @@
 ],
 "website": "https://sidsfarm.com"
 },
-"BASF": {
-"emails": [],
-"phones": [
-"1800 962 7831",
-"1800 443 6460",
-"1800 825 3000",
-"1800 426 8696"
-],
-"website": "https://www.basf.com"
-},
 "Bynry": {
 "emails": [
 "contact@bynry.io",
@@ -299,43 +385,22 @@
 ],
 "website": "https://www.bynry.com"
 },
-"Tata Teleservices": {
-"emails": [],
-"phones": [
-"1800 266 1800",
-"1800 410 1800",
-"1800 266 1515"
-],
-"website": "https://www.tatatelebusiness.com"
-},
-"Johnson Controls": {
-"emails": [
-"inquiry@jci.com"
-],
-"phones": [
-"+91 86622 72750",
-"1800 275 5676",
-"+91 88874 67539",
-"+91 80028 92647"
-],
-"website": "https://www.johnsoncontrols.com"
-},
-"Bajaj Finance": {
-"emails": [],
-"phones": [
-"+91 22 4529 7300",
-"+91 20 6910 5935",
-"+91 96070 25035",
-"+91 20 7187 8321"
-],
-"website": "https://www.bajajhousingfinance.in"
-},
 "Coditude": {
 "emails": [
 "info@coditude.com"
 ],
 "phones": [],
 "website": "https://www.coditude.com"
+},
+"BASF": {
+"emails": [],
+"phones": [
+"1800 962 7831",
+"1800 443 6460",
+"1800 825 3000",
+"1800 426 8696"
+],
+"website": "https://www.basf.com"
 },
 "GE HealthCare": {
 "emails": [],
@@ -356,26 +421,6 @@
 ],
 "website": "https://payatu.ai"
 },
-"CrowdStrike": {
-"emails": [
-"info@crowdstrike.com",
-"recruiting@crowdstrike.com"
-],
-"phones": [
-"+91 88851 28906",
-"+91 80092 50324",
-"+91 80086 53222",
-"+91 64987 17815"
-],
-"website": "https://www.crowdstrike.com"
-},
-"TAO Architecture": {
-"emails": [],
-"phones": [
-"+91 74477 19343"
-],
-"website": "https://taoarchitecture.com"
-},
 "NVIDIA": {
 "emails": [
 "sales@alignedenergy.com",
@@ -385,6 +430,13 @@
 ],
 "phones": [],
 "website": "https://www.nvidia.com"
+},
+"TAO Architecture": {
+"emails": [],
+"phones": [
+"+91 74477 19343"
+],
+"website": "https://taoarchitecture.com"
 },
 "Zensar Technologies": {
 "emails": [
@@ -403,12 +455,18 @@
 ],
 "website": "https://www.entrata.com"
 },
-"Proconvis Consultants Private Limited": {
-"emails": [],
-"phones": [
-"+91 20 4140 5316"
+"CrowdStrike India Private Limited": {
+"emails": [
+"info@crowdstrike.com",
+"recruiting@crowdstrike.com"
 ],
-"website": "https://proconvis.com"
+"phones": [
+"+91 88851 28906",
+"+91 80092 50324",
+"+91 80086 53222",
+"+91 64987 17815"
+],
+"website": "https://www.crowdstrike.com"
 },
 "TYZER TECHNOLOGIES": {
 "emails": [
@@ -441,16 +499,6 @@
 "+91 84888 40799"
 ],
 "website": "https://prometteursolutions.com"
-},
-"Kotak Mahindra Bank": {
-"emails": [],
-"phones": [
-"1800 209 0000",
-"+91 22 6204 2001",
-"1800 209 8800",
-"1800 266 4545"
-],
-"website": "https://www.kotak.bank.in"
 },
 "SBI Card": {
 "emails": [],
@@ -518,15 +566,6 @@
 "phones": [],
 "website": "https://nice-services.aero"
 },
-"Purple Corp": {
-"emails": [
-"info@purplecorp.in"
-],
-"phones": [
-"+91 92281 72966"
-],
-"website": "https://purplecorp.in"
-},
 "Sellability": {
 "emails": [
 "career@sellability.in",
@@ -536,6 +575,15 @@
 "+91 92091 95848"
 ],
 "website": "https://sellability.in"
+},
+"Purple Corp": {
+"emails": [
+"info@purplecorp.in"
+],
+"phones": [
+"+91 92281 72966"
+],
+"website": "https://purplecorp.in"
 },
 "Cybage Software Pvt. Ltd": {
 "emails": [
@@ -556,19 +604,28 @@
 ],
 "website": "https://hmadworld.com"
 },
-"Persistent Systems": {
-"emails": [
-"info@persistent.com"
-],
-"phones": [],
-"website": "https://www.persistent.com"
-},
-"Pattern": {
+"pattern": {
 "emails": [
 "hello@pattern.com"
 ],
 "phones": [],
 "website": "https://www.pattern.com"
+},
+"PaperTrue": {
+"emails": [
+"support@papertrue.com"
+],
+"phones": [],
+"website": "https://www.papertrue.com"
+},
+"Growloc Private Limited": {
+"emails": [
+"contact@growloc.com"
+],
+"phones": [
+"+91 90110 14488"
+],
+"website": "https://www.growloc.com"
 },
 "Unbore Foods Pvt. Ltd.": {
 "emails": [
@@ -580,32 +637,6 @@
 ],
 "website": "https://www.unborefoods.com"
 },
-"Growloc Private Limited": {
-"emails": [
-"contact@growloc.com"
-],
-"phones": [
-"+91 90110 14488"
-],
-"website": "https://www.growloc.com"
-},
-"PaperTrue": {
-"emails": [
-"support@papertrue.com"
-],
-"phones": [],
-"website": "https://www.papertrue.com"
-},
-"Leapswitch Networks Pvt Ltd": {
-"emails": [
-"sales@leapswitch.com",
-"support@leapswitch.com"
-],
-"phones": [
-"+91 95996 56657"
-],
-"website": "https://www.leapswitch.com"
-},
 "Moh Maaya Media": {
 "emails": [
 "hello@nakula.com",
@@ -614,15 +645,12 @@
 "phones": [],
 "website": "https://mohmaayamedia.com"
 },
-"Codiastic Soft Private Limited": {
+"THE IMPACT ENGINE": {
 "emails": [
-"info@codiasticsoft.com"
+"info@theimpactengine.com"
 ],
-"phones": [
-"+91 92848 74955",
-"+91 70282 56863"
-],
-"website": "https://www.codiasticsoft.com"
+"phones": [],
+"website": "https://www.theimpactengine.com"
 },
 "Stories BySudhir Private Limited": {
 "emails": [],
@@ -640,6 +668,16 @@
 "+91 92721 95854"
 ],
 "website": "https://stratadigitalgeeks.in"
+},
+"Codiastic Soft Private Limited": {
+"emails": [
+"info@codiasticsoft.com"
+],
+"phones": [
+"+91 92848 74955",
+"+91 70282 56863"
+],
+"website": "https://www.codiasticsoft.com"
 },
 "Sutherland": {
 "emails": [],
