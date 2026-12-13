@@ -83,6 +83,35 @@
 "phones": [],
 "website": "https://www.jajabor.io"
 },
+"Growisto": {
+"emails": [],
+"phones": [
+"+91 88282 72657"
+],
+"website": "https://www.growisto.com"
+},
+"Zurich": {
+"emails": [
+"contact.us@farmers.com",
+"contact@zurich.ch",
+"enquiry@zurich.com.sg",
+"info.source@zurichna.com"
+],
+"phones": [],
+"website": "https://www.zurich.com"
+},
+"Mobavenue": {
+"emails": [
+"contact@mobavenue.com",
+"info@mobavenue.com",
+"recruitment@mobavenue.com",
+"sales@mobavenue.com"
+],
+"phones": [
+"+91 86554 47386"
+],
+"website": "https://www.mobavenue.ai"
+},
 "Brandmovers India": {
 "emails": [
 "info@brandmovers.com"
@@ -118,23 +147,6 @@
 ],
 "website": "https://russellinvestments.com"
 },
-"Growisto": {
-"emails": [],
-"phones": [
-"+91 88282 72657"
-],
-"website": "https://www.growisto.com"
-},
-"Zurich": {
-"emails": [
-"contact.us@farmers.com",
-"contact@zurich.ch",
-"enquiry@zurich.com.sg",
-"info.source@zurichna.com"
-],
-"phones": [],
-"website": "https://www.zurich.com"
-},
 "Dreamcast": {
 "emails": [
 "contact@dreamcast.in",
@@ -146,18 +158,6 @@
 "+91 73400 66160"
 ],
 "website": "https://www.dreamcast.in"
-},
-"Mobavenue": {
-"emails": [
-"contact@mobavenue.com",
-"info@mobavenue.com",
-"recruitment@mobavenue.com",
-"sales@mobavenue.com"
-],
-"phones": [
-"+91 86554 47386"
-],
-"website": "https://www.mobavenue.ai"
 },
 "Onnivation Ventures Pvt Ltd": {
 "emails": [
@@ -238,6 +238,15 @@
 ],
 "website": "https://dhan.co"
 },
+"Talent Zone Consultant": {
+"emails": [
+"info@talentzoneconsultant.com"
+],
+"phones": [
+"+91 78928 03570"
+],
+"website": "https://www.talentzoneconsultant.com"
+},
 "Axis My India": {
 "emails": [
 "info@axismyindia.org"
@@ -257,15 +266,6 @@
 "+91 22 6265 4040"
 ],
 "website": "https://www.jiostar.com"
-},
-"Talent Zone Consultant": {
-"emails": [
-"info@talentzoneconsultant.com"
-],
-"phones": [
-"+91 78928 03570"
-],
-"website": "https://www.talentzoneconsultant.com"
 },
 "Lattice Technologies": {
 "emails": [
@@ -416,13 +416,6 @@
 ],
 "website": "https://drdento.com"
 },
-"Akshar Foundation": {
-"emails": [],
-"phones": [
-"+91 69009 20763"
-],
-"website": "https://www.aksharfoundation.org"
-},
 "Kuku FM": {
 "emails": [
 "support@kukufm.com"
@@ -431,6 +424,13 @@
 "+91 79491 07812"
 ],
 "website": "https://kukufm.com"
+},
+"Akshar Foundation": {
+"emails": [],
+"phones": [
+"+91 69009 20763"
+],
+"website": "https://www.aksharfoundation.org"
 },
 "Axium Global": {
 "emails": [
@@ -572,6 +572,46 @@
 ],
 "website": "https://hudsonmanpower.com"
 },
+"Simit Bhagat Studios": {
+"emails": [
+"hello@simitbhagatstudios.com"
+],
+"phones": [],
+"website": "https://simitbhagatstudios.com"
+},
+"Leapswitch Networks Pvt Ltd": {
+"emails": [
+"sales@leapswitch.com",
+"support@leapswitch.com"
+],
+"phones": [
+"+91 95996 56657"
+],
+"website": "https://www.leapswitch.com"
+},
+"Havas": {
+"emails": [
+"connect@havas.com"
+],
+"phones": [],
+"website": "https://www.havas.com"
+},
+"PRAGMATIKE": {
+"emails": [
+"info@techinnovations.com"
+],
+"phones": [],
+"website": "https://www.pragmatike.com"
+},
+"Viewpoint Public Relations": {
+"emails": [
+"hello@inuvikhub.com"
+],
+"phones": [
+"+91 22 6501 0895"
+],
+"website": "https://viewpointpublicrelations.com"
+},
 "Filmymantra": {
 "emails": [
 "info@filmymantra.com"
@@ -583,13 +623,6 @@
 "+91 98706 58578"
 ],
 "website": "https://filmymantra.com"
-},
-"Havas": {
-"emails": [
-"connect@havas.com"
-],
-"phones": [],
-"website": "https://www.havas.com"
 },
 "Evogue Media LLP": {
 "emails": [
@@ -615,30 +648,6 @@
 "phones": [],
 "website": "https://proximity.tech"
 },
-"Leapswitch Networks Pvt Ltd": {
-"emails": [
-"sales@leapswitch.com",
-"support@leapswitch.com"
-],
-"phones": [
-"+91 95996 56657"
-],
-"website": "https://www.leapswitch.com"
-},
-"Simit Bhagat Studios": {
-"emails": [
-"hello@simitbhagatstudios.com"
-],
-"phones": [],
-"website": "https://simitbhagatstudios.com"
-},
-"PRAGMATIKE": {
-"emails": [
-"info@techinnovations.com"
-],
-"phones": [],
-"website": "https://www.pragmatike.com"
-},
 "Awdiz": {
 "emails": [
 "contact@awdiz.in"
@@ -657,15 +666,6 @@
 "+91 22 6741 1191"
 ],
 "website": "https://www.unifyndlabs.com"
-},
-"Viewpoint Public Relations": {
-"emails": [
-"hello@inuvikhub.com"
-],
-"phones": [
-"+91 22 6501 0895"
-],
-"website": "https://viewpointpublicrelations.com"
 },
 "CATKing Educare": {
 "emails": [
