@@ -1,15 +1,12 @@
 {
-"Baxture Technologies": {
-"emails": [
-"hr@baxture.com",
-"sales@baxture.com"
-],
+"Druva": {
+"emails": [],
 "phones": [
-"+91 70281 11820"
+"+91 20 6726 3300"
 ],
-"website": "https://baxture.com"
+"website": "https://www.druva.com"
 },
-"Aarna Systems": {
+"Aarna Systems | Performance Driven Digital Marketing Agency": {
 "emails": [
 "info@aarnasystems.com"
 ],
@@ -19,15 +16,16 @@
 ],
 "website": "https://www.aarnasystems.com"
 },
-"Kotak Mahindra Bank": {
-"emails": [],
-"phones": [
-"1800 209 0000",
-"+91 22 6204 2001",
-"1800 209 8800",
-"1800 266 4545"
+"Indovance": {
+"emails": [
+"career@indovance.com",
+"info@indovance.com",
+"support@indovance.com"
 ],
-"website": "https://www.kotak.bank.in"
+"phones": [
+"+91 91754 46719"
+],
+"website": "https://indovance.com"
 },
 "Futurism Technologies": {
 "emails": [],
@@ -50,6 +48,26 @@
 ],
 "website": "https://echobooom.com"
 },
+"Baxture Technologies": {
+"emails": [
+"hr@baxture.com",
+"sales@baxture.com"
+],
+"phones": [
+"+91 70281 11820"
+],
+"website": "https://baxture.com"
+},
+"Kotak Mahindra Bank": {
+"emails": [],
+"phones": [
+"1800 209 0000",
+"+91 22 6204 2001",
+"1800 209 8800",
+"1800 266 4545"
+],
+"website": "https://www.kotak.bank.in"
+},
 "FUTURES AND CAREERS": {
 "emails": [
 "careers@futuresandcareers.com"
@@ -58,6 +76,22 @@
 "+91 99023 45960"
 ],
 "website": "https://futuresandcareers.com"
+},
+"Amura Marketing Technologies": {
+"emails": [
+"enquire@amuratech.com"
+],
+"phones": [
+"+91 85302 33394"
+],
+"website": "https://www.amuratech.com"
+},
+"Proconvis Consultants Private Limited": {
+"emails": [],
+"phones": [
+"+91 20 4140 5316"
+],
+"website": "https://proconvis.com"
 },
 "r3 Consultant": {
 "emails": [],
@@ -119,22 +153,6 @@
 ],
 "website": "https://artingdigital.com"
 },
-"Amura Marketing Technologies": {
-"emails": [
-"enquire@amuratech.com"
-],
-"phones": [
-"+91 85302 33394"
-],
-"website": "https://www.amuratech.com"
-},
-"Proconvis Consultants Private Limited": {
-"emails": [],
-"phones": [
-"+91 20 4140 5316"
-],
-"website": "https://proconvis.com"
-},
 "Bajaj Finance": {
 "emails": [],
 "phones": [
@@ -169,20 +187,6 @@
 ],
 "website": "https://www.tredence.com"
 },
-"BeyondWalls": {
-"emails": [
-"support@beyondwalls.com"
-],
-"phones": [],
-"website": "https://www.beyondwalls.com"
-},
-"Simplify360": {
-"emails": [],
-"phones": [
-"+91 90368 54438"
-],
-"website": "https://www.simplify360.com"
-},
 "Osumare": {
 "emails": [
 "hello@osumare.com",
@@ -206,12 +210,19 @@
 ],
 "website": "https://vidushiinfotech.com"
 },
-"Druva": {
+"BeyondWalls": {
+"emails": [
+"support@beyondwalls.com"
+],
+"phones": [],
+"website": "https://www.beyondwalls.com"
+},
+"Simplify360": {
 "emails": [],
 "phones": [
-"+91 20 6726 3300"
+"+91 90368 54438"
 ],
-"website": "https://www.druva.com"
+"website": "https://www.simplify360.com"
 },
 "Birlasoft": {
 "emails": [],
@@ -238,24 +249,6 @@
 ],
 "phones": [],
 "website": "https://creliohealth.com"
-},
-"Tata Teleservices": {
-"emails": [],
-"phones": [
-"1800 266 1800",
-"1800 410 1800",
-"1800 266 1515"
-],
-"website": "https://www.tatatelebusiness.com"
-},
-"Gsource Technologies Private Limited": {
-"emails": [
-"info@gsourcedata.com"
-],
-"phones": [
-"+91 20 6744 4000"
-],
-"website": "https://www.gsourcedata.com"
 },
 "PadCare Labs": {
 "emails": [
@@ -311,15 +304,6 @@
 ],
 "website": "https://www.wipro.com"
 },
-"StoneX": {
-"emails": [
-"hr@stonex.it",
-"info@stonex.it",
-"sales@stonexamerica.com"
-],
-"phones": [],
-"website": "https://www.stonex.it"
-},
 "SAZ Music": {
 "emails": [],
 "phones": [
@@ -334,6 +318,22 @@
 "phones": [],
 "website": "https://www.madhive.com"
 },
+"Gsource Technologies": {
+"emails": [
+"info@gsourcedata.com"
+],
+"phones": [
+"+91 20 6744 4000"
+],
+"website": "https://www.gsourcedata.com"
+},
+"Sid's Farm": {
+"emails": [],
+"phones": [
+"+91 80080 02152"
+],
+"website": "https://sidsfarm.com"
+},
 "Phoenix": {
 "emails": [],
 "phones": [
@@ -344,12 +344,22 @@
 ],
 "website": "https://www.phoenix.gov"
 },
-"Sid's Farm": {
-"emails": [],
-"phones": [
-"+91 80080 02152"
+"Bynry": {
+"emails": [
+"contact@bynry.io",
+"jobs@bynry.io"
 ],
-"website": "https://sidsfarm.com"
+"phones": [
+"+91 93252 51217"
+],
+"website": "https://www.bynry.com"
+},
+"Coditude": {
+"emails": [
+"info@coditude.com"
+],
+"phones": [],
+"website": "https://www.coditude.com"
 },
 "BASF": {
 "emails": [],
@@ -361,15 +371,23 @@
 ],
 "website": "https://www.basf.com"
 },
-"Bynry": {
-"emails": [
-"contact@bynry.io",
-"jobs@bynry.io"
-],
+"Tata Teleservices": {
+"emails": [],
 "phones": [
-"+91 93252 51217"
+"1800 266 1800",
+"1800 410 1800",
+"1800 266 1515"
 ],
-"website": "https://www.bynry.com"
+"website": "https://www.tatatelebusiness.com"
+},
+"StoneX": {
+"emails": [
+"hr@stonex.it",
+"info@stonex.it",
+"sales@stonexamerica.com"
+],
+"phones": [],
+"website": "https://www.stonex.it"
 },
 "Sistema.bio": {
 "emails": [
@@ -403,13 +421,6 @@
 "+91 80028 92647"
 ],
 "website": "https://www.johnsoncontrols.com"
-},
-"Coditude": {
-"emails": [
-"info@coditude.com"
-],
-"phones": [],
-"website": "https://www.coditude.com"
 },
 "TAO Architecture": {
 "emails": [],
@@ -531,15 +542,6 @@
 "phones": [],
 "website": "https://nice-services.aero"
 },
-"Purple Corp": {
-"emails": [
-"info@purplecorp.in"
-],
-"phones": [
-"+91 92281 72966"
-],
-"website": "https://purplecorp.in"
-},
 "Sellability": {
 "emails": [
 "career@sellability.in",
@@ -549,6 +551,15 @@
 "+91 92091 95848"
 ],
 "website": "https://sellability.in"
+},
+"Purple Corp": {
+"emails": [
+"info@purplecorp.in"
+],
+"phones": [
+"+91 92281 72966"
+],
+"website": "https://purplecorp.in"
 },
 "Cybage Software Pvt. Ltd": {
 "emails": [
@@ -576,6 +587,13 @@
 "phones": [],
 "website": "https://www.pattern.com"
 },
+"PaperTrue": {
+"emails": [
+"support@papertrue.com"
+],
+"phones": [],
+"website": "https://www.papertrue.com"
+},
 "Unbore Foods Pvt. Ltd.": {
 "emails": [
 "info@unborefoods.com",
@@ -595,12 +613,12 @@
 ],
 "website": "https://www.growloc.com"
 },
-"PaperTrue": {
+"THE IMPACT ENGINE": {
 "emails": [
-"support@papertrue.com"
+"info@theimpactengine.com"
 ],
 "phones": [],
-"website": "https://www.papertrue.com"
+"website": "https://www.theimpactengine.com"
 },
 "Moh Maaya Media": {
 "emails": [
@@ -609,13 +627,6 @@
 ],
 "phones": [],
 "website": "https://mohmaayamedia.com"
-},
-"THE IMPACT ENGINE": {
-"emails": [
-"info@theimpactengine.com"
-],
-"phones": [],
-"website": "https://www.theimpactengine.com"
 },
 "Stories BySudhir Private Limited": {
 "emails": [],

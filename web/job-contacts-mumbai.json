@@ -1,4 +1,35 @@
 {
+"Zscaler": {
+"emails": [],
+"phones": [
+"+91 72040 52718",
+"+91 70872 16963"
+],
+"website": "https://www.zscaler.com:443"
+},
+"Finnovate": {
+"emails": [
+"hello@finnovate.in"
+],
+"phones": [],
+"website": "https://www.finnovate.in"
+},
+"PeopleHum": {
+"emails": [
+"connect@peoplehum.com"
+],
+"phones": [
+"+91 97691 44720"
+],
+"website": "https://www.peoplehum.com"
+},
+"Enrichment Express": {
+"emails": [],
+"phones": [
+"+91 93210 27363"
+],
+"website": "https://www.enrichmentexpress.com"
+},
 "WPP Media": {
 "emails": [
 "contact.thailand@groupm.com",
@@ -104,13 +135,6 @@
 "phones": [],
 "website": "https://www.jajabor.io"
 },
-"Brandmovers India": {
-"emails": [
-"info@brandmovers.com"
-],
-"phones": [],
-"website": "https://www.brandmovers.com"
-},
 "Growisto": {
 "emails": [],
 "phones": [
@@ -118,17 +142,15 @@
 ],
 "website": "https://www.growisto.com"
 },
-"Mobavenue": {
+"Zurich": {
 "emails": [
-"contact@mobavenue.com",
-"info@mobavenue.com",
-"recruitment@mobavenue.com",
-"sales@mobavenue.com"
+"contact.us@farmers.com",
+"contact@zurich.ch",
+"enquiry@zurich.com.sg",
+"info.source@zurichna.com"
 ],
-"phones": [
-"+91 86554 47386"
-],
-"website": "https://www.mobavenue.ai"
+"phones": [],
+"website": "https://www.zurich.com"
 },
 "Dreamcast": {
 "emails": [
@@ -142,15 +164,24 @@
 ],
 "website": "https://www.dreamcast.in"
 },
-"Zurich": {
+"Mobavenue": {
 "emails": [
-"contact.us@farmers.com",
-"contact@zurich.ch",
-"enquiry@zurich.com.sg",
-"info.source@zurichna.com"
+"contact@mobavenue.com",
+"info@mobavenue.com",
+"recruitment@mobavenue.com",
+"sales@mobavenue.com"
+],
+"phones": [
+"+91 86554 47386"
+],
+"website": "https://www.mobavenue.ai"
+},
+"Brandmovers India": {
+"emails": [
+"info@brandmovers.com"
 ],
 "phones": [],
-"website": "https://www.zurich.com"
+"website": "https://www.brandmovers.com"
 },
 "Unifynd Labs": {
 "emails": [
@@ -298,15 +329,6 @@
 ],
 "website": "https://www.latticetechnologies.in"
 },
-"Aditi Tracking": {
-"emails": [
-"info@adititracking.com"
-],
-"phones": [
-"+91 96373 96373"
-],
-"website": "https://www.adititracking.com"
-},
 "CyberFrat": {
 "emails": [
 "info@cyberfrat.com"
@@ -345,15 +367,6 @@
 ],
 "website": "https://iide.co"
 },
-"NVIDIA": {
-"emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@digitalrealty.com"
-],
-"phones": [],
-"website": "https://www.nvidia.com"
-},
 "Caresmith India": {
 "emails": [
 "support@caresmith.com"
@@ -370,6 +383,32 @@
 ],
 "website": "https://drdento.com"
 },
+"Hudson Manpower": {
+"emails": [
+"hr@hudsonmanpower.com",
+"info@hudsonmanpower.com"
+],
+"phones": [
+"+91 80874 51874"
+],
+"website": "https://hudsonmanpower.com"
+},
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
+},
+"Akshar Foundation": {
+"emails": [],
+"phones": [
+"+91 69009 20763"
+],
+"website": "https://www.aksharfoundation.org"
+},
 "Kuku FM": {
 "emails": [
 "support@kukufm.com"
@@ -378,13 +417,6 @@
 "+91 79491 07812"
 ],
 "website": "https://kukufm.com"
-},
-"Akshar Foundation": {
-"emails": [],
-"phones": [
-"+91 69009 20763"
-],
-"website": "https://www.aksharfoundation.org"
 },
 "CliqHR Recruitment Services": {
 "emails": [
@@ -443,14 +475,6 @@
 ],
 "website": "https://talentlinkedconsultancy.com"
 },
-"Zscaler": {
-"emails": [],
-"phones": [
-"+91 72040 52718",
-"+91 70872 16963"
-],
-"website": "https://www.zscaler.com:443"
-},
 "Suncorp Solutions": {
 "emails": [],
 "phones": [
@@ -497,24 +521,6 @@
 ],
 "website": "https://prudenttec.com"
 },
-"Unifynd Labs (U.LABS)": {
-"emails": [
-"hello@unifyndlabs.com"
-],
-"phones": [
-"+91 22 6741 1191"
-],
-"website": "https://www.unifyndlabs.com"
-},
-"Velocity Consultancy": {
-"emails": [
-"info@velocityconsultancy.com"
-],
-"phones": [
-"+91 93215 92734"
-],
-"website": "https://www.velocityconsultancy.com"
-},
 "Ease My Expo": {
 "emails": [
 "hello@easemyexpo.in"
@@ -534,6 +540,15 @@
 ],
 "website": "https://crizzen.com"
 },
+"Velocity Consultancy": {
+"emails": [
+"info@velocityconsultancy.com"
+],
+"phones": [
+"+91 93215 92734"
+],
+"website": "https://www.velocityconsultancy.com"
+},
 "TeamNest": {
 "emails": [
 "sales@teamnest.com"
@@ -543,55 +558,14 @@
 ],
 "website": "https://www.teamnest.com"
 },
-"Hudson Manpower": {
+"Triangular Dots": {
 "emails": [
-"hr@hudsonmanpower.com",
-"info@hudsonmanpower.com"
+"contact@triangulardots.com"
 ],
 "phones": [
-"+91 80874 51874"
+"+91 98923 23460"
 ],
-"website": "https://hudsonmanpower.com"
-},
-"Simit Bhagat Studios": {
-"emails": [
-"hello@simitbhagatstudios.com"
-],
-"phones": [],
-"website": "https://simitbhagatstudios.com"
-},
-"Leapswitch Networks Pvt Ltd": {
-"emails": [
-"sales@leapswitch.com",
-"support@leapswitch.com"
-],
-"phones": [
-"+91 95996 56657"
-],
-"website": "https://www.leapswitch.com"
-},
-"Havas": {
-"emails": [
-"connect@havas.com"
-],
-"phones": [],
-"website": "https://www.havas.com"
-},
-"PRAGMATIKE": {
-"emails": [
-"info@techinnovations.com"
-],
-"phones": [],
-"website": "https://www.pragmatike.com"
-},
-"Viewpoint Public Relations": {
-"emails": [
-"hello@inuvikhub.com"
-],
-"phones": [
-"+91 22 6501 0895"
-],
-"website": "https://viewpointpublicrelations.com"
+"website": "https://www.triangulardots.com"
 },
 "Filmymantra": {
 "emails": [
@@ -604,6 +578,13 @@
 "+91 98706 58578"
 ],
 "website": "https://filmymantra.com"
+},
+"Havas": {
+"emails": [
+"connect@havas.com"
+],
+"phones": [],
+"website": "https://www.havas.com"
 },
 "Evogue Media LLP": {
 "emails": [
@@ -628,6 +609,48 @@
 ],
 "phones": [],
 "website": "https://proximity.tech"
+},
+"Leapswitch Networks Pvt Ltd": {
+"emails": [
+"sales@leapswitch.com",
+"support@leapswitch.com"
+],
+"phones": [
+"+91 95996 56657"
+],
+"website": "https://www.leapswitch.com"
+},
+"Simit Bhagat Studios": {
+"emails": [
+"hello@simitbhagatstudios.com"
+],
+"phones": [],
+"website": "https://simitbhagatstudios.com"
+},
+"PRAGMATIKE": {
+"emails": [
+"info@techinnovations.com"
+],
+"phones": [],
+"website": "https://www.pragmatike.com"
+},
+"Unifynd Labs (U.LABS)": {
+"emails": [
+"hello@unifyndlabs.com"
+],
+"phones": [
+"+91 22 6741 1191"
+],
+"website": "https://www.unifyndlabs.com"
+},
+"Viewpoint Public Relations": {
+"emails": [
+"hello@inuvikhub.com"
+],
+"phones": [
+"+91 22 6501 0895"
+],
+"website": "https://viewpointpublicrelations.com"
 },
 "Awdiz": {
 "emails": [
