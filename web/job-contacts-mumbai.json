@@ -1,4 +1,28 @@
 {
+"SyncUp": {
+"emails": [
+"support@syncup.in"
+],
+"phones": [],
+"website": "https://www.syncup.in"
+},
+"HSBC": {
+"emails": [],
+"phones": [
+"+91 20 7991 8888"
+],
+"website": "https://www.hsbc.com"
+},
+"Kotak Mahindra Bank": {
+"emails": [],
+"phones": [
+"1800 209 0000",
+"+91 22 6204 2001",
+"1800 209 8800",
+"1800 266 4545"
+],
+"website": "https://www.kotak.bank.in"
+},
 "Zscaler": {
 "emails": [],
 "phones": [
@@ -58,23 +82,6 @@
 "phones": [],
 "website": "https://www.aaluckstalentpro.com"
 },
-"HSBC": {
-"emails": [],
-"phones": [
-"+91 20 7991 8888"
-],
-"website": "https://www.hsbc.com"
-},
-"Kotak Mahindra Bank": {
-"emails": [],
-"phones": [
-"1800 209 0000",
-"+91 22 6204 2001",
-"1800 209 8800",
-"1800 266 4545"
-],
-"website": "https://www.kotak.bank.in"
-},
 "Mantras2Success": {
 "emails": [],
 "phones": [
@@ -99,13 +106,6 @@
 ],
 "website": "https://www.fruitbowldigital.com"
 },
-"SyncUp": {
-"emails": [
-"support@syncup.in"
-],
-"phones": [],
-"website": "https://www.syncup.in"
-},
 "Tricon Energy": {
 "emails": [
 "info@triconenergy.com"
@@ -121,13 +121,6 @@
 ],
 "website": "https://www.mccain.com"
 },
-"OktoBuzz": {
-"emails": [
-"hr@oktobuzz.com"
-],
-"phones": [],
-"website": "https://www.oktobuzz.com"
-},
 "Jajabor Brand Consultancy": {
 "emails": [
 "hello@jajabor.io"
@@ -135,22 +128,19 @@
 "phones": [],
 "website": "https://www.jajabor.io"
 },
+"OktoBuzz": {
+"emails": [
+"hr@oktobuzz.com"
+],
+"phones": [],
+"website": "https://www.oktobuzz.com"
+},
 "Growisto": {
 "emails": [],
 "phones": [
 "+91 88282 72657"
 ],
 "website": "https://www.growisto.com"
-},
-"Zurich": {
-"emails": [
-"contact.us@farmers.com",
-"contact@zurich.ch",
-"enquiry@zurich.com.sg",
-"info.source@zurichna.com"
-],
-"phones": [],
-"website": "https://www.zurich.com"
 },
 "Dreamcast": {
 "emails": [
@@ -163,6 +153,16 @@
 "+91 73400 66160"
 ],
 "website": "https://www.dreamcast.in"
+},
+"Zurich": {
+"emails": [
+"contact.us@farmers.com",
+"contact@zurich.ch",
+"enquiry@zurich.com.sg",
+"info.source@zurichna.com"
+],
+"phones": [],
+"website": "https://www.zurich.com"
 },
 "Mobavenue": {
 "emails": [
@@ -211,77 +211,12 @@
 ],
 "website": "https://russellinvestments.com"
 },
-"Onnivation Ventures Pvt Ltd": {
-"emails": [
-"hello@onnivation.in"
-],
-"phones": [
-"+91 99538 47462"
-],
-"website": "https://onnivation.in"
-},
-"Apprication pvt ltd": {
-"emails": [
-"info@apprication.com",
-"support@apprication.com"
-],
-"phones": [],
-"website": "https://apprication.com"
-},
-"Pilgrim": {
-"emails": [],
-"phones": [
-"+91 74000 97974"
-],
-"website": "https://discoverpilgrim.com"
-},
-"Medtronic": {
-"emails": [],
-"phones": [
-"1800 551 5544",
-"1800 929 4043"
-],
-"website": "https://www.medtronic.com"
-},
-"Dynatrace": {
-"emails": [
-"sales@dynatrace.com"
-],
-"phones": [],
-"website": "https://www.dynatrace.com"
-},
-"Citigroup": {
-"emails": [],
-"phones": [
-"+91 75769 27164"
-],
-"website": "https://www.citigroup.com"
-},
-"Mitr HR Private Limited": {
-"emails": [
-"contact@mitrhr.com"
-],
-"phones": [
-"+91 98184 34567"
-],
-"website": "https://www.mitrhr.com"
-},
 "Alliance Recruitment Agency": {
 "emails": [],
 "phones": [
 "+91 89800 18741"
 ],
 "website": "https://www.allianceinternational.co.in"
-},
-"Trip Jack": {
-"emails": [],
-"phones": [
-"+91 22 6250 6250",
-"+91 95132 32372",
-"+91 98849 86039",
-"+91 86570 34897"
-],
-"website": "https://tripjack.com:443"
 },
 "Dhan (Raise)": {
 "emails": [],
@@ -310,6 +245,16 @@
 ],
 "website": "https://www.jiostar.com"
 },
+"Trip Jack": {
+"emails": [],
+"phones": [
+"+91 22 6250 6250",
+"+91 95132 32372",
+"+91 98849 86039",
+"+91 86570 34897"
+],
+"website": "https://tripjack.com:443"
+},
 "Talent Zone Consultant": {
 "emails": [
 "info@talentzoneconsultant.com"
@@ -318,16 +263,6 @@
 "+91 78928 03570"
 ],
 "website": "https://www.talentzoneconsultant.com"
-},
-"Lattice Technologies": {
-"emails": [
-"mail@latticetechnologies.in"
-],
-"phones": [
-"+91 97442 16259",
-"+91 90740 26299"
-],
-"website": "https://www.latticetechnologies.in"
 },
 "CyberFrat": {
 "emails": [
@@ -447,15 +382,6 @@
 ],
 "website": "https://www.axiumglobal.com"
 },
-"Arting Digital": {
-"emails": [
-"info@artingdigital.com"
-],
-"phones": [
-"+91 84274 18828"
-],
-"website": "https://artingdigital.com"
-},
 "Aurum PropTech": {
 "emails": [
 "contact@aurumproptech.in"
@@ -465,6 +391,24 @@
 "+91 22 3000 1700"
 ],
 "website": "https://www.aurumproptech.in"
+},
+"Capes India": {
+"emails": [
+"hello@capesindia.com"
+],
+"phones": [
+"+91 93266 39530"
+],
+"website": "https://www.capesindia.com"
+},
+"Arting Digital": {
+"emails": [
+"info@artingdigital.com"
+],
+"phones": [
+"+91 84274 18828"
+],
+"website": "https://artingdigital.com"
 },
 "Talent Linked Consultancy": {
 "emails": [
@@ -521,6 +465,15 @@
 ],
 "website": "https://prudenttec.com"
 },
+"Unifynd Labs (U.LABS)": {
+"emails": [
+"hello@unifyndlabs.com"
+],
+"phones": [
+"+91 22 6741 1191"
+],
+"website": "https://www.unifyndlabs.com"
+},
 "Ease My Expo": {
 "emails": [
 "hello@easemyexpo.in"
@@ -558,14 +511,14 @@
 ],
 "website": "https://www.teamnest.com"
 },
-"Triangular Dots": {
+"Viewpoint Public Relations": {
 "emails": [
-"contact@triangulardots.com"
+"hello@inuvikhub.com"
 ],
 "phones": [
-"+91 98923 23460"
+"+91 22 6501 0895"
 ],
-"website": "https://www.triangulardots.com"
+"website": "https://viewpointpublicrelations.com"
 },
 "Filmymantra": {
 "emails": [
@@ -579,20 +532,6 @@
 ],
 "website": "https://filmymantra.com"
 },
-"Havas": {
-"emails": [
-"connect@havas.com"
-],
-"phones": [],
-"website": "https://www.havas.com"
-},
-"Evogue Media LLP": {
-"emails": [
-"info@evoguemedia.com"
-],
-"phones": [],
-"website": "https://evoguemedia.com"
-},
 "DENTATHOME PRIVATE LIMITED": {
 "emails": [
 "info@dentathome.com"
@@ -603,12 +542,44 @@
 ],
 "website": "https://dentathome.com"
 },
+"Evogue Media LLP": {
+"emails": [
+"info@evoguemedia.com"
+],
+"phones": [],
+"website": "https://evoguemedia.com"
+},
+"Havas": {
+"emails": [
+"connect@havas.com"
+],
+"phones": [],
+"website": "https://www.havas.com"
+},
 "Proximity Works": {
 "emails": [
 "hello@proximity.tech"
 ],
 "phones": [],
 "website": "https://proximity.tech"
+},
+"Mitr HR Private Limited": {
+"emails": [
+"contact@mitrhr.com"
+],
+"phones": [
+"+91 98184 34567"
+],
+"website": "https://www.mitrhr.com"
+},
+"Triangular Dots": {
+"emails": [
+"contact@triangulardots.com"
+],
+"phones": [
+"+91 98923 23460"
+],
+"website": "https://www.triangulardots.com"
 },
 "Leapswitch Networks Pvt Ltd": {
 "emails": [
@@ -633,33 +604,5 @@
 ],
 "phones": [],
 "website": "https://www.pragmatike.com"
-},
-"Unifynd Labs (U.LABS)": {
-"emails": [
-"hello@unifyndlabs.com"
-],
-"phones": [
-"+91 22 6741 1191"
-],
-"website": "https://www.unifyndlabs.com"
-},
-"Viewpoint Public Relations": {
-"emails": [
-"hello@inuvikhub.com"
-],
-"phones": [
-"+91 22 6501 0895"
-],
-"website": "https://viewpointpublicrelations.com"
-},
-"Awdiz": {
-"emails": [
-"contact@awdiz.in"
-],
-"phones": [
-"+91 76076 09888",
-"+91 76780 28029"
-],
-"website": "https://www.awdiz.in"
 }
 }
