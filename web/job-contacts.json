@@ -1,4 +1,21 @@
 {
+"Pericles Ventures Private Limited": {
+"emails": [
+"info@periclesventures.com"
+],
+"phones": [],
+"website": "https://periclesventures.com"
+},
+"Cybage Software": {
+"emails": [
+"business@cybage.com"
+],
+"phones": [
+"+91 85301 09729",
+"+91 20 6604 1700"
+],
+"website": "https://www.cybage.com"
+},
 "HireCorrecto": {
 "emails": [
 "admin@hirecorrecto.com"
@@ -47,6 +64,19 @@
 ],
 "website": "https://indovance.com"
 },
+"Echo Booom": {
+"emails": [
+"contact@echobooom.com",
+"info@echobooom.com"
+],
+"phones": [
+"1800 267 4999",
+"+91 60033 68630",
+"+91 93245 81564",
+"+91 85911 94032"
+],
+"website": "https://echobooom.com"
+},
 "Baxture Technologies": {
 "emails": [
 "hr@baxture.com",
@@ -67,19 +97,6 @@
 ],
 "website": "https://www.kotak.bank.in"
 },
-"Echo Booom": {
-"emails": [
-"contact@echobooom.com",
-"info@echobooom.com"
-],
-"phones": [
-"1800 267 4999",
-"+91 60033 68630",
-"+91 93245 81564",
-"+91 85911 94032"
-],
-"website": "https://echobooom.com"
-},
 "Futurism Technologies": {
 "emails": [],
 "phones": [
@@ -96,6 +113,22 @@
 "+91 99023 45960"
 ],
 "website": "https://futuresandcareers.com"
+},
+"Amura Marketing Technologies": {
+"emails": [
+"enquire@amuratech.com"
+],
+"phones": [
+"+91 85302 33394"
+],
+"website": "https://www.amuratech.com"
+},
+"Proconvis Consultants Private Limited": {
+"emails": [],
+"phones": [
+"+91 20 4140 5316"
+],
+"website": "https://proconvis.com"
 },
 "r3 Consultant": {
 "emails": [],
@@ -157,22 +190,6 @@
 ],
 "website": "https://artingdigital.com"
 },
-"Amura Marketing Technologies": {
-"emails": [
-"enquire@amuratech.com"
-],
-"phones": [
-"+91 85302 33394"
-],
-"website": "https://www.amuratech.com"
-},
-"Proconvis Consultants Private Limited": {
-"emails": [],
-"phones": [
-"+91 20 4140 5316"
-],
-"website": "https://proconvis.com"
-},
 "Bajaj Finance": {
 "emails": [],
 "phones": [
@@ -182,13 +199,6 @@
 "+91 20 7187 8321"
 ],
 "website": "https://www.bajajhousingfinance.in"
-},
-"G2Design Interior": {
-"emails": [],
-"phones": [
-"+91 91687 40555"
-],
-"website": "https://g2designinterior.com"
 },
 "Verve Advisory Private Limited": {
 "emails": [
@@ -206,20 +216,6 @@
 "+91 80614 09000"
 ],
 "website": "https://www.tredence.com"
-},
-"BeyondWalls": {
-"emails": [
-"support@beyondwalls.com"
-],
-"phones": [],
-"website": "https://www.beyondwalls.com"
-},
-"Simplify360": {
-"emails": [],
-"phones": [
-"+91 90368 54438"
-],
-"website": "https://www.simplify360.com"
 },
 "Osumare": {
 "emails": [
@@ -243,6 +239,20 @@
 "+91 90850 41974"
 ],
 "website": "https://vidushiinfotech.com"
+},
+"BeyondWalls": {
+"emails": [
+"support@beyondwalls.com"
+],
+"phones": [],
+"website": "https://www.beyondwalls.com"
+},
+"Simplify360": {
+"emails": [],
+"phones": [
+"+91 90368 54438"
+],
+"website": "https://www.simplify360.com"
 },
 "Birlasoft": {
 "emails": [],
@@ -269,24 +279,6 @@
 ],
 "phones": [],
 "website": "https://creliohealth.com"
-},
-"Tata Teleservices": {
-"emails": [],
-"phones": [
-"1800 266 1800",
-"1800 410 1800",
-"1800 266 1515"
-],
-"website": "https://www.tatatelebusiness.com"
-},
-"Gsource Technologies Private Limited": {
-"emails": [
-"info@gsourcedata.com"
-],
-"phones": [
-"+91 20 6744 4000"
-],
-"website": "https://www.gsourcedata.com"
 },
 "PadCare Labs": {
 "emails": [
@@ -330,6 +322,13 @@
 "phones": [],
 "website": "https://www.procdna.com"
 },
+"SAZ Music": {
+"emails": [],
+"phones": [
+"+91 90287 90543"
+],
+"website": "https://www.sazmusic.in"
+},
 "Wipro": {
 "emails": [
 "info@wipro.com"
@@ -342,12 +341,14 @@
 ],
 "website": "https://www.wipro.com"
 },
-"SAZ Music": {
-"emails": [],
-"phones": [
-"+91 90287 90543"
+"Gsource Technologies": {
+"emails": [
+"info@gsourcedata.com"
 ],
-"website": "https://www.sazmusic.in"
+"phones": [
+"+91 20 6744 4000"
+],
+"website": "https://www.gsourcedata.com"
 },
 "Madhive": {
 "emails": [
@@ -373,6 +374,16 @@
 ],
 "website": "https://sidsfarm.com"
 },
+"BASF": {
+"emails": [],
+"phones": [
+"1800 962 7831",
+"1800 443 6460",
+"1800 825 3000",
+"1800 426 8696"
+],
+"website": "https://www.basf.com"
+},
 "Bynry": {
 "emails": [
 "contact@bynry.io",
@@ -383,22 +394,21 @@
 ],
 "website": "https://www.bynry.com"
 },
+"Tata Teleservices": {
+"emails": [],
+"phones": [
+"1800 266 1800",
+"1800 410 1800",
+"1800 266 1515"
+],
+"website": "https://www.tatatelebusiness.com"
+},
 "Coditude": {
 "emails": [
 "info@coditude.com"
 ],
 "phones": [],
 "website": "https://www.coditude.com"
-},
-"BASF": {
-"emails": [],
-"phones": [
-"1800 962 7831",
-"1800 443 6460",
-"1800 825 3000",
-"1800 426 8696"
-],
-"website": "https://www.basf.com"
 },
 "StoneX": {
 "emails": [
@@ -519,6 +529,13 @@
 ],
 "website": "https://absinfotech.co.in"
 },
+"Facebuilds": {
+"emails": [],
+"phones": [
+"+91 70300 30155"
+],
+"website": "https://www.facebuilds.com"
+},
 "Kozy Corner": {
 "emails": [],
 "phones": [
@@ -535,16 +552,6 @@
 "phones": [],
 "website": "https://nice-services.aero"
 },
-"Sellability": {
-"emails": [
-"career@sellability.in",
-"connect@sellability.in"
-],
-"phones": [
-"+91 92091 95848"
-],
-"website": "https://sellability.in"
-},
 "Purple Corp": {
 "emails": [
 "info@purplecorp.in"
@@ -554,15 +561,15 @@
 ],
 "website": "https://purplecorp.in"
 },
-"Cybage Software Pvt. Ltd": {
+"Sellability": {
 "emails": [
-"business@cybage.com"
+"career@sellability.in",
+"connect@sellability.in"
 ],
 "phones": [
-"+91 85301 09729",
-"+91 20 6604 1700"
+"+91 92091 95848"
 ],
-"website": "https://www.cybage.com"
+"website": "https://sellability.in"
 },
 "HM Ad-World": {
 "emails": [
@@ -612,14 +619,6 @@
 ],
 "phones": [],
 "website": "https://www.theimpactengine.com"
-},
-"Moh Maaya Media": {
-"emails": [
-"hello@nakula.com",
-"info@mohmaayamedia.com"
-],
-"phones": [],
-"website": "https://mohmaayamedia.com"
 },
 "Stories BySudhir Private Limited": {
 "emails": [],
