@@ -1,4 +1,18 @@
 {
+"eClerx": {
+"emails": [
+"info@eclerx.com"
+],
+"phones": [],
+"website": "https://eclerx.com"
+},
+"Stream HR": {
+"emails": [],
+"phones": [
+"+91 85911 51301"
+],
+"website": "https://www.streamhr.com"
+},
 "Wipro": {
 "emails": [
 "info@wipro.com"
@@ -11,19 +25,20 @@
 ],
 "website": "https://www.wipro.com"
 },
-"Stream HR": {
-"emails": [],
-"phones": [
-"+91 85911 51301"
-],
-"website": "https://www.streamhr.com"
-},
 "Time Nature Cure": {
 "emails": [],
 "phones": [
 "+91 88288 23005"
 ],
 "website": "https://timenaturecure.com"
+},
+"Hansa Cequity": {
+"emails": [],
+"phones": [
+"+91 22 6607 7000",
+"+91 87777 53001"
+],
+"website": "https://hansacequity.com"
 },
 "Filmymantra": {
 "emails": [
@@ -36,14 +51,6 @@
 "+91 98706 58578"
 ],
 "website": "https://filmymantra.com"
-},
-"Hansa Cequity": {
-"emails": [],
-"phones": [
-"+91 22 6607 7000",
-"+91 87777 53001"
-],
-"website": "https://hansacequity.com"
 },
 "Thocess Innovation Lab Limited": {
 "emails": [],
@@ -172,6 +179,17 @@
 ],
 "website": "https://dhan.co"
 },
+"Jiostar India Private Limited": {
+"emails": [
+"hello@jiostar.com"
+],
+"phones": [
+"+91 22 6630 5555",
+"+91 22 6265 4451",
+"+91 22 6265 4040"
+],
+"website": "https://www.jiostar.com"
+},
 "Echo Booom": {
 "emails": [
 "contact@echobooom.com",
@@ -184,17 +202,6 @@
 "+91 85911 94032"
 ],
 "website": "https://echobooom.com"
-},
-"Jiostar India Private Limited": {
-"emails": [
-"hello@jiostar.com"
-],
-"phones": [
-"+91 22 6630 5555",
-"+91 22 6265 4451",
-"+91 22 6265 4040"
-],
-"website": "https://www.jiostar.com"
 },
 "Zscaler": {
 "emails": [],
@@ -240,13 +247,6 @@
 "+91 96522 26078"
 ],
 "website": "https://www.wppmedia.com"
-},
-"eClerx": {
-"emails": [
-"info@eclerx.com"
-],
-"phones": [],
-"website": "https://eclerx.com"
 },
 "Mantras2Success": {
 "emails": [],
@@ -298,16 +298,6 @@
 ],
 "website": "https://www.growisto.com"
 },
-"Zurich": {
-"emails": [
-"contact.us@farmers.com",
-"contact@zurich.ch",
-"enquiry@zurich.com.sg",
-"info.source@zurichna.com"
-],
-"phones": [],
-"website": "https://www.zurich.com"
-},
 "Mobavenue": {
 "emails": [
 "contact@mobavenue.com",
@@ -319,6 +309,16 @@
 "+91 86554 47386"
 ],
 "website": "https://www.mobavenue.ai"
+},
+"Zurich": {
+"emails": [
+"contact.us@farmers.com",
+"contact@zurich.ch",
+"enquiry@zurich.com.sg",
+"info.source@zurichna.com"
+],
+"phones": [],
+"website": "https://www.zurich.com"
 },
 "Dreamcast": {
 "emails": [
@@ -412,6 +412,16 @@
 ],
 "website": "https://iide.co"
 },
+"Hudson Manpower": {
+"emails": [
+"hr@hudsonmanpower.com",
+"info@hudsonmanpower.com"
+],
+"phones": [
+"+91 80874 51874"
+],
+"website": "https://hudsonmanpower.com"
+},
 "Caresmith India": {
 "emails": [
 "support@caresmith.co.in",
@@ -429,16 +439,6 @@
 ],
 "website": "https://drdento.com"
 },
-"Hudson Manpower": {
-"emails": [
-"hr@hudsonmanpower.com",
-"info@hudsonmanpower.com"
-],
-"phones": [
-"+91 80874 51874"
-],
-"website": "https://hudsonmanpower.com"
-},
 "NVIDIA": {
 "emails": [
 "sales@alignedenergy.com",
@@ -448,13 +448,6 @@
 "phones": [],
 "website": "https://www.nvidia.com"
 },
-"Akshar Foundation": {
-"emails": [],
-"phones": [
-"+91 69009 20763"
-],
-"website": "https://www.aksharfoundation.org"
-},
 "Kuku FM": {
 "emails": [
 "support@kukufm.com"
@@ -463,6 +456,13 @@
 "+91 79491 07812"
 ],
 "website": "https://kukufm.com"
+},
+"Akshar Foundation": {
+"emails": [],
+"phones": [
+"+91 69009 20763"
+],
+"website": "https://www.aksharfoundation.org"
 },
 "CliqHR Recruitment Services": {
 "emails": [
@@ -585,6 +585,15 @@
 ],
 "website": "https://www.easemyexpo.com"
 },
+"Velocity Consultancy": {
+"emails": [
+"info@velocityconsultancy.com"
+],
+"phones": [
+"+91 93215 92734"
+],
+"website": "https://www.velocityconsultancy.com"
+},
 "Crizzen": {
 "emails": [
 "info@crizzen.com"
@@ -594,15 +603,6 @@
 "+91 70195 80822"
 ],
 "website": "https://crizzen.com"
-},
-"Velocity Consultancy": {
-"emails": [
-"info@velocityconsultancy.com"
-],
-"phones": [
-"+91 93215 92734"
-],
-"website": "https://www.velocityconsultancy.com"
 },
 "TeamNest": {
 "emails": [
@@ -622,12 +622,54 @@
 ],
 "website": "https://www.mitrhr.com"
 },
+"Leapswitch Networks Pvt Ltd": {
+"emails": [
+"sales@leapswitch.com",
+"support@leapswitch.com"
+],
+"phones": [
+"+91 95996 56657"
+],
+"website": "https://www.leapswitch.com"
+},
+"Simit Bhagat Studios": {
+"emails": [
+"hello@simitbhagatstudios.com"
+],
+"phones": [],
+"website": "https://simitbhagatstudios.com"
+},
 "Havas": {
 "emails": [
 "connect@havas.com"
 ],
 "phones": [],
 "website": "https://www.havas.com"
+},
+"PRAGMATIKE": {
+"emails": [
+"info@techinnovations.com"
+],
+"phones": [],
+"website": "https://www.pragmatike.com"
+},
+"Viewpoint Public Relations": {
+"emails": [
+"hello@inuvikhub.com"
+],
+"phones": [
+"+91 22 6501 0895"
+],
+"website": "https://viewpointpublicrelations.com"
+},
+"Nabhya Ayurveda": {
+"emails": [
+"support@nabhyaayurveda.com"
+],
+"phones": [
+"+91 90826 28964"
+],
+"website": "https://nabhyaayurveda.com"
 },
 "DENTATHOME PRIVATE LIMITED": {
 "emails": [
@@ -653,39 +695,6 @@
 "phones": [],
 "website": "https://proximity.tech"
 },
-"Leapswitch Networks Pvt Ltd": {
-"emails": [
-"sales@leapswitch.com",
-"support@leapswitch.com"
-],
-"phones": [
-"+91 95996 56657"
-],
-"website": "https://www.leapswitch.com"
-},
-"Simit Bhagat Studios": {
-"emails": [
-"hello@simitbhagatstudios.com"
-],
-"phones": [],
-"website": "https://simitbhagatstudios.com"
-},
-"PRAGMATIKE": {
-"emails": [
-"info@techinnovations.com"
-],
-"phones": [],
-"website": "https://www.pragmatike.com"
-},
-"Viewpoint Public Relations": {
-"emails": [
-"hello@inuvikhub.com"
-],
-"phones": [
-"+91 22 6501 0895"
-],
-"website": "https://viewpointpublicrelations.com"
-},
 "Triangular Dots": {
 "emails": [
 "contact@triangulardots.com"
@@ -703,14 +712,5 @@
 "+91 22 6741 1191"
 ],
 "website": "https://www.unifyndlabs.com"
-},
-"Nabhya Ayurveda": {
-"emails": [
-"support@nabhyaayurveda.com"
-],
-"phones": [
-"+91 90826 28964"
-],
-"website": "https://nabhyaayurveda.com"
 }
 }

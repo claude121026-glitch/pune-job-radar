@@ -1,4 +1,12 @@
 {
+"Zensar": {
+"emails": [
+"careers@zensar.com",
+"info@zensar.com"
+],
+"phones": [],
+"website": "https://www.zensar.com"
+},
 "Entrata": {
 "emails": [
 "sales@entrata.com"
@@ -49,13 +57,6 @@
 ],
 "website": "https://www.cybage.com"
 },
-"HireCorrecto": {
-"emails": [
-"admin@hirecorrecto.com"
-],
-"phones": [],
-"website": "https://hirecorrecto.com"
-},
 "CrowdStrike India Private Limited": {
 "emails": [
 "info@crowdstrike.com",
@@ -68,6 +69,13 @@
 "+91 64987 17815"
 ],
 "website": "https://www.crowdstrike.com"
+},
+"HireCorrecto": {
+"emails": [
+"admin@hirecorrecto.com"
+],
+"phones": [],
+"website": "https://hirecorrecto.com"
 },
 "Aarna Systems | Performance Driven Digital Marketing Agency": {
 "emails": [
@@ -321,6 +329,13 @@
 "phones": [],
 "website": "https://www.procdna.com"
 },
+"SAZ Music": {
+"emails": [],
+"phones": [
+"+91 90287 90543"
+],
+"website": "https://www.sazmusic.in"
+},
 "Wipro": {
 "emails": [
 "info@wipro.com"
@@ -332,13 +347,6 @@
 "+91 20 2293 3700"
 ],
 "website": "https://www.wipro.com"
-},
-"SAZ Music": {
-"emails": [],
-"phones": [
-"+91 90287 90543"
-],
-"website": "https://www.sazmusic.in"
 },
 "Gsource Technologies": {
 "emails": [
@@ -373,23 +381,6 @@
 ],
 "website": "https://sidsfarm.com"
 },
-"Bynry": {
-"emails": [
-"contact@bynry.io",
-"jobs@bynry.io"
-],
-"phones": [
-"+91 93252 51217"
-],
-"website": "https://www.bynry.com"
-},
-"Coditude": {
-"emails": [
-"info@coditude.com"
-],
-"phones": [],
-"website": "https://www.coditude.com"
-},
 "BASF": {
 "emails": [],
 "phones": [
@@ -400,6 +391,16 @@
 ],
 "website": "https://www.basf.com"
 },
+"Bynry": {
+"emails": [
+"contact@bynry.io",
+"jobs@bynry.io"
+],
+"phones": [
+"+91 93252 51217"
+],
+"website": "https://www.bynry.com"
+},
 "Bajaj Finance": {
 "emails": [],
 "phones": [
@@ -409,6 +410,13 @@
 "+91 20 7187 8321"
 ],
 "website": "https://www.bajajhousingfinance.in"
+},
+"Coditude": {
+"emails": [
+"info@coditude.com"
+],
+"phones": [],
+"website": "https://www.coditude.com"
 },
 "Tata Teleservices": {
 "emails": [],
@@ -446,14 +454,6 @@
 "+91 84888 40799"
 ],
 "website": "https://prometteursolutions.com"
-},
-"Zensar": {
-"emails": [
-"careers@zensar.com",
-"info@zensar.com"
-],
-"phones": [],
-"website": "https://www.zensar.com"
 },
 "Zscaler": {
 "emails": [],
@@ -531,13 +531,6 @@
 "phones": [],
 "website": "https://www.pattern.com"
 },
-"PaperTrue": {
-"emails": [
-"support@papertrue.com"
-],
-"phones": [],
-"website": "https://www.papertrue.com"
-},
 "Unbore Foods Pvt. Ltd.": {
 "emails": [
 "info@unborefoods.com",
@@ -547,6 +540,13 @@
 "+91 76187 83680"
 ],
 "website": "https://www.unborefoods.com"
+},
+"PaperTrue": {
+"emails": [
+"support@papertrue.com"
+],
+"phones": [],
+"website": "https://www.papertrue.com"
 },
 "Growloc Private Limited": {
 "emails": [
