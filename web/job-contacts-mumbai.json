@@ -1,4 +1,18 @@
 {
+"Headsup Corporation": {
+"emails": [
+"info@headsupcorporation.com"
+],
+"phones": [],
+"website": "https://headsupcorporation.com"
+},
+"REARRANGE HOME": {
+"emails": [
+"hello@rearrangehome.com"
+],
+"phones": [],
+"website": "https://rearrangehome.com"
+},
 "Kotak Mahindra Bank": {
 "emails": [],
 "phones": [
@@ -58,13 +72,6 @@
 ],
 "website": "https://www.bcwebwise.com"
 },
-"REARRANGE HOME": {
-"emails": [
-"hello@rearrangehome.com"
-],
-"phones": [],
-"website": "https://rearrangehome.com"
-},
 "CREATORCULT MEDIA PRIVATE LIMITED": {
 "emails": [],
 "phones": [
@@ -97,6 +104,13 @@
 "+91 20 2293 3700"
 ],
 "website": "https://www.wipro.com"
+},
+"Time Nature Cure": {
+"emails": [],
+"phones": [
+"+91 88288 23005"
+],
+"website": "https://timenaturecure.com"
 },
 "Lattice Technologies": {
 "emails": [
@@ -163,13 +177,6 @@
 "+91 80698 57850"
 ],
 "website": "https://www.fruitbowldigital.com"
-},
-"Time Nature Cure": {
-"emails": [],
-"phones": [
-"+91 88288 23005"
-],
-"website": "https://timenaturecure.com"
 },
 "Hansa Cequity": {
 "emails": [],
@@ -594,15 +601,6 @@
 ],
 "website": "https://www.unifyndlabs.com"
 },
-"Velocity Consultancy": {
-"emails": [
-"info@velocityconsultancy.com"
-],
-"phones": [
-"+91 93215 92734"
-],
-"website": "https://www.velocityconsultancy.com"
-},
 "Ease My Expo": {
 "emails": [
 "hello@easemyexpo.in"
@@ -611,6 +609,15 @@
 "+91 78998 70113"
 ],
 "website": "https://www.easemyexpo.com"
+},
+"Velocity Consultancy": {
+"emails": [
+"info@velocityconsultancy.com"
+],
+"phones": [
+"+91 93215 92734"
+],
+"website": "https://www.velocityconsultancy.com"
 },
 "Crizzen": {
 "emails": [
@@ -630,6 +637,16 @@
 "+91 91378 66322"
 ],
 "website": "https://www.teamnest.com"
+},
+"Leapswitch Networks Pvt Ltd": {
+"emails": [
+"sales@leapswitch.com",
+"support@leapswitch.com"
+],
+"phones": [
+"+91 95996 56657"
+],
+"website": "https://www.leapswitch.com"
 },
 "Havas": {
 "emails": [
@@ -651,16 +668,6 @@
 ],
 "phones": [],
 "website": "https://proximity.tech"
-},
-"Leapswitch Networks Pvt Ltd": {
-"emails": [
-"sales@leapswitch.com",
-"support@leapswitch.com"
-],
-"phones": [
-"+91 95996 56657"
-],
-"website": "https://www.leapswitch.com"
 },
 "PRAGMATIKE": {
 "emails": [

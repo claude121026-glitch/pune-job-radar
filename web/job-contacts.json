@@ -1,11 +1,4 @@
 {
-"GO MO Group": {
-"emails": [
-"hello@gomogroup.com"
-],
-"phones": [],
-"website": "https://www.gomogroup.com"
-},
 "Osumare": {
 "emails": [
 "hello@osumare.com",
@@ -18,6 +11,13 @@
 "+91 96041 53943"
 ],
 "website": "https://osumare.com"
+},
+"GO MO Group": {
+"emails": [
+"hello@gomogroup.com"
+],
+"phones": [],
+"website": "https://www.gomogroup.com"
 },
 "Wipro": {
 "emails": [
@@ -180,6 +180,15 @@
 ],
 "website": "https://futuresandcareers.com"
 },
+"Amura Marketing Technologies": {
+"emails": [
+"enquire@amuratech.com"
+],
+"phones": [
+"+91 85302 33394"
+],
+"website": "https://www.amuratech.com"
+},
 "r3 Consultant": {
 "emails": [],
 "phones": [
@@ -240,15 +249,6 @@
 ],
 "website": "https://artingdigital.com"
 },
-"Amura Marketing Technologies": {
-"emails": [
-"enquire@amuratech.com"
-],
-"phones": [
-"+91 85302 33394"
-],
-"website": "https://www.amuratech.com"
-},
 "Proconvis Consultants Private Limited": {
 "emails": [],
 "phones": [
@@ -273,6 +273,16 @@
 ],
 "website": "https://www.tredence.com"
 },
+"Vidushi Infotech": {
+"emails": [
+"info@vidushiinfotech.com"
+],
+"phones": [
+"+91 90215 40540",
+"+91 90850 41974"
+],
+"website": "https://vidushiinfotech.com"
+},
 "BeyondWalls": {
 "emails": [
 "support@beyondwalls.com"
@@ -286,16 +296,6 @@
 "+91 90368 54438"
 ],
 "website": "https://www.simplify360.com"
-},
-"Vidushi Infotech": {
-"emails": [
-"info@vidushiinfotech.com"
-],
-"phones": [
-"+91 90215 40540",
-"+91 90850 41974"
-],
-"website": "https://vidushiinfotech.com"
 },
 "Birlasoft": {
 "emails": [],
@@ -398,6 +398,16 @@
 ],
 "website": "https://sidsfarm.com"
 },
+"BASF": {
+"emails": [],
+"phones": [
+"1800 962 7831",
+"1800 443 6460",
+"1800 825 3000",
+"1800 426 8696"
+],
+"website": "https://www.basf.com"
+},
 "Bynry": {
 "emails": [
 "contact@bynry.io",
@@ -414,16 +424,6 @@
 ],
 "phones": [],
 "website": "https://www.coditude.com"
-},
-"BASF": {
-"emails": [],
-"phones": [
-"1800 962 7831",
-"1800 443 6460",
-"1800 825 3000",
-"1800 426 8696"
-],
-"website": "https://www.basf.com"
 },
 "Bajaj Finance": {
 "emails": [],
