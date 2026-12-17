@@ -1,4 +1,70 @@
 {
+"Kotak Mahindra Bank": {
+"emails": [],
+"phones": [
+"1800 209 0000",
+"+91 22 6204 2001",
+"1800 209 8800",
+"1800 266 4545"
+],
+"website": "https://www.kotak.bank.in"
+},
+"Ribbon Communications": {
+"emails": [],
+"phones": [
+"+91 86675 05040",
+"+91 80678 95100",
+"+91 80678 95144",
+"+91 64988 74114"
+],
+"website": "https://ribboncommunications.com"
+},
+"Medtronic": {
+"emails": [],
+"phones": [
+"1800 551 5544",
+"1800 929 4043"
+],
+"website": "https://www.medtronic.com"
+},
+"Apna": {
+"emails": [],
+"phones": [
+"+91 85586 32762"
+],
+"website": "https://www.apna.org"
+},
+"Indiana Gratings Private Limited": {
+"emails": [],
+"phones": [
+"+91 80063 41988"
+],
+"website": "https://www.indianagratingsinc.com"
+},
+"SyncUp": {
+"emails": [
+"support@syncup.in"
+],
+"phones": [],
+"website": "https://www.syncup.in"
+},
+"BC Web Wise Pvt Ltd": {
+"emails": [
+"info@bcwebwise.com"
+],
+"phones": [
+"+91 93216 99422",
+"+91 22 6767 4000"
+],
+"website": "https://www.bcwebwise.com"
+},
+"REARRANGE HOME": {
+"emails": [
+"hello@rearrangehome.com"
+],
+"phones": [],
+"website": "https://rearrangehome.com"
+},
 "CREATORCULT MEDIA PRIVATE LIMITED": {
 "emails": [],
 "phones": [
@@ -31,51 +97,6 @@
 "+91 20 2293 3700"
 ],
 "website": "https://www.wipro.com"
-},
-"Time Nature Cure": {
-"emails": [],
-"phones": [
-"+91 88288 23005"
-],
-"website": "https://timenaturecure.com"
-},
-"Hansa Cequity": {
-"emails": [],
-"phones": [
-"+91 22 6607 7000",
-"+91 87777 53001"
-],
-"website": "https://hansacequity.com"
-},
-"Filmymantra": {
-"emails": [
-"info@filmymantra.com"
-],
-"phones": [
-"+91 70422 54318",
-"+91 22 4924 4678",
-"+91 99305 69752",
-"+91 98706 58578"
-],
-"website": "https://filmymantra.com"
-},
-"Thocess Innovation Lab Limited": {
-"emails": [],
-"phones": [
-"+91 22 4166 1200",
-"+91 93238 22211"
-],
-"website": "https://thocess.com"
-},
-"Kotak Mahindra Bank": {
-"emails": [],
-"phones": [
-"1800 209 0000",
-"+91 22 6204 2001",
-"1800 209 8800",
-"1800 266 4545"
-],
-"website": "https://www.kotak.bank.in"
 },
 "Lattice Technologies": {
 "emails": [
@@ -133,21 +154,6 @@
 ],
 "website": "https://www.saffronstays.com"
 },
-"Medtronic": {
-"emails": [],
-"phones": [
-"1800 551 5544",
-"1800 929 4043"
-],
-"website": "https://www.medtronic.com"
-},
-"SyncUp": {
-"emails": [
-"support@syncup.in"
-],
-"phones": [],
-"website": "https://www.syncup.in"
-},
 "Fruitbowl Digital": {
 "emails": [
 "careers@fruitbowldigital.com",
@@ -157,6 +163,41 @@
 "+91 80698 57850"
 ],
 "website": "https://www.fruitbowldigital.com"
+},
+"Time Nature Cure": {
+"emails": [],
+"phones": [
+"+91 88288 23005"
+],
+"website": "https://timenaturecure.com"
+},
+"Hansa Cequity": {
+"emails": [],
+"phones": [
+"+91 22 6607 7000",
+"+91 87777 53001"
+],
+"website": "https://hansacequity.com"
+},
+"Filmymantra": {
+"emails": [
+"info@filmymantra.com"
+],
+"phones": [
+"+91 70422 54318",
+"+91 22 4924 4678",
+"+91 99305 69752",
+"+91 98706 58578"
+],
+"website": "https://filmymantra.com"
+},
+"Thocess Innovation Lab Limited": {
+"emails": [],
+"phones": [
+"+91 22 4166 1200",
+"+91 93238 22211"
+],
+"website": "https://thocess.com"
 },
 "AALUCKS Talent Pro": {
 "emails": [
@@ -179,19 +220,6 @@
 ],
 "website": "https://www.hsbc.com"
 },
-"Echo Booom": {
-"emails": [
-"contact@echobooom.com",
-"info@echobooom.com"
-],
-"phones": [
-"1800 267 4999",
-"+91 60033 68630",
-"+91 93245 81564",
-"+91 85911 94032"
-],
-"website": "https://echobooom.com"
-},
 "Dhan (Raise)": {
 "emails": [],
 "phones": [
@@ -209,6 +237,19 @@
 "+91 22 6265 4040"
 ],
 "website": "https://www.jiostar.com"
+},
+"Echo Booom": {
+"emails": [
+"contact@echobooom.com",
+"info@echobooom.com"
+],
+"phones": [
+"1800 267 4999",
+"+91 60033 68630",
+"+91 93245 81564",
+"+91 85911 94032"
+],
+"website": "https://echobooom.com"
 },
 "Zscaler": {
 "emails": [],
@@ -269,21 +310,6 @@
 ],
 "website": "https://www.cochlear.com"
 },
-"Tricon Energy": {
-"emails": [
-"info@triconenergy.com"
-],
-"phones": [],
-"website": "https://www.triconenergy.com"
-},
-"McCain Foods": {
-"emails": [],
-"phones": [
-"+91 75172 57195",
-"+91 80273 75745"
-],
-"website": "https://www.mccain.com"
-},
 "OktoBuzz": {
 "emails": [
 "hr@oktobuzz.com"
@@ -339,13 +365,6 @@
 ],
 "website": "https://www.dreamcast.in"
 },
-"Brandmovers India": {
-"emails": [
-"info@brandmovers.com"
-],
-"phones": [],
-"website": "https://www.brandmovers.com"
-},
 "Alliance Recruitment Agency": {
 "emails": [],
 "phones": [
@@ -371,15 +390,6 @@
 "+91 22 4321 8866"
 ],
 "website": "https://axismyindia.org"
-},
-"Talent Zone Consultant": {
-"emails": [
-"info@talentzoneconsultant.com"
-],
-"phones": [
-"+91 78928 03570"
-],
-"website": "https://www.talentzoneconsultant.com"
 },
 "CyberFrat": {
 "emails": [
@@ -520,15 +530,6 @@
 ],
 "website": "https://www.capesindia.com"
 },
-"Arting Digital": {
-"emails": [
-"info@artingdigital.com"
-],
-"phones": [
-"+91 84274 18828"
-],
-"website": "https://artingdigital.com"
-},
 "Suncorp Solutions": {
 "emails": [],
 "phones": [
@@ -593,6 +594,15 @@
 ],
 "website": "https://www.unifyndlabs.com"
 },
+"Velocity Consultancy": {
+"emails": [
+"info@velocityconsultancy.com"
+],
+"phones": [
+"+91 93215 92734"
+],
+"website": "https://www.velocityconsultancy.com"
+},
 "Ease My Expo": {
 "emails": [
 "hello@easemyexpo.in"
@@ -611,15 +621,6 @@
 "+91 70195 80822"
 ],
 "website": "https://crizzen.com"
-},
-"Velocity Consultancy": {
-"emails": [
-"info@velocityconsultancy.com"
-],
-"phones": [
-"+91 93215 92734"
-],
-"website": "https://www.velocityconsultancy.com"
 },
 "TeamNest": {
 "emails": [
@@ -661,6 +662,22 @@
 ],
 "website": "https://www.leapswitch.com"
 },
+"PRAGMATIKE": {
+"emails": [
+"info@techinnovations.com"
+],
+"phones": [],
+"website": "https://www.pragmatike.com"
+},
+"Nabhya Ayurveda": {
+"emails": [
+"support@nabhyaayurveda.com"
+],
+"phones": [
+"+91 90826 28964"
+],
+"website": "https://nabhyaayurveda.com"
+},
 "Mitr HR Private Limited": {
 "emails": [
 "contact@mitrhr.com"
@@ -677,13 +694,6 @@
 "phones": [],
 "website": "https://simitbhagatstudios.com"
 },
-"PRAGMATIKE": {
-"emails": [
-"info@techinnovations.com"
-],
-"phones": [],
-"website": "https://www.pragmatike.com"
-},
 "Viewpoint Public Relations": {
 "emails": [
 "hello@inuvikhub.com"
@@ -692,15 +702,6 @@
 "+91 22 6501 0895"
 ],
 "website": "https://viewpointpublicrelations.com"
-},
-"Nabhya Ayurveda": {
-"emails": [
-"support@nabhyaayurveda.com"
-],
-"phones": [
-"+91 90826 28964"
-],
-"website": "https://nabhyaayurveda.com"
 },
 "DENTATHOME PRIVATE LIMITED": {
 "emails": [
