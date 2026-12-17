@@ -1,4 +1,58 @@
 {
+"Wipro": {
+"emails": [
+"info@wipro.com"
+],
+"phones": [
+"+91 86286 28022",
+"+91 82801 66500",
+"+91 20 4625 6700",
+"+91 20 2293 3700"
+],
+"website": "https://www.wipro.com"
+},
+"Stream HR": {
+"emails": [],
+"phones": [
+"+91 85911 51301"
+],
+"website": "https://www.streamhr.com"
+},
+"Time Nature Cure": {
+"emails": [],
+"phones": [
+"+91 88288 23005"
+],
+"website": "https://timenaturecure.com"
+},
+"Filmymantra": {
+"emails": [
+"info@filmymantra.com"
+],
+"phones": [
+"+91 70422 54318",
+"+91 22 4924 4678",
+"+91 99305 69752",
+"+91 98706 58578"
+],
+"website": "https://filmymantra.com"
+},
+"Hansa Cequity": {
+"emails": [],
+"phones": [
+"+91 22 6607 7000",
+"+91 87777 53001"
+],
+"website": "https://hansacequity.com"
+},
+"Thocess Innovation Lab Limited": {
+"emails": [],
+"phones": [
+"+91 22 4166 1200",
+"+91 93238 22211"
+],
+"website": "https://thocess.com"
+},
 "Kotak Mahindra Bank": {
 "emails": [],
 "phones": [
@@ -111,58 +165,12 @@
 ],
 "website": "https://www.hsbc.com"
 },
-"Time Nature Cure": {
-"emails": [],
-"phones": [
-"+91 88288 23005"
-],
-"website": "https://timenaturecure.com"
-},
-"Filmymantra": {
-"emails": [
-"info@filmymantra.com"
-],
-"phones": [
-"+91 70422 54318",
-"+91 22 4924 4678",
-"+91 99305 69752",
-"+91 98706 58578"
-],
-"website": "https://filmymantra.com"
-},
-"Hansa Cequity": {
-"emails": [],
-"phones": [
-"+91 22 6607 7000",
-"+91 87777 53001"
-],
-"website": "https://hansacequity.com"
-},
-"Thocess Innovation Lab Limited": {
-"emails": [],
-"phones": [
-"+91 22 4166 1200",
-"+91 93238 22211"
-],
-"website": "https://thocess.com"
-},
 "Dhan (Raise)": {
 "emails": [],
 "phones": [
 "+91 86557 40961"
 ],
 "website": "https://dhan.co"
-},
-"Jiostar India Private Limited": {
-"emails": [
-"hello@jiostar.com"
-],
-"phones": [
-"+91 22 6630 5555",
-"+91 22 6265 4451",
-"+91 22 6265 4040"
-],
-"website": "https://www.jiostar.com"
 },
 "Echo Booom": {
 "emails": [
@@ -176,6 +184,17 @@
 "+91 85911 94032"
 ],
 "website": "https://echobooom.com"
+},
+"Jiostar India Private Limited": {
+"emails": [
+"hello@jiostar.com"
+],
+"phones": [
+"+91 22 6630 5555",
+"+91 22 6265 4451",
+"+91 22 6265 4040"
+],
+"website": "https://www.jiostar.com"
 },
 "Zscaler": {
 "emails": [],
@@ -192,13 +211,6 @@
 "phones": [],
 "website": "https://www.finnovate.in"
 },
-"Enrichment Express": {
-"emails": [],
-"phones": [
-"+91 93210 27363"
-],
-"website": "https://www.enrichmentexpress.com"
-},
 "PeopleHum": {
 "emails": [
 "connect@peoplehum.com"
@@ -207,6 +219,13 @@
 "+91 97691 44720"
 ],
 "website": "https://www.peoplehum.com"
+},
+"Enrichment Express": {
+"emails": [],
+"phones": [
+"+91 93210 27363"
+],
+"website": "https://www.enrichmentexpress.com"
 },
 "WPP Media": {
 "emails": [
@@ -289,18 +308,6 @@
 "phones": [],
 "website": "https://www.zurich.com"
 },
-"Dreamcast": {
-"emails": [
-"contact@dreamcast.in",
-"hr@dreamcast.co",
-"marketing@dreamcast.in"
-],
-"phones": [
-"+91 95099 36100",
-"+91 73400 66160"
-],
-"website": "https://www.dreamcast.in"
-},
 "Mobavenue": {
 "emails": [
 "contact@mobavenue.com",
@@ -312,6 +319,18 @@
 "+91 86554 47386"
 ],
 "website": "https://www.mobavenue.ai"
+},
+"Dreamcast": {
+"emails": [
+"contact@dreamcast.in",
+"hr@dreamcast.co",
+"marketing@dreamcast.in"
+],
+"phones": [
+"+91 95099 36100",
+"+91 73400 66160"
+],
+"website": "https://www.dreamcast.in"
 },
 "Brandmovers India": {
 "emails": [
@@ -465,15 +484,6 @@
 ],
 "website": "https://linkpromotions.co.in"
 },
-"Axium Global": {
-"emails": [
-"info@axiumglobal.com"
-],
-"phones": [
-"+91 73036 56657"
-],
-"website": "https://www.axiumglobal.com"
-},
 "Aurum PropTech": {
 "emails": [
 "contact@aurumproptech.in"
@@ -566,15 +576,6 @@
 ],
 "website": "https://prudenttec.com"
 },
-"Velocity Consultancy": {
-"emails": [
-"info@velocityconsultancy.com"
-],
-"phones": [
-"+91 93215 92734"
-],
-"website": "https://www.velocityconsultancy.com"
-},
 "Ease My Expo": {
 "emails": [
 "hello@easemyexpo.in"
@@ -594,6 +595,15 @@
 ],
 "website": "https://crizzen.com"
 },
+"Velocity Consultancy": {
+"emails": [
+"info@velocityconsultancy.com"
+],
+"phones": [
+"+91 93215 92734"
+],
+"website": "https://www.velocityconsultancy.com"
+},
 "TeamNest": {
 "emails": [
 "sales@teamnest.com"
@@ -611,15 +621,6 @@
 "+91 98184 34567"
 ],
 "website": "https://www.mitrhr.com"
-},
-"Triangular Dots": {
-"emails": [
-"contact@triangulardots.com"
-],
-"phones": [
-"+91 98923 23460"
-],
-"website": "https://www.triangulardots.com"
 },
 "Havas": {
 "emails": [
@@ -684,6 +685,15 @@
 "+91 22 6501 0895"
 ],
 "website": "https://viewpointpublicrelations.com"
+},
+"Triangular Dots": {
+"emails": [
+"contact@triangulardots.com"
+],
+"phones": [
+"+91 98923 23460"
+],
+"website": "https://www.triangulardots.com"
 },
 "Unifynd Labs (U.LABS)": {
 "emails": [
