@@ -1,13 +1,26 @@
 {
-"NVIDIA": {
+"eClerx": {
 "emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@bdc.is",
-"sales@digitalrealty.com"
+"info@eclerx.com"
 ],
 "phones": [],
-"website": "https://www.nvidia.com"
+"website": "https://eclerx.com"
+},
+"Suncorp Solutions": {
+"emails": [],
+"phones": [
+"+91 93231 25404"
+],
+"website": "https://www.suncorpsolutions.in"
+},
+"Tata Teleservices": {
+"emails": [],
+"phones": [
+"1800 266 1800",
+"1800 410 1800",
+"1800 266 1515"
+],
+"website": "https://www.tatatelebusiness.com"
 },
 "Echo Booom": {
 "emails": [
@@ -21,6 +34,16 @@
 "+91 85911 94032"
 ],
 "website": "https://echobooom.com"
+},
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@bdc.is",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
 },
 "Kotak Mahindra Bank": {
 "emails": [],
@@ -64,6 +87,13 @@
 ],
 "website": "https://www.crowdstrike.com"
 },
+"GO MO Group": {
+"emails": [
+"hello@gomogroup.com"
+],
+"phones": [],
+"website": "https://www.gomogroup.com"
+},
 "Osumare": {
 "emails": [
 "hello@osumare.com",
@@ -76,13 +106,6 @@
 "+91 96041 53943"
 ],
 "website": "https://osumare.com"
-},
-"GO MO Group": {
-"emails": [
-"hello@gomogroup.com"
-],
-"phones": [],
-"website": "https://www.gomogroup.com"
 },
 "Wipro": {
 "emails": [
@@ -130,13 +153,6 @@
 "phones": [],
 "website": "https://www.zensar.com"
 },
-"eClerx": {
-"emails": [
-"info@eclerx.com"
-],
-"phones": [],
-"website": "https://eclerx.com"
-},
 "Pericles Ventures Private Limited": {
 "emails": [
 "info@periclesventures.com"
@@ -182,14 +198,6 @@
 ],
 "website": "https://indovance.com"
 },
-"Futurism Technologies": {
-"emails": [],
-"phones": [
-"+91 80006 51200",
-"+91 20 6712 0700"
-],
-"website": "https://www.futurismtechnologies.com"
-},
 "Baxture Technologies": {
 "emails": [
 "hr@baxture.com",
@@ -200,6 +208,14 @@
 ],
 "website": "https://baxture.com"
 },
+"Futurism Technologies": {
+"emails": [],
+"phones": [
+"+91 80006 51200",
+"+91 20 6712 0700"
+],
+"website": "https://www.futurismtechnologies.com"
+},
 "FUTURES AND CAREERS": {
 "emails": [
 "careers@futuresandcareers.com"
@@ -208,22 +224,6 @@
 "+91 99023 45960"
 ],
 "website": "https://futuresandcareers.com"
-},
-"Amura Marketing Technologies": {
-"emails": [
-"enquire@amuratech.com"
-],
-"phones": [
-"+91 85302 33394"
-],
-"website": "https://www.amuratech.com"
-},
-"Proconvis Consultants Private Limited": {
-"emails": [],
-"phones": [
-"+91 20 4140 5316"
-],
-"website": "https://proconvis.com"
 },
 "r3 Consultant": {
 "emails": [],
@@ -284,6 +284,22 @@
 "+91 84274 18828"
 ],
 "website": "https://artingdigital.com"
+},
+"Amura Marketing Technologies": {
+"emails": [
+"enquire@amuratech.com"
+],
+"phones": [
+"+91 85302 33394"
+],
+"website": "https://www.amuratech.com"
+},
+"Proconvis Consultants Private Limited": {
+"emails": [],
+"phones": [
+"+91 20 4140 5316"
+],
+"website": "https://proconvis.com"
 },
 "Verve Advisory Private Limited": {
 "emails": [
@@ -443,15 +459,6 @@
 ],
 "phones": [],
 "website": "https://www.coditude.com"
-},
-"Tata Teleservices": {
-"emails": [],
-"phones": [
-"1800 266 1800",
-"1800 410 1800",
-"1800 266 1515"
-],
-"website": "https://www.tatatelebusiness.com"
 },
 "TAO Architecture": {
 "emails": [],
