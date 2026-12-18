@@ -199,13 +199,6 @@
 ],
 "website": "https://futuresandcareers.com"
 },
-"Proconvis Consultants Private Limited": {
-"emails": [],
-"phones": [
-"+91 20 4140 5316"
-],
-"website": "https://proconvis.com"
-},
 "Amura Marketing Technologies": {
 "emails": [
 "enquire@amuratech.com"
@@ -214,6 +207,13 @@
 "+91 85302 33394"
 ],
 "website": "https://www.amuratech.com"
+},
+"Proconvis Consultants Private Limited": {
+"emails": [],
+"phones": [
+"+91 20 4140 5316"
+],
+"website": "https://proconvis.com"
 },
 "r3 Consultant": {
 "emails": [],
@@ -400,16 +400,6 @@
 ],
 "website": "https://www.gsourcedata.com"
 },
-"Bynry": {
-"emails": [
-"contact@bynry.io",
-"jobs@bynry.io"
-],
-"phones": [
-"+91 93252 51217"
-],
-"website": "https://www.bynry.com"
-},
 "Phoenix": {
 "emails": [],
 "phones": [
@@ -427,6 +417,23 @@
 ],
 "website": "https://sidsfarm.com"
 },
+"Bynry": {
+"emails": [
+"contact@bynry.io",
+"jobs@bynry.io"
+],
+"phones": [
+"+91 93252 51217"
+],
+"website": "https://www.bynry.com"
+},
+"Coditude": {
+"emails": [
+"info@coditude.com"
+],
+"phones": [],
+"website": "https://www.coditude.com"
+},
 "BASF": {
 "emails": [],
 "phones": [
@@ -436,13 +443,6 @@
 "1800 426 8696"
 ],
 "website": "https://www.basf.com"
-},
-"Coditude": {
-"emails": [
-"info@coditude.com"
-],
-"phones": [],
-"website": "https://www.coditude.com"
 },
 "Tata Teleservices": {
 "emails": [],
@@ -512,15 +512,6 @@
 "phones": [],
 "website": "https://nice-services.aero"
 },
-"Purple Corp": {
-"emails": [
-"info@purplecorp.in"
-],
-"phones": [
-"+91 92281 72966"
-],
-"website": "https://purplecorp.in"
-},
 "Sellability": {
 "emails": [
 "career@sellability.in",
@@ -530,6 +521,15 @@
 "+91 92091 95848"
 ],
 "website": "https://sellability.in"
+},
+"Purple Corp": {
+"emails": [
+"info@purplecorp.in"
+],
+"phones": [
+"+91 92281 72966"
+],
+"website": "https://purplecorp.in"
 },
 "HM Ad-World": {
 "emails": [
@@ -564,6 +564,13 @@
 ],
 "website": "https://www.unborefoods.com"
 },
+"PaperTrue": {
+"emails": [
+"support@papertrue.com"
+],
+"phones": [],
+"website": "https://www.papertrue.com"
+},
 "Growloc Private Limited": {
 "emails": [
 "contact@growloc.com"
@@ -572,13 +579,6 @@
 "+91 90110 14488"
 ],
 "website": "https://www.growloc.com"
-},
-"PaperTrue": {
-"emails": [
-"support@papertrue.com"
-],
-"phones": [],
-"website": "https://www.papertrue.com"
 },
 "Leapswitch Networks Pvt Ltd": {
 "emails": [

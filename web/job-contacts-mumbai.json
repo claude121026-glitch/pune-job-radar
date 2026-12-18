@@ -182,6 +182,26 @@
 ],
 "website": "https://hansacequity.com"
 },
+"Filmymantra": {
+"emails": [
+"info@filmymantra.com"
+],
+"phones": [
+"+91 70422 54318",
+"+91 22 4924 4678",
+"+91 99305 69752",
+"+91 98706 58578"
+],
+"website": "https://filmymantra.com"
+},
+"Thocess Innovation Lab Limited": {
+"emails": [],
+"phones": [
+"+91 22 4166 1200",
+"+91 93238 22211"
+],
+"website": "https://thocess.com"
+},
 "Kroll": {
 "emails": [],
 "phones": [
@@ -238,26 +258,6 @@
 ],
 "website": "https://www.fruitbowldigital.com"
 },
-"Filmymantra": {
-"emails": [
-"info@filmymantra.com"
-],
-"phones": [
-"+91 70422 54318",
-"+91 22 4924 4678",
-"+91 99305 69752",
-"+91 98706 58578"
-],
-"website": "https://filmymantra.com"
-},
-"Thocess Innovation Lab Limited": {
-"emails": [],
-"phones": [
-"+91 22 4166 1200",
-"+91 93238 22211"
-],
-"website": "https://thocess.com"
-},
 "AALUCKS Talent Pro": {
 "emails": [
 "info.aaluckstalentpro@gmail.com"
@@ -307,13 +307,6 @@
 ],
 "website": "https://www.zscaler.com:443"
 },
-"Finnovate": {
-"emails": [
-"hello@finnovate.in"
-],
-"phones": [],
-"website": "https://www.finnovate.in"
-},
 "PeopleHum": {
 "emails": [
 "connect@peoplehum.com"
@@ -329,6 +322,13 @@
 "+91 93210 27363"
 ],
 "website": "https://www.enrichmentexpress.com"
+},
+"Finnovate": {
+"emails": [
+"hello@finnovate.in"
+],
+"phones": [],
+"website": "https://www.finnovate.in"
 },
 "WPP Media": {
 "emails": [
@@ -379,18 +379,6 @@
 ],
 "website": "https://www.growisto.com"
 },
-"Mobavenue": {
-"emails": [
-"contact@mobavenue.com",
-"info@mobavenue.com",
-"recruitment@mobavenue.com",
-"sales@mobavenue.com"
-],
-"phones": [
-"+91 86554 47386"
-],
-"website": "https://www.mobavenue.ai"
-},
 "Zurich": {
 "emails": [
 "contact.us@farmers.com",
@@ -412,6 +400,18 @@
 "+91 73400 66160"
 ],
 "website": "https://www.dreamcast.in"
+},
+"Mobavenue": {
+"emails": [
+"contact@mobavenue.com",
+"info@mobavenue.com",
+"recruitment@mobavenue.com",
+"sales@mobavenue.com"
+],
+"phones": [
+"+91 86554 47386"
+],
+"website": "https://www.mobavenue.ai"
 },
 "Trip Jack": {
 "emails": [],
@@ -688,15 +688,21 @@
 ],
 "website": "https://www.teamnest.com"
 },
-"Leapswitch Networks Pvt Ltd": {
+"Mitr HR Private Limited": {
 "emails": [
-"sales@leapswitch.com",
-"support@leapswitch.com"
+"contact@mitrhr.com"
 ],
 "phones": [
-"+91 95996 56657"
+"+91 98184 34567"
 ],
-"website": "https://www.leapswitch.com"
+"website": "https://www.mitrhr.com"
+},
+"Merakie Experiential Solutions": {
+"emails": [],
+"phones": [
+"+91 98198 26698"
+],
+"website": "https://merakie.in"
 },
 "Havas": {
 "emails": [
@@ -704,13 +710,6 @@
 ],
 "phones": [],
 "website": "https://www.havas.com"
-},
-"PRAGMATIKE": {
-"emails": [
-"info@techinnovations.com"
-],
-"phones": [],
-"website": "https://www.pragmatike.com"
 },
 "Evogue Media LLP": {
 "emails": [
@@ -726,6 +725,23 @@
 "phones": [],
 "website": "https://proximity.tech"
 },
+"Leapswitch Networks Pvt Ltd": {
+"emails": [
+"sales@leapswitch.com",
+"support@leapswitch.com"
+],
+"phones": [
+"+91 95996 56657"
+],
+"website": "https://www.leapswitch.com"
+},
+"PRAGMATIKE": {
+"emails": [
+"info@techinnovations.com"
+],
+"phones": [],
+"website": "https://www.pragmatike.com"
+},
 "Nabhya Ayurveda": {
 "emails": [
 "support@nabhyaayurveda.com"
@@ -734,15 +750,6 @@
 "+91 90826 28964"
 ],
 "website": "https://nabhyaayurveda.com"
-},
-"Mitr HR Private Limited": {
-"emails": [
-"contact@mitrhr.com"
-],
-"phones": [
-"+91 98184 34567"
-],
-"website": "https://www.mitrhr.com"
 },
 "Simit Bhagat Studios": {
 "emails": [
