@@ -1,13 +1,36 @@
 {
-"Bajaj Finance": {
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@bdc.is",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
+},
+"Echo Booom": {
+"emails": [
+"contact@echobooom.com",
+"info@echobooom.com"
+],
+"phones": [
+"1800 267 4999",
+"+91 60033 68630",
+"+91 93245 81564",
+"+91 85911 94032"
+],
+"website": "https://echobooom.com"
+},
+"Kotak Mahindra Bank": {
 "emails": [],
 "phones": [
-"+91 22 4529 7300",
-"+91 20 6910 5935",
-"+91 96070 25035",
-"+91 20 7187 8321"
+"1800 209 0000",
+"+91 22 6204 2001",
+"1800 209 8800",
+"1800 266 4545"
 ],
-"website": "https://www.bajajhousingfinance.in"
+"website": "https://www.kotak.bank.in"
 },
 "iTeach Schools": {
 "emails": [
@@ -17,6 +40,16 @@
 "+91 90679 82924"
 ],
 "website": "https://www.iteachschools.org"
+},
+"Bajaj Finance": {
+"emails": [],
+"phones": [
+"+91 22 4529 7300",
+"+91 20 6910 5935",
+"+91 96070 25035",
+"+91 20 7187 8321"
+],
+"website": "https://www.bajajhousingfinance.in"
 },
 "CrowdStrike": {
 "emails": [
@@ -97,16 +130,6 @@
 "phones": [],
 "website": "https://www.zensar.com"
 },
-"Kotak Mahindra Bank": {
-"emails": [],
-"phones": [
-"1800 209 0000",
-"+91 22 6204 2001",
-"1800 209 8800",
-"1800 266 4545"
-],
-"website": "https://www.kotak.bank.in"
-},
 "eClerx": {
 "emails": [
 "info@eclerx.com"
@@ -176,19 +199,6 @@
 "+91 70281 11820"
 ],
 "website": "https://baxture.com"
-},
-"Echo Booom": {
-"emails": [
-"contact@echobooom.com",
-"info@echobooom.com"
-],
-"phones": [
-"1800 267 4999",
-"+91 60033 68630",
-"+91 93245 81564",
-"+91 85911 94032"
-],
-"website": "https://echobooom.com"
 },
 "FUTURES AND CAREERS": {
 "emails": [
@@ -434,16 +444,6 @@
 "phones": [],
 "website": "https://www.coditude.com"
 },
-"BASF": {
-"emails": [],
-"phones": [
-"1800 962 7831",
-"1800 443 6460",
-"1800 825 3000",
-"1800 426 8696"
-],
-"website": "https://www.basf.com"
-},
 "Tata Teleservices": {
 "emails": [],
 "phones": [
@@ -459,16 +459,6 @@
 "+91 74477 19343"
 ],
 "website": "https://taoarchitecture.com"
-},
-"NVIDIA": {
-"emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@bdc.is",
-"sales@digitalrealty.com"
-],
-"phones": [],
-"website": "https://www.nvidia.com"
 },
 "Prometteur Solutions Pvt. Ltd.": {
 "emails": [
@@ -512,6 +502,15 @@
 "phones": [],
 "website": "https://nice-services.aero"
 },
+"Purple Corp": {
+"emails": [
+"info@purplecorp.in"
+],
+"phones": [
+"+91 92281 72966"
+],
+"website": "https://purplecorp.in"
+},
 "Sellability": {
 "emails": [
 "career@sellability.in",
@@ -521,15 +520,6 @@
 "+91 92091 95848"
 ],
 "website": "https://sellability.in"
-},
-"Purple Corp": {
-"emails": [
-"info@purplecorp.in"
-],
-"phones": [
-"+91 92281 72966"
-],
-"website": "https://purplecorp.in"
 },
 "HM Ad-World": {
 "emails": [
