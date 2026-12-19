@@ -1,4 +1,13 @@
 {
+"Mittal": {
+"emails": [
+"sales@mittal.com"
+],
+"phones": [
+"+91 20 0177 0250"
+],
+"website": "https://www.mittal.com"
+},
 "Xclusive Interiors": {
 "emails": [
 "business@xclusiveinteriors.in",
@@ -390,15 +399,6 @@
 ],
 "website": "https://www.teamplus.in"
 },
-"Mittal": {
-"emails": [
-"sales@mittal.com"
-],
-"phones": [
-"+91 20 0177 0250"
-],
-"website": "https://www.mittal.com"
-},
 "UniAthena": {
 "emails": [],
 "phones": [
@@ -456,19 +456,19 @@
 ],
 "website": "https://www.bynry.com"
 },
-"Madhive": {
-"emails": [
-"contact@madhive.com"
-],
-"phones": [],
-"website": "https://www.madhive.com"
-},
 "Coditude": {
 "emails": [
 "info@coditude.com"
 ],
 "phones": [],
 "website": "https://www.coditude.com"
+},
+"Madhive": {
+"emails": [
+"contact@madhive.com"
+],
+"phones": [],
+"website": "https://www.madhive.com"
 },
 "TAO Architecture": {
 "emails": [],
@@ -519,15 +519,6 @@
 "phones": [],
 "website": "https://nice-services.aero"
 },
-"Purple Corp": {
-"emails": [
-"info@purplecorp.in"
-],
-"phones": [
-"+91 92281 72966"
-],
-"website": "https://purplecorp.in"
-},
 "Sellability": {
 "emails": [
 "career@sellability.in",
@@ -537,6 +528,15 @@
 "+91 92091 95848"
 ],
 "website": "https://sellability.in"
+},
+"Purple Corp": {
+"emails": [
+"info@purplecorp.in"
+],
+"phones": [
+"+91 92281 72966"
+],
+"website": "https://purplecorp.in"
 },
 "HM Ad-World": {
 "emails": [
@@ -571,13 +571,6 @@
 ],
 "website": "https://www.unborefoods.com"
 },
-"PaperTrue": {
-"emails": [
-"support@papertrue.com"
-],
-"phones": [],
-"website": "https://www.papertrue.com"
-},
 "Growloc Private Limited": {
 "emails": [
 "contact@growloc.com"
@@ -586,6 +579,13 @@
 "+91 90110 14488"
 ],
 "website": "https://www.growloc.com"
+},
+"PaperTrue": {
+"emails": [
+"support@papertrue.com"
+],
+"phones": [],
+"website": "https://www.papertrue.com"
 },
 "Leapswitch Networks Pvt Ltd": {
 "emails": [

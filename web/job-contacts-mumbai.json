@@ -92,19 +92,19 @@
 ],
 "website": "https://iide.co"
 },
-"Brandmovers India": {
-"emails": [
-"info@brandmovers.com"
-],
-"phones": [],
-"website": "https://www.brandmovers.com"
-},
 "Amber EdTech": {
 "emails": [
 "jobs@amberedtech.com"
 ],
 "phones": [],
 "website": "https://www.amberedtech.com"
+},
+"Brandmovers India": {
+"emails": [
+"info@brandmovers.com"
+],
+"phones": [],
+"website": "https://www.brandmovers.com"
 },
 "Ketto": {
 "emails": [
@@ -250,14 +250,6 @@
 ],
 "website": "https://timenaturecure.com"
 },
-"Hansa Cequity": {
-"emails": [],
-"phones": [
-"+91 22 6607 7000",
-"+91 87777 53001"
-],
-"website": "https://hansacequity.com"
-},
 "Filmymantra": {
 "emails": [
 "info@filmymantra.com"
@@ -269,6 +261,14 @@
 "+91 98706 58578"
 ],
 "website": "https://filmymantra.com"
+},
+"Hansa Cequity": {
+"emails": [],
+"phones": [
+"+91 22 6607 7000",
+"+91 87777 53001"
+],
+"website": "https://hansacequity.com"
 },
 "Thocess Innovation Lab Limited": {
 "emails": [],
@@ -410,6 +410,18 @@
 ],
 "website": "https://www.growisto.com"
 },
+"Dreamcast": {
+"emails": [
+"contact@dreamcast.in",
+"hr@dreamcast.co",
+"marketing@dreamcast.in"
+],
+"phones": [
+"+91 95099 36100",
+"+91 73400 66160"
+],
+"website": "https://www.dreamcast.in"
+},
 "Mobavenue": {
 "emails": [
 "contact@mobavenue.com",
@@ -431,18 +443,6 @@
 ],
 "phones": [],
 "website": "https://www.zurich.com"
-},
-"Dreamcast": {
-"emails": [
-"contact@dreamcast.in",
-"hr@dreamcast.co",
-"marketing@dreamcast.in"
-],
-"phones": [
-"+91 95099 36100",
-"+91 73400 66160"
-],
-"website": "https://www.dreamcast.in"
 },
 "Trip Jack": {
 "emails": [],
@@ -525,6 +525,13 @@
 ],
 "website": "https://drdento.com"
 },
+"Akshar Foundation": {
+"emails": [],
+"phones": [
+"+91 69009 20763"
+],
+"website": "https://www.aksharfoundation.org"
+},
 "Kuku FM": {
 "emails": [
 "support@kukufm.com"
@@ -533,13 +540,6 @@
 "+91 79491 07812"
 ],
 "website": "https://kukufm.com"
-},
-"Akshar Foundation": {
-"emails": [],
-"phones": [
-"+91 69009 20763"
-],
-"website": "https://www.aksharfoundation.org"
 },
 "Suncorp Solutions": {
 "emails": [],
@@ -663,6 +663,15 @@
 ],
 "website": "https://prudenttec.com"
 },
+"Unifynd Labs (U.LABS)": {
+"emails": [
+"hello@unifyndlabs.com"
+],
+"phones": [
+"+91 22 6741 1191"
+],
+"website": "https://www.unifyndlabs.com"
+},
 "Velocity Consultancy": {
 "emails": [
 "info@velocityconsultancy.com"
@@ -700,14 +709,35 @@
 ],
 "website": "https://www.teamnest.com"
 },
-"Mitr HR Private Limited": {
+"Triangular Dots": {
 "emails": [
-"contact@mitrhr.com"
+"contact@triangulardots.com"
 ],
 "phones": [
-"+91 98184 34567"
+"+91 98923 23460"
 ],
-"website": "https://www.mitrhr.com"
+"website": "https://www.triangulardots.com"
+},
+"Havas": {
+"emails": [
+"connect@havas.com"
+],
+"phones": [],
+"website": "https://www.havas.com"
+},
+"Evogue Media LLP": {
+"emails": [
+"info@evoguemedia.com"
+],
+"phones": [],
+"website": "https://evoguemedia.com"
+},
+"Proximity Works": {
+"emails": [
+"hello@proximity.tech"
+],
+"phones": [],
+"website": "https://proximity.tech"
 },
 "Leapswitch Networks Pvt Ltd": {
 "emails": [
@@ -719,12 +749,14 @@
 ],
 "website": "https://www.leapswitch.com"
 },
-"Havas": {
+"Mitr HR Private Limited": {
 "emails": [
-"connect@havas.com"
+"contact@mitrhr.com"
 ],
-"phones": [],
-"website": "https://www.havas.com"
+"phones": [
+"+91 98184 34567"
+],
+"website": "https://www.mitrhr.com"
 },
 "PRAGMATIKE": {
 "emails": [
@@ -741,29 +773,6 @@
 "+91 90826 28964"
 ],
 "website": "https://nabhyaayurveda.com"
-},
-"Evogue Media LLP": {
-"emails": [
-"info@evoguemedia.com"
-],
-"phones": [],
-"website": "https://evoguemedia.com"
-},
-"Proximity Works": {
-"emails": [
-"hello@proximity.tech"
-],
-"phones": [],
-"website": "https://proximity.tech"
-},
-"Unifynd Labs (U.LABS)": {
-"emails": [
-"hello@unifyndlabs.com"
-],
-"phones": [
-"+91 22 6741 1191"
-],
-"website": "https://www.unifyndlabs.com"
 },
 "Merakie Experiential Solutions": {
 "emails": [],
@@ -797,14 +806,5 @@
 "+91 96199 19458"
 ],
 "website": "https://dentathome.com"
-},
-"Triangular Dots": {
-"emails": [
-"contact@triangulardots.com"
-],
-"phones": [
-"+91 98923 23460"
-],
-"website": "https://www.triangulardots.com"
 }
 }
