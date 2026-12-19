@@ -41,16 +41,6 @@
 ],
 "website": "https://www.tatatelebusiness.com"
 },
-"NVIDIA": {
-"emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@bdc.is",
-"sales@digitalrealty.com"
-],
-"phones": [],
-"website": "https://www.nvidia.com"
-},
 "Echo Booom": {
 "emails": [
 "contact@echobooom.com",
@@ -73,6 +63,16 @@
 "1800 266 4545"
 ],
 "website": "https://www.kotak.bank.in"
+},
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@bdc.is",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
 },
 "iTeach Schools": {
 "emails": [
@@ -519,6 +519,15 @@
 "phones": [],
 "website": "https://nice-services.aero"
 },
+"Purple Corp": {
+"emails": [
+"info@purplecorp.in"
+],
+"phones": [
+"+91 92281 72966"
+],
+"website": "https://purplecorp.in"
+},
 "Sellability": {
 "emails": [
 "career@sellability.in",
@@ -528,15 +537,6 @@
 "+91 92091 95848"
 ],
 "website": "https://sellability.in"
-},
-"Purple Corp": {
-"emails": [
-"info@purplecorp.in"
-],
-"phones": [
-"+91 92281 72966"
-],
-"website": "https://purplecorp.in"
 },
 "HM Ad-World": {
 "emails": [
