@@ -21,13 +21,6 @@
 ],
 "website": "https://www.mobavenue.ai"
 },
-"eClerx": {
-"emails": [
-"info@eclerx.com"
-],
-"phones": [],
-"website": "https://eclerx.com"
-},
 "Fruitbowl Digital": {
 "emails": [
 "careers@fruitbowldigital.com",
@@ -37,6 +30,13 @@
 "+91 80698 57850"
 ],
 "website": "https://www.fruitbowldigital.com"
+},
+"eClerx": {
+"emails": [
+"info@eclerx.com"
+],
+"phones": [],
+"website": "https://eclerx.com"
 },
 "BC Web Wise Pvt Ltd": {
 "emails": [
@@ -246,6 +246,13 @@
 ],
 "website": "https://www.creatorcultmedia.com"
 },
+"Stream HR": {
+"emails": [],
+"phones": [
+"+91 85911 51301"
+],
+"website": "https://www.streamhr.com"
+},
 "Wipro": {
 "emails": [
 "info@wipro.com"
@@ -257,13 +264,6 @@
 "+91 20 2293 3700"
 ],
 "website": "https://www.wipro.com"
-},
-"Stream HR": {
-"emails": [],
-"phones": [
-"+91 85911 51301"
-],
-"website": "https://www.streamhr.com"
 },
 "Time Nature Cure": {
 "emails": [],
