@@ -1,4 +1,11 @@
 {
+"Brandmovers India": {
+"emails": [
+"info@brandmovers.com"
+],
+"phones": [],
+"website": "https://www.brandmovers.com"
+},
 "Group Bayport": {
 "emails": [
 "info@groupbayport.com"
@@ -85,13 +92,6 @@
 "+91 80698 57850"
 ],
 "website": "https://www.fruitbowldigital.com"
-},
-"SyncUp": {
-"emails": [
-"support@syncup.in"
-],
-"phones": [],
-"website": "https://www.syncup.in"
 },
 "BC Web Wise Pvt Ltd": {
 "emails": [
@@ -231,13 +231,6 @@
 "phones": [],
 "website": "https://www.amberedtech.com"
 },
-"Brandmovers India": {
-"emails": [
-"info@brandmovers.com"
-],
-"phones": [],
-"website": "https://www.brandmovers.com"
-},
 "Ketto": {
 "emails": [
 "info@ketto.org"
@@ -353,6 +346,17 @@
 ],
 "website": "https://timenaturecure.com"
 },
+"Filmymantra": {
+"emails": [
+"info@filmymantra.com"
+],
+"phones": [
+"+91 22 4924 4678",
+"+91 99305 69752",
+"+91 98706 58578"
+],
+"website": "https://filmymantra.com"
+},
 "Hansa Cequity": {
 "emails": [],
 "phones": [
@@ -368,18 +372,6 @@
 "+91 93238 22211"
 ],
 "website": "https://thocess.com"
-},
-"Filmymantra": {
-"emails": [
-"info@filmymantra.com"
-],
-"phones": [
-"+91 70422 54318",
-"+91 22 4924 4678",
-"+91 99305 69752",
-"+91 98706 58578"
-],
-"website": "https://filmymantra.com"
 },
 "Kroll": {
 "emails": [],
@@ -590,6 +582,7 @@
 "emails": [
 "sales@alignedenergy.com",
 "sales@atnorth.com",
+"sales@bdc.is",
 "sales@digitalrealty.com"
 ],
 "phones": [],
@@ -648,6 +641,15 @@
 ],
 "website": "https://www.aurumproptech.in"
 },
+"Talent Linked Consultancy": {
+"emails": [
+"hr@talentlinkedconsultancy.com"
+],
+"phones": [
+"+91 72083 14993"
+],
+"website": "https://talentlinkedconsultancy.com"
+},
 "Capes India": {
 "emails": [
 "hello@capesindia.com"
@@ -657,14 +659,15 @@
 ],
 "website": "https://www.capesindia.com"
 },
-"Talent Linked Consultancy": {
+"SaffireTech": {
 "emails": [
-"hr@talentlinkedconsultancy.com"
+"marketing@saffiretech.com",
+"sales@saffiretech.com"
 ],
 "phones": [
-"+91 72083 14993"
+"+91 99307 10093"
 ],
-"website": "https://talentlinkedconsultancy.com"
+"website": "https://www.saffiretech.com"
 },
 "Hinduja Hospital": {
 "emails": [],
@@ -733,24 +736,6 @@
 ],
 "website": "https://www.velocityconsultancy.com"
 },
-"Unifynd Labs (U.LABS)": {
-"emails": [
-"hello@unifyndlabs.com"
-],
-"phones": [
-"+91 22 6741 1191"
-],
-"website": "https://www.unifyndlabs.com"
-},
-"Ease My Expo": {
-"emails": [
-"hello@easemyexpo.in"
-],
-"phones": [
-"+91 78998 70113"
-],
-"website": "https://www.easemyexpo.com"
-},
 "Crizzen": {
 "emails": [
 "info@crizzen.com"
@@ -770,62 +755,6 @@
 ],
 "website": "https://www.teamnest.com"
 },
-"Leapswitch Networks Pvt Ltd": {
-"emails": [
-"sales@leapswitch.com",
-"support@leapswitch.com"
-],
-"phones": [
-"+91 95996 56657"
-],
-"website": "https://www.leapswitch.com"
-},
-"Havas": {
-"emails": [
-"connect@havas.com"
-],
-"phones": [],
-"website": "https://www.havas.com"
-},
-"PRAGMATIKE": {
-"emails": [
-"info@techinnovations.com"
-],
-"phones": [],
-"website": "https://www.pragmatike.com"
-},
-"Nabhya Ayurveda": {
-"emails": [
-"support@nabhyaayurveda.com"
-],
-"phones": [
-"+91 90826 28964"
-],
-"website": "https://nabhyaayurveda.com"
-},
-"Proximity Works": {
-"emails": [
-"hello@proximity.tech"
-],
-"phones": [],
-"website": "https://proximity.tech"
-},
-"Triangular Dots": {
-"emails": [
-"contact@triangulardots.com"
-],
-"phones": [
-"+91 98923 23460"
-],
-"website": "https://www.triangulardots.com"
-},
-"Evogue Media LLP": {
-"emails": [
-"info@evoguemedia.com"
-],
-"phones": [],
-"website": "https://evoguemedia.com"
-},
 "Mitr HR Private Limited": {
 "emails": [
 "contact@mitrhr.com"
@@ -841,5 +770,70 @@
 "+91 98198 26698"
 ],
 "website": "https://merakie.in"
+},
+"Triangular Dots": {
+"emails": [
+"contact@triangulardots.com"
+],
+"phones": [
+"+91 98923 23460"
+],
+"website": "https://www.triangulardots.com"
+},
+"Havas": {
+"emails": [
+"connect@havas.com"
+],
+"phones": [],
+"website": "https://www.havas.com"
+},
+"Proximity Works": {
+"emails": [
+"hello@proximity.tech"
+],
+"phones": [],
+"website": "https://proximity.tech"
+},
+"Leapswitch Networks Pvt Ltd": {
+"emails": [
+"sales@leapswitch.com",
+"support@leapswitch.com"
+],
+"phones": [
+"+91 95996 56657"
+],
+"website": "https://www.leapswitch.com"
+},
+"PRAGMATIKE": {
+"emails": [
+"info@techinnovations.com"
+],
+"phones": [],
+"website": "https://www.pragmatike.com"
+},
+"Unifynd Labs (U.LABS)": {
+"emails": [
+"hello@unifyndlabs.com"
+],
+"phones": [],
+"website": "https://www.ulabsglobal.com"
+},
+"Ease My Expo": {
+"emails": [
+"hello@easemyexpo.in"
+],
+"phones": [
+"+91 78998 70113"
+],
+"website": "https://www.easemyexpo.com"
+},
+"Nabhya Ayurveda": {
+"emails": [
+"support@nabhyaayurveda.com"
+],
+"phones": [
+"+91 90826 28964"
+],
+"website": "https://nabhyaayurveda.com"
 }
 }

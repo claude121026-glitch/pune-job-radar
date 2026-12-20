@@ -136,13 +136,6 @@
 ],
 "website": "https://osumare.com"
 },
-"GO MO Group": {
-"emails": [
-"hello@gomogroup.com"
-],
-"phones": [],
-"website": "https://www.gomogroup.com"
-},
 "Wipro": {
 "emails": [
 "info@wipro.com"
@@ -154,6 +147,13 @@
 "+91 20 2293 3700"
 ],
 "website": "https://www.wipro.com"
+},
+"GO MO Group": {
+"emails": [
+"hello@gomogroup.com"
+],
+"phones": [],
+"website": "https://www.gomogroup.com"
 },
 "Druva": {
 "emails": [],
@@ -536,15 +536,6 @@
 "phones": [],
 "website": "https://nice-services.aero"
 },
-"Purple Corp": {
-"emails": [
-"info@purplecorp.in"
-],
-"phones": [
-"+91 92281 72966"
-],
-"website": "https://purplecorp.in"
-},
 "Sellability": {
 "emails": [
 "career@sellability.in",
@@ -555,6 +546,15 @@
 ],
 "website": "https://sellability.in"
 },
+"Purple Corp": {
+"emails": [
+"info@purplecorp.in"
+],
+"phones": [
+"+91 92281 72966"
+],
+"website": "https://purplecorp.in"
+},
 "HM Ad-World": {
 "emails": [
 "marketing@hmadworld.com"
@@ -563,13 +563,6 @@
 "+91 70830 63378"
 ],
 "website": "https://hmadworld.com"
-},
-"Persistent Systems": {
-"emails": [
-"info@persistent.com"
-],
-"phones": [],
-"website": "https://www.persistent.com"
 },
 "Pattern": {
 "emails": [
@@ -588,6 +581,13 @@
 ],
 "website": "https://www.unborefoods.com"
 },
+"PaperTrue": {
+"emails": [
+"support@papertrue.com"
+],
+"phones": [],
+"website": "https://www.papertrue.com"
+},
 "Growloc Private Limited": {
 "emails": [
 "contact@growloc.com"
@@ -596,13 +596,6 @@
 "+91 90110 14488"
 ],
 "website": "https://www.growloc.com"
-},
-"PaperTrue": {
-"emails": [
-"support@papertrue.com"
-],
-"phones": [],
-"website": "https://www.papertrue.com"
 },
 "Leapswitch Networks Pvt Ltd": {
 "emails": [
