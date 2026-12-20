@@ -61,16 +61,6 @@
 ],
 "website": "https://www.tatatelebusiness.com"
 },
-"NVIDIA": {
-"emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@bdc.is",
-"sales@digitalrealty.com"
-],
-"phones": [],
-"website": "https://www.nvidia.com"
-},
 "Echo Booom": {
 "emails": [
 "contact@echobooom.com",
@@ -83,6 +73,16 @@
 "+91 85911 94032"
 ],
 "website": "https://echobooom.com"
+},
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@bdc.is",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
 },
 "Kotak Mahindra Bank": {
 "emails": [],
@@ -113,12 +113,15 @@
 ],
 "website": "https://www.bajajhousingfinance.in"
 },
-"GO MO Group": {
+"NewVison": {
 "emails": [
-"hello@gomogroup.com"
+"support@newvisonindia.com"
 ],
-"phones": [],
-"website": "https://www.gomogroup.com"
+"phones": [
+"+91 97171 31795",
+"+91 94243 29319"
+],
+"website": "https://www.newvisonindia.com"
 },
 "Osumare": {
 "emails": [
@@ -132,6 +135,13 @@
 "+91 96041 53943"
 ],
 "website": "https://osumare.com"
+},
+"GO MO Group": {
+"emails": [
+"hello@gomogroup.com"
+],
+"phones": [],
+"website": "https://www.gomogroup.com"
 },
 "Wipro": {
 "emails": [
@@ -251,6 +261,22 @@
 ],
 "website": "https://futuresandcareers.com"
 },
+"Amura Marketing Technologies": {
+"emails": [
+"enquire@amuratech.com"
+],
+"phones": [
+"+91 85302 33394"
+],
+"website": "https://www.amuratech.com"
+},
+"Proconvis Consultants Private Limited": {
+"emails": [],
+"phones": [
+"+91 20 4140 5316"
+],
+"website": "https://proconvis.com"
+},
 "r3 Consultant": {
 "emails": [],
 "phones": [
@@ -286,22 +312,6 @@
 "+91 90289 05640"
 ],
 "website": "https://www.qualys.com"
-},
-"Amura Marketing Technologies": {
-"emails": [
-"enquire@amuratech.com"
-],
-"phones": [
-"+91 85302 33394"
-],
-"website": "https://www.amuratech.com"
-},
-"Proconvis Consultants Private Limited": {
-"emails": [],
-"phones": [
-"+91 20 4140 5316"
-],
-"website": "https://proconvis.com"
 },
 "Legrand": {
 "emails": [
@@ -427,6 +437,13 @@
 ],
 "website": "https://www.sazmusic.in"
 },
+"Madhive": {
+"emails": [
+"contact@madhive.com"
+],
+"phones": [],
+"website": "https://www.madhive.com"
+},
 "Gsource Technologies": {
 "emails": [
 "info@gsourcedata.com"
@@ -469,13 +486,6 @@
 ],
 "phones": [],
 "website": "https://www.coditude.com"
-},
-"Madhive": {
-"emails": [
-"contact@madhive.com"
-],
-"phones": [],
-"website": "https://www.madhive.com"
 },
 "TAO Architecture": {
 "emails": [],
