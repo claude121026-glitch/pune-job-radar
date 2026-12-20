@@ -1,4 +1,127 @@
 {
+"BlackRock": {
+"emails": [],
+"phones": [
+"1800 441 7762",
+"1800 882 0052",
+"1800 474 2737"
+],
+"website": "https://www.blackrock.com"
+},
+"JioStar": {
+"emails": [
+"hello@jiostar.com"
+],
+"phones": [
+"+91 22 6630 5555",
+"+91 22 6265 4451",
+"+91 22 6265 4040"
+],
+"website": "https://www.jiostar.com"
+},
+"Kotak Mahindra Bank": {
+"emails": [],
+"phones": [
+"1800 209 0000",
+"+91 22 6204 2001",
+"1800 209 8800",
+"1800 266 4545"
+],
+"website": "https://www.kotak.bank.in"
+},
+"Quality HR India": {
+"emails": [
+"info@qualityhr.co.in"
+],
+"phones": [
+"+91 96249 99100",
+"+91 99249 99100",
+"+91 74349 99100",
+"+91 72039 99100"
+],
+"website": "https://qualityhr.co.in"
+},
+"Daten Wissen Pvt Ltd": {
+"emails": [
+"contact.us@datenwissen.com"
+],
+"phones": [
+"+91 98200 80751",
+"+91 90048 20117",
+"+91 70219 80537",
+"+91 79776 90595"
+],
+"website": "https://www.datenwissen.com"
+},
+"Nitco Limited": {
+"emails": [
+"marketing@nitco.in"
+],
+"phones": [
+"1800 266 4826"
+],
+"website": "https://www.nitco.in"
+},
+"Fruitbowl Digital": {
+"emails": [
+"careers@fruitbowldigital.com",
+"hello@fruitbowldigital.com"
+],
+"phones": [
+"+91 80698 57850"
+],
+"website": "https://www.fruitbowldigital.com"
+},
+"SyncUp": {
+"emails": [
+"support@syncup.in"
+],
+"phones": [],
+"website": "https://www.syncup.in"
+},
+"BC Web Wise Pvt Ltd": {
+"emails": [
+"info@bcwebwise.com"
+],
+"phones": [
+"+91 93216 99422",
+"+91 22 6767 4000"
+],
+"website": "https://www.bcwebwise.com"
+},
+"Masflair": {
+"emails": [
+"info@masflair.com"
+],
+"phones": [
+"+91 99300 84088",
+"+91 97691 84870",
+"+91 98209 95495"
+],
+"website": "https://masflair.com"
+},
+"Mashreq Bank": {
+"emails": [],
+"phones": [
+"+91 97144 24444"
+],
+"website": "https://www.mashreq.com"
+},
+"HSBC": {
+"emails": [],
+"phones": [
+"+91 20 7991 8888"
+],
+"website": "https://www.hsbc.com"
+},
+"Medtronic": {
+"emails": [],
+"phones": [
+"1800 551 5544",
+"1800 929 4043"
+],
+"website": "https://www.medtronic.com"
+},
 "Saffron4health": {
 "emails": [
 "info@saffron4health.com"
@@ -21,32 +144,12 @@
 ],
 "website": "https://www.mobavenue.ai"
 },
-"Fruitbowl Digital": {
-"emails": [
-"careers@fruitbowldigital.com",
-"hello@fruitbowldigital.com"
-],
-"phones": [
-"+91 80698 57850"
-],
-"website": "https://www.fruitbowldigital.com"
-},
 "eClerx": {
 "emails": [
 "info@eclerx.com"
 ],
 "phones": [],
 "website": "https://eclerx.com"
-},
-"BC Web Wise Pvt Ltd": {
-"emails": [
-"info@bcwebwise.com"
-],
-"phones": [
-"+91 93216 99422",
-"+91 22 6767 4000"
-],
-"website": "https://www.bcwebwise.com"
 },
 "Mintel": {
 "emails": [
@@ -73,13 +176,6 @@
 "+91 96522 26078"
 ],
 "website": "https://www.wppmedia.com"
-},
-"SyncUp": {
-"emails": [
-"support@syncup.in"
-],
-"phones": [],
-"website": "https://www.syncup.in"
 },
 "Headsup Corporation": {
 "emails": [
@@ -138,17 +234,6 @@
 ],
 "website": "https://www.ketto.org"
 },
-"JioStar": {
-"emails": [
-"hello@jiostar.com"
-],
-"phones": [
-"+91 22 6630 5555",
-"+91 22 6265 4451",
-"+91 22 6265 4040"
-],
-"website": "https://www.jiostar.com"
-},
 "Lattice Technologies": {
 "emails": [
 "mail@latticetechnologies.in"
@@ -197,16 +282,6 @@
 "phones": [],
 "website": "https://rearrangehome.com"
 },
-"Kotak Mahindra Bank": {
-"emails": [],
-"phones": [
-"1800 209 0000",
-"+91 22 6204 2001",
-"1800 209 8800",
-"1800 266 4545"
-],
-"website": "https://www.kotak.bank.in"
-},
 "Ribbon Communications": {
 "emails": [],
 "phones": [
@@ -216,14 +291,6 @@
 "+91 64988 74114"
 ],
 "website": "https://ribboncommunications.com"
-},
-"Medtronic": {
-"emails": [],
-"phones": [
-"1800 551 5544",
-"1800 929 4043"
-],
-"website": "https://www.medtronic.com"
 },
 "Apna": {
 "emails": [],
@@ -246,13 +313,6 @@
 ],
 "website": "https://www.creatorcultmedia.com"
 },
-"Stream HR": {
-"emails": [],
-"phones": [
-"+91 85911 51301"
-],
-"website": "https://www.streamhr.com"
-},
 "Wipro": {
 "emails": [
 "info@wipro.com"
@@ -265,12 +325,27 @@
 ],
 "website": "https://www.wipro.com"
 },
+"Stream HR": {
+"emails": [],
+"phones": [
+"+91 85911 51301"
+],
+"website": "https://www.streamhr.com"
+},
 "Time Nature Cure": {
 "emails": [],
 "phones": [
 "+91 88288 23005"
 ],
 "website": "https://timenaturecure.com"
+},
+"Hansa Cequity": {
+"emails": [],
+"phones": [
+"+91 22 6607 7000",
+"+91 87777 53001"
+],
+"website": "https://hansacequity.com"
 },
 "Filmymantra": {
 "emails": [
@@ -283,14 +358,6 @@
 "+91 98706 58578"
 ],
 "website": "https://filmymantra.com"
-},
-"Hansa Cequity": {
-"emails": [],
-"phones": [
-"+91 22 6607 7000",
-"+91 87777 53001"
-],
-"website": "https://hansacequity.com"
 },
 "Thocess Innovation Lab Limited": {
 "emails": [],
@@ -345,27 +412,6 @@
 "+91 80691 60000"
 ],
 "website": "https://www.saffronstays.com"
-},
-"AALUCKS Talent Pro": {
-"emails": [
-"info.aaluckstalentpro@gmail.com"
-],
-"phones": [],
-"website": "https://www.aaluckstalentpro.com"
-},
-"Salesforce": {
-"emails": [],
-"phones": [
-"1800 664 9073"
-],
-"website": "https://www.salesforce.com"
-},
-"HSBC": {
-"emails": [],
-"phones": [
-"+91 20 7991 8888"
-],
-"website": "https://www.hsbc.com"
 },
 "Echo Booom": {
 "emails": [
@@ -509,6 +555,15 @@
 ],
 "website": "https://seedglobaleducation.com"
 },
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
+},
 "Caresmith India": {
 "emails": [
 "support@caresmith.co.in",
@@ -525,15 +580,6 @@
 "+91 70455 19999"
 ],
 "website": "https://drdento.com"
-},
-"NVIDIA": {
-"emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@digitalrealty.com"
-],
-"phones": [],
-"website": "https://www.nvidia.com"
 },
 "Akshar Foundation": {
 "emails": [],
@@ -615,15 +661,6 @@
 "+91 98208 85000"
 ],
 "website": "https://www.hindujahospital.com"
-},
-"BlackRock": {
-"emails": [],
-"phones": [
-"1800 441 7762",
-"1800 882 0052",
-"1800 474 2737"
-],
-"website": "https://www.blackrock.com"
 },
 "Motilal Oswal Financial Services Ltd": {
 "emails": [],
@@ -806,15 +843,5 @@
 "+91 22 6501 0895"
 ],
 "website": "https://viewpointpublicrelations.com"
-},
-"DENTATHOME PRIVATE LIMITED": {
-"emails": [
-"info@dentathome.com"
-],
-"phones": [
-"+91 87880 21573",
-"+91 96199 19458"
-],
-"website": "https://dentathome.com"
 }
 }
