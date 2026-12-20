@@ -1,4 +1,15 @@
 {
+"Jiostar India Private Limited": {
+"emails": [
+"hello@jiostar.com"
+],
+"phones": [
+"+91 22 6630 5555",
+"+91 22 6265 4451",
+"+91 22 6265 4040"
+],
+"website": "https://www.jiostar.com"
+},
 "Brandmovers India": {
 "emails": [
 "info@brandmovers.com"
@@ -28,17 +39,6 @@
 "1800 474 2737"
 ],
 "website": "https://www.blackrock.com"
-},
-"JioStar": {
-"emails": [
-"hello@jiostar.com"
-],
-"phones": [
-"+91 22 6630 5555",
-"+91 22 6265 4451",
-"+91 22 6265 4040"
-],
-"website": "https://www.jiostar.com"
 },
 "Kotak Mahindra Bank": {
 "emails": [],
@@ -764,6 +764,16 @@
 ],
 "website": "https://www.mitrhr.com"
 },
+"Leapswitch Networks Pvt Ltd": {
+"emails": [
+"sales@leapswitch.com",
+"support@leapswitch.com"
+],
+"phones": [
+"+91 95996 56657"
+],
+"website": "https://www.leapswitch.com"
+},
 "Havas": {
 "emails": [
 "connect@havas.com"
@@ -777,16 +787,6 @@
 ],
 "phones": [],
 "website": "https://proximity.tech"
-},
-"Leapswitch Networks Pvt Ltd": {
-"emails": [
-"sales@leapswitch.com",
-"support@leapswitch.com"
-],
-"phones": [
-"+91 95996 56657"
-],
-"website": "https://www.leapswitch.com"
 },
 "PRAGMATIKE": {
 "emails": [
