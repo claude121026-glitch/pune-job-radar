@@ -74,16 +74,6 @@
 ],
 "website": "https://echobooom.com"
 },
-"NVIDIA": {
-"emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@bdc.is",
-"sales@digitalrealty.com"
-],
-"phones": [],
-"website": "https://www.nvidia.com"
-},
 "Kotak Mahindra Bank": {
 "emails": [],
 "phones": [
@@ -93,6 +83,16 @@
 "1800 266 4545"
 ],
 "website": "https://www.kotak.bank.in"
+},
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@bdc.is",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
 },
 "iTeach Schools": {
 "emails": [
@@ -270,6 +270,13 @@
 ],
 "website": "https://www.amuratech.com"
 },
+"G2Design Interior": {
+"emails": [],
+"phones": [
+"+91 91687 40555"
+],
+"website": "https://g2designinterior.com"
+},
 "Proconvis Consultants Private Limited": {
 "emails": [],
 "phones": [
@@ -437,13 +444,6 @@
 ],
 "website": "https://www.sazmusic.in"
 },
-"Madhive": {
-"emails": [
-"contact@madhive.com"
-],
-"phones": [],
-"website": "https://www.madhive.com"
-},
 "Gsource Technologies": {
 "emails": [
 "info@gsourcedata.com"
@@ -452,6 +452,13 @@
 "+91 20 6744 4000"
 ],
 "website": "https://www.gsourcedata.com"
+},
+"Madhive": {
+"emails": [
+"contact@madhive.com"
+],
+"phones": [],
+"website": "https://www.madhive.com"
 },
 "Phoenix": {
 "emails": [],
@@ -536,6 +543,15 @@
 "phones": [],
 "website": "https://nice-services.aero"
 },
+"Purple Corp": {
+"emails": [
+"info@purplecorp.in"
+],
+"phones": [
+"+91 92281 72966"
+],
+"website": "https://purplecorp.in"
+},
 "Sellability": {
 "emails": [
 "career@sellability.in",
@@ -545,15 +561,6 @@
 "+91 92091 95848"
 ],
 "website": "https://sellability.in"
-},
-"Purple Corp": {
-"emails": [
-"info@purplecorp.in"
-],
-"phones": [
-"+91 92281 72966"
-],
-"website": "https://purplecorp.in"
 },
 "HM Ad-World": {
 "emails": [
