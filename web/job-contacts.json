@@ -12,19 +12,19 @@
 ],
 "website": "https://www.crowdstrike.com"
 },
-"TYZER TECHNOLOGIES": {
-"emails": [
-"info@tyzergroup.com"
-],
-"phones": [],
-"website": "https://tyzergroup.com"
-},
 "Suncorp Solutions": {
 "emails": [],
 "phones": [
 "+91 93231 25404"
 ],
 "website": "https://www.suncorpsolutions.in"
+},
+"TYZER TECHNOLOGIES": {
+"emails": [
+"info@tyzergroup.com"
+],
+"phones": [],
+"website": "https://tyzergroup.com"
 },
 "Mittal": {
 "emails": [
@@ -103,25 +103,12 @@
 ],
 "website": "https://www.iteachschools.org"
 },
-"Bajaj Finance": {
-"emails": [],
-"phones": [
-"+91 22 4529 7300",
-"+91 20 6910 5935",
-"+91 96070 25035",
-"+91 20 7187 8321"
-],
-"website": "https://www.bajajhousingfinance.in"
-},
-"NewVison": {
+"GO MO Group": {
 "emails": [
-"support@newvisonindia.com"
+"hello@gomogroup.com"
 ],
-"phones": [
-"+91 97171 31795",
-"+91 94243 29319"
-],
-"website": "https://www.newvisonindia.com"
+"phones": [],
+"website": "https://www.gomogroup.com"
 },
 "Osumare": {
 "emails": [
@@ -147,13 +134,6 @@
 "+91 20 2293 3700"
 ],
 "website": "https://www.wipro.com"
-},
-"GO MO Group": {
-"emails": [
-"hello@gomogroup.com"
-],
-"phones": [],
-"website": "https://www.gomogroup.com"
 },
 "Druva": {
 "emails": [],
@@ -261,6 +241,14 @@
 ],
 "website": "https://futuresandcareers.com"
 },
+"r3 Consultant": {
+"emails": [],
+"phones": [
+"+91 95799 96349",
+"+91 98509 81051"
+],
+"website": "https://r3consultant.com"
+},
 "Amura Marketing Technologies": {
 "emails": [
 "enquire@amuratech.com"
@@ -270,13 +258,6 @@
 ],
 "website": "https://www.amuratech.com"
 },
-"G2Design Interior": {
-"emails": [],
-"phones": [
-"+91 91687 40555"
-],
-"website": "https://g2designinterior.com"
-},
 "Proconvis Consultants Private Limited": {
 "emails": [],
 "phones": [
@@ -284,13 +265,12 @@
 ],
 "website": "https://proconvis.com"
 },
-"r3 Consultant": {
+"G2Design Interior": {
 "emails": [],
 "phones": [
-"+91 95799 96349",
-"+91 98509 81051"
+"+91 91687 40555"
 ],
-"website": "https://r3consultant.com"
+"website": "https://g2designinterior.com"
 },
 "2coms": {
 "emails": [],
@@ -371,20 +351,6 @@
 ],
 "website": "https://vidushiinfotech.com"
 },
-"BeyondWalls": {
-"emails": [
-"support@beyondwalls.com"
-],
-"phones": [],
-"website": "https://www.beyondwalls.com"
-},
-"Simplify360": {
-"emails": [],
-"phones": [
-"+91 90368 54438"
-],
-"website": "https://www.simplify360.com"
-},
 "Birlasoft": {
 "emails": [],
 "phones": [
@@ -430,13 +396,6 @@
 ],
 "website": "https://uniathena.com"
 },
-"ProcDNA": {
-"emails": [
-"info@procdna.com"
-],
-"phones": [],
-"website": "https://www.procdna.com"
-},
 "SAZ Music": {
 "emails": [],
 "phones": [
@@ -476,6 +435,23 @@
 "+91 80080 02152"
 ],
 "website": "https://sidsfarm.com"
+},
+"Bajaj Finance": {
+"emails": [],
+"phones": [
+"+91 22 4529 7300",
+"+91 20 6910 5935",
+"+91 96070 25035",
+"+91 20 7187 8321"
+],
+"website": "https://www.bajajhousingfinance.in"
+},
+"ProcDNA": {
+"emails": [
+"info@procdna.com"
+],
+"phones": [],
+"website": "https://www.procdna.com"
 },
 "Bynry": {
 "emails": [
@@ -571,7 +547,7 @@
 ],
 "website": "https://hmadworld.com"
 },
-"Pattern": {
+"pattern": {
 "emails": [
 "hello@pattern.com"
 ],
@@ -603,23 +579,6 @@
 "+91 90110 14488"
 ],
 "website": "https://www.growloc.com"
-},
-"Leapswitch Networks Pvt Ltd": {
-"emails": [
-"sales@leapswitch.com",
-"support@leapswitch.com"
-],
-"phones": [
-"+91 95996 56657"
-],
-"website": "https://www.leapswitch.com"
-},
-"CrelioHealth": {
-"emails": [
-"info@creliohealth.com"
-],
-"phones": [],
-"website": "https://creliohealth.com"
 },
 "THE IMPACT ENGINE": {
 "emails": [
