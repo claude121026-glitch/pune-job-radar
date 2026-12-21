@@ -329,6 +329,14 @@
 ],
 "website": "https://hansacequity.com"
 },
+"Thocess Innovation Lab Limited": {
+"emails": [],
+"phones": [
+"+91 22 4166 1200",
+"+91 93238 22211"
+],
+"website": "https://thocess.com"
+},
 "Filmymantra": {
 "emails": [
 "info@filmymantra.com"
@@ -339,14 +347,6 @@
 "+91 98706 58578"
 ],
 "website": "https://filmymantra.com"
-},
-"Thocess Innovation Lab Limited": {
-"emails": [],
-"phones": [
-"+91 22 4166 1200",
-"+91 93238 22211"
-],
-"website": "https://thocess.com"
 },
 "Echo Booom": {
 "emails": [
@@ -483,6 +483,16 @@
 ],
 "website": "https://seedglobaleducation.com"
 },
+"Hudson Manpower": {
+"emails": [
+"hr@hudsonmanpower.com",
+"info@hudsonmanpower.com"
+],
+"phones": [
+"+91 80874 51874"
+],
+"website": "https://hudsonmanpower.com"
+},
 "Caresmith India": {
 "emails": [
 "support@caresmith.co.in",
@@ -499,16 +509,6 @@
 "+91 70455 19999"
 ],
 "website": "https://drdento.com"
-},
-"Hudson Manpower": {
-"emails": [
-"hr@hudsonmanpower.com",
-"info@hudsonmanpower.com"
-],
-"phones": [
-"+91 80874 51874"
-],
-"website": "https://hudsonmanpower.com"
 },
 "NVIDIA": {
 "emails": [
@@ -665,20 +665,6 @@
 ],
 "website": "https://www.teamnest.com"
 },
-"Havas": {
-"emails": [
-"connect@havas.com"
-],
-"phones": [],
-"website": "https://www.havas.com"
-},
-"Proximity Works": {
-"emails": [
-"hello@proximity.tech"
-],
-"phones": [],
-"website": "https://proximity.tech"
-},
 "Leapswitch Networks Pvt Ltd": {
 "emails": [
 "sales@leapswitch.com",
@@ -689,12 +675,35 @@
 ],
 "website": "https://www.leapswitch.com"
 },
+"Havas": {
+"emails": [
+"connect@havas.com"
+],
+"phones": [],
+"website": "https://www.havas.com"
+},
 "PRAGMATIKE": {
 "emails": [
 "info@techinnovations.com"
 ],
 "phones": [],
 "website": "https://www.pragmatike.com"
+},
+"Nabhya Ayurveda": {
+"emails": [
+"support@nabhyaayurveda.com"
+],
+"phones": [
+"+91 90826 28964"
+],
+"website": "https://nabhyaayurveda.com"
+},
+"Proximity Works": {
+"emails": [
+"hello@proximity.tech"
+],
+"phones": [],
+"website": "https://proximity.tech"
 },
 "Velocity Consultancy": {
 "emails": [
@@ -723,15 +732,6 @@
 "+91 98184 34567"
 ],
 "website": "https://www.mitrhr.com"
-},
-"Nabhya Ayurveda": {
-"emails": [
-"support@nabhyaayurveda.com"
-],
-"phones": [
-"+91 90826 28964"
-],
-"website": "https://nabhyaayurveda.com"
 },
 "Triangular Dots": {
 "emails": [
