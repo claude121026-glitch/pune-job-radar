@@ -1,4 +1,29 @@
 {
+"HSBC": {
+"emails": [],
+"phones": [
+"+91 20 7991 8888"
+],
+"website": "https://www.hsbc.com"
+},
+"Jiostar": {
+"emails": [
+"hello@jiostar.com"
+],
+"phones": [
+"+91 22 6630 5555",
+"+91 22 6265 4451",
+"+91 22 6265 4040"
+],
+"website": "https://www.jiostar.com"
+},
+"Alliance Recruitment Agency": {
+"emails": [],
+"phones": [
+"+91 89800 18741"
+],
+"website": "https://www.allianceinternational.co.in"
+},
 "Dextra Labs": {
 "emails": [
 "hello@dextralabs.com"
@@ -27,31 +52,6 @@
 ],
 "phones": [],
 "website": "https://www.opella.nl"
-},
-"HSBC": {
-"emails": [],
-"phones": [
-"+91 20 7991 8888"
-],
-"website": "https://www.hsbc.com"
-},
-"Alliance Recruitment Agency": {
-"emails": [],
-"phones": [
-"+91 89800 18741"
-],
-"website": "https://www.allianceinternational.co.in"
-},
-"Jiostar India Private Limited": {
-"emails": [
-"hello@jiostar.com"
-],
-"phones": [
-"+91 22 6630 5555",
-"+91 22 6265 4451",
-"+91 22 6265 4040"
-],
-"website": "https://www.jiostar.com"
 },
 "Brandmovers India": {
 "emails": [
@@ -162,16 +162,6 @@
 ],
 "website": "https://masflair.com"
 },
-"Saffron4health": {
-"emails": [
-"info@saffron4health.com"
-],
-"phones": [
-"+91 98332 32057",
-"+91 98216 29079"
-],
-"website": "https://saffron4health.com"
-},
 "Mobavenue": {
 "emails": [
 "contact@mobavenue.com",
@@ -183,6 +173,16 @@
 "+91 86554 47386"
 ],
 "website": "https://www.mobavenue.ai"
+},
+"Saffron4health": {
+"emails": [
+"info@saffron4health.com"
+],
+"phones": [
+"+91 98332 32057",
+"+91 98216 29079"
+],
+"website": "https://saffron4health.com"
 },
 "eClerx": {
 "emails": [
@@ -483,16 +483,6 @@
 ],
 "website": "https://seedglobaleducation.com"
 },
-"Hudson Manpower": {
-"emails": [
-"hr@hudsonmanpower.com",
-"info@hudsonmanpower.com"
-],
-"phones": [
-"+91 80874 51874"
-],
-"website": "https://hudsonmanpower.com"
-},
 "Caresmith India": {
 "emails": [
 "support@caresmith.co.in",
@@ -510,6 +500,16 @@
 ],
 "website": "https://drdento.com"
 },
+"Hudson Manpower": {
+"emails": [
+"hr@hudsonmanpower.com",
+"info@hudsonmanpower.com"
+],
+"phones": [
+"+91 80874 51874"
+],
+"website": "https://hudsonmanpower.com"
+},
 "NVIDIA": {
 "emails": [
 "sales@alignedenergy.com",
@@ -520,6 +520,13 @@
 "phones": [],
 "website": "https://www.nvidia.com"
 },
+"Akshar Foundation": {
+"emails": [],
+"phones": [
+"+91 69009 20763"
+],
+"website": "https://www.aksharfoundation.org"
+},
 "Kuku FM": {
 "emails": [
 "support@kukufm.com"
@@ -528,13 +535,6 @@
 "+91 79491 07812"
 ],
 "website": "https://kukufm.com"
-},
-"Akshar Foundation": {
-"emails": [],
-"phones": [
-"+91 69009 20763"
-],
-"website": "https://www.aksharfoundation.org"
 },
 "CliqHR Recruitment Services": {
 "emails": [
@@ -649,6 +649,53 @@
 ],
 "website": "https://prudenttec.com"
 },
+"Unifynd Labs (U.LABS)": {
+"emails": [
+"hello@unifyndlabs.com"
+],
+"phones": [],
+"website": "https://www.ulabsglobal.com"
+},
+"TeamNest": {
+"emails": [
+"sales@teamnest.com"
+],
+"phones": [
+"+91 91378 66322"
+],
+"website": "https://www.teamnest.com"
+},
+"Havas": {
+"emails": [
+"connect@havas.com"
+],
+"phones": [],
+"website": "https://www.havas.com"
+},
+"Proximity Works": {
+"emails": [
+"hello@proximity.tech"
+],
+"phones": [],
+"website": "https://proximity.tech"
+},
+"Leapswitch Networks Pvt Ltd": {
+"emails": [
+"sales@leapswitch.com",
+"support@leapswitch.com"
+],
+"phones": [
+"+91 95996 56657"
+],
+"website": "https://www.leapswitch.com"
+},
+"PRAGMATIKE": {
+"emails": [
+"info@techinnovations.com"
+],
+"phones": [],
+"website": "https://www.pragmatike.com"
+},
 "Velocity Consultancy": {
 "emails": [
 "info@velocityconsultancy.com"
@@ -668,15 +715,6 @@
 ],
 "website": "https://crizzen.com"
 },
-"TeamNest": {
-"emails": [
-"sales@teamnest.com"
-],
-"phones": [
-"+91 91378 66322"
-],
-"website": "https://www.teamnest.com"
-},
 "Mitr HR Private Limited": {
 "emails": [
 "contact@mitrhr.com"
@@ -685,30 +723,6 @@
 "+91 98184 34567"
 ],
 "website": "https://www.mitrhr.com"
-},
-"Leapswitch Networks Pvt Ltd": {
-"emails": [
-"sales@leapswitch.com",
-"support@leapswitch.com"
-],
-"phones": [
-"+91 95996 56657"
-],
-"website": "https://www.leapswitch.com"
-},
-"Havas": {
-"emails": [
-"connect@havas.com"
-],
-"phones": [],
-"website": "https://www.havas.com"
-},
-"PRAGMATIKE": {
-"emails": [
-"info@techinnovations.com"
-],
-"phones": [],
-"website": "https://www.pragmatike.com"
 },
 "Nabhya Ayurveda": {
 "emails": [
@@ -728,26 +742,12 @@
 ],
 "website": "https://www.triangulardots.com"
 },
-"Proximity Works": {
-"emails": [
-"hello@proximity.tech"
-],
-"phones": [],
-"website": "https://proximity.tech"
-},
 "Merakie Experiential Solutions": {
 "emails": [],
 "phones": [
 "+91 98198 26698"
 ],
 "website": "https://merakie.in"
-},
-"Unifynd Labs (U.LABS)": {
-"emails": [
-"hello@unifyndlabs.com"
-],
-"phones": [],
-"website": "https://www.ulabsglobal.com"
 },
 "Ease My Expo": {
 "emails": [
