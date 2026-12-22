@@ -1,4 +1,35 @@
 {
+"Zscaler": {
+"emails": [],
+"phones": [
+"+91 72040 52718",
+"+91 70872 16963"
+],
+"website": "https://www.zscaler.com:443"
+},
+"CrowdStrike India Private Limited": {
+"emails": [
+"info@crowdstrike.com",
+"recruiting@crowdstrike.com"
+],
+"phones": [
+"+91 88851 28906",
+"+91 80092 50324",
+"+91 80086 53222",
+"+91 64987 17815"
+],
+"website": "https://www.crowdstrike.com"
+},
+"Bestla Industries Private Limited": {
+"emails": [
+"careers@bestlagroup.com",
+"contact@bestlagroup.com"
+],
+"phones": [
+"+91 20 2295 1919"
+],
+"website": "https://bestlagroup.com"
+},
 "Zensar Technologies": {
 "emails": [
 "careers@zensar.com",
@@ -64,19 +95,6 @@
 ],
 "website": "https://www.simplify360.com"
 },
-"CrowdStrike": {
-"emails": [
-"info@crowdstrike.com",
-"recruiting@crowdstrike.com"
-],
-"phones": [
-"+91 88851 28906",
-"+91 80092 50324",
-"+91 80086 53222",
-"+91 64987 17815"
-],
-"website": "https://www.crowdstrike.com"
-},
 "TYZER TECHNOLOGIES": {
 "emails": [
 "info@tyzergroup.com"
@@ -119,16 +137,6 @@
 ],
 "website": "https://www.tatatelebusiness.com"
 },
-"NVIDIA": {
-"emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@bdc.is",
-"sales@digitalrealty.com"
-],
-"phones": [],
-"website": "https://www.nvidia.com"
-},
 "Kotak Mahindra Bank": {
 "emails": [],
 "phones": [
@@ -139,6 +147,16 @@
 ],
 "website": "https://www.kotak.bank.in"
 },
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@bdc.is",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
+},
 "iTeach Schools": {
 "emails": [
 "info@iteachschools.org"
@@ -147,13 +165,6 @@
 "+91 90679 82924"
 ],
 "website": "https://www.iteachschools.org"
-},
-"GO MO Group": {
-"emails": [
-"hello@gomogroup.com"
-],
-"phones": [],
-"website": "https://www.gomogroup.com"
 },
 "Osumare": {
 "emails": [
@@ -179,6 +190,13 @@
 "+91 20 2293 3700"
 ],
 "website": "https://www.wipro.com"
+},
+"GO MO Group": {
+"emails": [
+"hello@gomogroup.com"
+],
+"phones": [],
+"website": "https://www.gomogroup.com"
 },
 "Entrata": {
 "emails": [
@@ -244,6 +262,14 @@
 ],
 "website": "https://indovance.com"
 },
+"Futurism Technologies": {
+"emails": [],
+"phones": [
+"+91 80006 51200",
+"+91 20 6712 0700"
+],
+"website": "https://www.futurismtechnologies.com"
+},
 "Baxture Technologies": {
 "emails": [
 "hr@baxture.com",
@@ -253,14 +279,6 @@
 "+91 70281 11820"
 ],
 "website": "https://baxture.com"
-},
-"Futurism Technologies": {
-"emails": [],
-"phones": [
-"+91 80006 51200",
-"+91 20 6712 0700"
-],
-"website": "https://www.futurismtechnologies.com"
 },
 "FUTURES AND CAREERS": {
 "emails": [
@@ -445,13 +463,6 @@
 ],
 "website": "https://www.bajajhousingfinance.in"
 },
-"Madhive": {
-"emails": [
-"contact@madhive.com"
-],
-"phones": [],
-"website": "https://www.madhive.com"
-},
 "Bynry": {
 "emails": [
 "contact@bynry.io",
@@ -468,6 +479,13 @@
 ],
 "phones": [],
 "website": "https://www.coditude.com"
+},
+"Madhive": {
+"emails": [
+"contact@madhive.com"
+],
+"phones": [],
+"website": "https://www.madhive.com"
 },
 "ProcDNA": {
 "emails": [
@@ -493,14 +511,6 @@
 "+91 84888 40799"
 ],
 "website": "https://prometteursolutions.com"
-},
-"Zscaler": {
-"emails": [],
-"phones": [
-"+91 72040 52718",
-"+91 70872 16963"
-],
-"website": "https://www.zscaler.com:443"
 },
 "Facebuilds": {
 "emails": [],
@@ -551,6 +561,13 @@
 "phones": [],
 "website": "https://www.pattern.com"
 },
+"PaperTrue": {
+"emails": [
+"support@papertrue.com"
+],
+"phones": [],
+"website": "https://www.papertrue.com"
+},
 "Growloc Private Limited": {
 "emails": [
 "contact@growloc.com"
@@ -570,13 +587,6 @@
 ],
 "website": "https://www.unborefoods.com"
 },
-"PaperTrue": {
-"emails": [
-"support@papertrue.com"
-],
-"phones": [],
-"website": "https://www.papertrue.com"
-},
 "THE IMPACT ENGINE": {
 "emails": [
 "info@theimpactengine.com"
@@ -590,16 +600,6 @@
 "+91 96658 56332"
 ],
 "website": "https://storiesbysudhir.com"
-},
-"Strata Digital Geeks": {
-"emails": [
-"hr@stratadigitalgeeks.com",
-"info@stratadigitalgeeks.in"
-],
-"phones": [
-"+91 92721 95854"
-],
-"website": "https://stratadigitalgeeks.in"
 },
 "Sutherland": {
 "emails": [],
