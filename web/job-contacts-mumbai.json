@@ -1,4 +1,25 @@
 {
+"Trigent Software Private Limited": {
+"emails": [
+"hr@trigent.com",
+"info@trigent.com",
+"sales@trigent.com"
+],
+"phones": [
+"+91 80222 63000",
+"+91 80221 57000"
+],
+"website": "https://trigent.com"
+},
+"7 SIGMA EXPERIENCES PVT LTD": {
+"emails": [
+"info@7sigmaexperiences.com"
+],
+"phones": [
+"+91 22 4002 6944"
+],
+"website": "https://7sigmaexperiences.com"
+},
 "HSBC": {
 "emails": [],
 "phones": [
@@ -16,13 +37,6 @@
 "+91 22 6265 4040"
 ],
 "website": "https://www.jiostar.com"
-},
-"Alliance Recruitment Agency": {
-"emails": [],
-"phones": [
-"+91 89800 18741"
-],
-"website": "https://www.allianceinternational.co.in"
 },
 "Dextra Labs": {
 "emails": [
@@ -52,6 +66,13 @@
 ],
 "phones": [],
 "website": "https://www.opella.nl"
+},
+"Alliance Recruitment Agency": {
+"emails": [],
+"phones": [
+"+91 89800 18741"
+],
+"website": "https://www.allianceinternational.co.in"
 },
 "Brandmovers India": {
 "emails": [
@@ -116,21 +137,6 @@
 ],
 "website": "https://www.nitco.in"
 },
-"Mashreq Bank": {
-"emails": [],
-"phones": [
-"+91 97144 24444"
-],
-"website": "https://www.mashreq.com"
-},
-"Medtronic": {
-"emails": [],
-"phones": [
-"1800 551 5544",
-"1800 929 4043"
-],
-"website": "https://www.medtronic.com"
-},
 "Fruitbowl Digital": {
 "emails": [
 "careers@fruitbowldigital.com",
@@ -161,6 +167,21 @@
 "+91 98209 95495"
 ],
 "website": "https://masflair.com"
+},
+"Mashreq Bank": {
+"emails": [],
+"phones": [
+"+91 97144 24444"
+],
+"website": "https://www.mashreq.com"
+},
+"Medtronic": {
+"emails": [],
+"phones": [
+"1800 551 5544",
+"1800 929 4043"
+],
+"website": "https://www.medtronic.com"
 },
 "Mobavenue": {
 "emails": [
@@ -233,23 +254,6 @@
 ],
 "website": "https://www.printstop.co.in"
 },
-"Finnovate": {
-"emails": [
-"hello@finnovate.in"
-],
-"phones": [],
-"website": "https://www.finnovate.in"
-},
-"IIDE": {
-"emails": [],
-"phones": [
-"+91 96199 58615",
-"+91 81083 08300",
-"+91 99673 44387",
-"+91 70457 84741"
-],
-"website": "https://iide.co"
-},
 "Amber EdTech": {
 "emails": [
 "jobs@amberedtech.com"
@@ -263,30 +267,6 @@
 ],
 "phones": [],
 "website": "https://rearrangehome.com"
-},
-"Ribbon Communications": {
-"emails": [],
-"phones": [
-"+91 86675 05040",
-"+91 80678 95100",
-"+91 80678 95144",
-"+91 64988 74114"
-],
-"website": "https://ribboncommunications.com"
-},
-"Apna": {
-"emails": [],
-"phones": [
-"+91 85586 32762"
-],
-"website": "https://www.apna.org"
-},
-"Indiana Gratings Private Limited": {
-"emails": [],
-"phones": [
-"+91 80063 41988"
-],
-"website": "https://www.indianagratingsinc.com"
 },
 "CREATORCULT MEDIA PRIVATE LIMITED": {
 "emails": [],
@@ -483,6 +463,26 @@
 ],
 "website": "https://seedglobaleducation.com"
 },
+"IIDE": {
+"emails": [],
+"phones": [
+"+91 96199 58615",
+"+91 81083 08300",
+"+91 99673 44387",
+"+91 70457 84741"
+],
+"website": "https://iide.co"
+},
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@bdc.is",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
+},
 "Hudson Manpower": {
 "emails": [
 "hr@hudsonmanpower.com",
@@ -509,16 +509,6 @@
 "+91 70455 19999"
 ],
 "website": "https://drdento.com"
-},
-"NVIDIA": {
-"emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@bdc.is",
-"sales@digitalrealty.com"
-],
-"phones": [],
-"website": "https://www.nvidia.com"
 },
 "Akshar Foundation": {
 "emails": [],
