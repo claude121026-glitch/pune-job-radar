@@ -7,6 +7,16 @@
 ],
 "website": "https://www.zscaler.com:443"
 },
+"Bestla Industries Private Limited": {
+"emails": [
+"careers@bestlagroup.com",
+"contact@bestlagroup.com"
+],
+"phones": [
+"+91 20 2295 1919"
+],
+"website": "https://bestlagroup.com"
+},
 "CrowdStrike India Private Limited": {
 "emails": [
 "info@crowdstrike.com",
@@ -19,16 +29,6 @@
 "+91 64987 17815"
 ],
 "website": "https://www.crowdstrike.com"
-},
-"Bestla Industries Private Limited": {
-"emails": [
-"careers@bestlagroup.com",
-"contact@bestlagroup.com"
-],
-"phones": [
-"+91 20 2295 1919"
-],
-"website": "https://bestlagroup.com"
 },
 "Zensar Technologies": {
 "emails": [
@@ -453,16 +453,6 @@
 ],
 "website": "https://sidsfarm.com"
 },
-"Bajaj Finance": {
-"emails": [],
-"phones": [
-"+91 22 4529 7300",
-"+91 20 6910 5935",
-"+91 96070 25035",
-"+91 20 7187 8321"
-],
-"website": "https://www.bajajhousingfinance.in"
-},
 "Bynry": {
 "emails": [
 "contact@bynry.io",
@@ -479,6 +469,16 @@
 ],
 "phones": [],
 "website": "https://www.coditude.com"
+},
+"Bajaj Finance": {
+"emails": [],
+"phones": [
+"+91 22 4529 7300",
+"+91 20 6910 5935",
+"+91 96070 25035",
+"+91 20 7187 8321"
+],
+"website": "https://www.bajajhousingfinance.in"
 },
 "Madhive": {
 "emails": [
