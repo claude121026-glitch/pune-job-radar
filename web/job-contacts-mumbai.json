@@ -1,4 +1,21 @@
 {
+"Axis Bank": {
+"emails": [],
+"phones": [
+"+91 70361 65000"
+],
+"website": "https://www.axis.bank.in"
+},
+"Trip Jack": {
+"emails": [],
+"phones": [
+"+91 22 6250 6250",
+"+91 95132 32372",
+"+91 98849 86039",
+"+91 86570 34897"
+],
+"website": "https://tripjack.com:443"
+},
 "Simit Bhagat Studios": {
 "emails": [
 "hello@simitbhagatstudios.com"
@@ -308,6 +325,14 @@
 ],
 "website": "https://timenaturecure.com"
 },
+"Hansa Cequity": {
+"emails": [],
+"phones": [
+"+91 22 6607 7000",
+"+91 87777 53001"
+],
+"website": "https://hansacequity.com"
+},
 "Filmymantra": {
 "emails": [
 "info@filmymantra.com"
@@ -318,14 +343,6 @@
 "+91 98706 58578"
 ],
 "website": "https://filmymantra.com"
-},
-"Hansa Cequity": {
-"emails": [],
-"phones": [
-"+91 22 6607 7000",
-"+91 87777 53001"
-],
-"website": "https://hansacequity.com"
 },
 "Thocess Innovation Lab Limited": {
 "emails": [],
@@ -414,16 +431,6 @@
 ],
 "phones": [],
 "website": "https://www.zurich.com"
-},
-"Trip Jack": {
-"emails": [],
-"phones": [
-"+91 22 6250 6250",
-"+91 95132 32372",
-"+91 98849 86039",
-"+91 86570 34897"
-],
-"website": "https://tripjack.com:443"
 },
 "Dhan (Raise)": {
 "emails": [],
