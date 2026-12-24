@@ -1,4 +1,134 @@
 {
+"Solytics Partners": {
+"emails": [
+"info@entropiktech.com",
+"info@solytics-partners.com"
+],
+"phones": [
+"+91 80437 59863",
+"+91 96576 17646"
+],
+"website": "https://www.solytics-partners.com"
+},
+"Zensar Technologies": {
+"emails": [
+"careers@zensar.com",
+"info@zensar.com"
+],
+"phones": [],
+"website": "https://www.zensar.com"
+},
+"Tata Teleservices": {
+"emails": [],
+"phones": [
+"1800 266 1800",
+"1800 410 1800",
+"1800 266 1515"
+],
+"website": "https://www.tatatelebusiness.com"
+},
+"Citigroup": {
+"emails": [],
+"phones": [
+"+91 75769 27164"
+],
+"website": "https://www.citigroup.com"
+},
+"Birlasoft": {
+"emails": [],
+"phones": [
+"+91 20 2616 0084",
+"+91 20 2616 1629",
+"+91 20 6652 5000",
+"+91 98991 95348"
+],
+"website": "https://www.birlasoft.com"
+},
+"Splunk India": {
+"emails": [
+"info@appdynamics.com"
+],
+"phones": [
+"+91 20 8790 3323",
+"+91 20 8824 1600"
+],
+"website": "https://www.splunk.com"
+},
+"Bajaj Finance": {
+"emails": [],
+"phones": [
+"+91 22 4529 7300",
+"+91 20 6910 5935",
+"+91 96070 25035",
+"+91 20 7187 8321"
+],
+"website": "https://www.bajajhousingfinance.in"
+},
+"Kotak Mahindra Bank": {
+"emails": [],
+"phones": [
+"1800 209 0000",
+"+91 22 6204 2001",
+"1800 209 8800",
+"1800 266 4545"
+],
+"website": "https://www.kotak.bank.in"
+},
+"CrowdStrike India Private Limited": {
+"emails": [
+"info@crowdstrike.com",
+"recruiting@crowdstrike.com"
+],
+"phones": [
+"+91 88851 28906",
+"+91 80092 50324",
+"+91 80086 53222",
+"+91 64987 17815"
+],
+"website": "https://www.crowdstrike.com"
+},
+"Alliance Recruitment Agency": {
+"emails": [],
+"phones": [
+"+91 89800 18741"
+],
+"website": "https://www.allianceinternational.co.in"
+},
+"Tata Capital": {
+"emails": [],
+"phones": [
+"+91 75067 56060",
+"1800 209 0188",
+"1800 209 9809",
+"+91 97059 66060"
+],
+"website": "https://www.tatacapital.com"
+},
+"Vyapar": {
+"emails": [],
+"phones": [
+"+91 63644 44752",
+"+91 70229 84487",
+"+91 77951 64795"
+],
+"website": "https://vyaparapp.in"
+},
+"Tata AutoComp": {
+"emails": [
+"contact@tataautocomp.com"
+],
+"phones": [
+"+91 20 6608 5000"
+],
+"website": "https://www.tataautocomp.com"
+},
+"UniAthena": {
+"emails": [],
+"phones": [
+"+91 97155 87954"
+],
+"website": "https://uniathena.com"
+},
 "WPP Media": {
 "emails": [
 "contact.thailand@groupm.com",
@@ -28,44 +158,6 @@
 ],
 "phones": [],
 "website": "https://havvok.in"
-},
-"Bajaj Finance": {
-"emails": [],
-"phones": [
-"+91 22 4529 7300",
-"+91 20 6910 5935",
-"+91 96070 25035",
-"+91 20 7187 8321"
-],
-"website": "https://www.bajajhousingfinance.in"
-},
-"UniAthena": {
-"emails": [],
-"phones": [
-"+91 97155 87954"
-],
-"website": "https://uniathena.com"
-},
-"CrowdStrike India Private Limited": {
-"emails": [
-"info@crowdstrike.com",
-"recruiting@crowdstrike.com"
-],
-"phones": [
-"+91 88851 28906",
-"+91 80092 50324",
-"+91 80086 53222",
-"+91 64987 17815"
-],
-"website": "https://www.crowdstrike.com"
-},
-"Zensar Technologies": {
-"emails": [
-"careers@zensar.com",
-"info@zensar.com"
-],
-"phones": [],
-"website": "https://www.zensar.com"
 },
 "Rama Phosphates": {
 "emails": [],
@@ -109,13 +201,6 @@
 ],
 "website": "https://www.puravankara.com"
 },
-"CrelioHealth": {
-"emails": [
-"info@creliohealth.com"
-],
-"phones": [],
-"website": "https://creliohealth.com"
-},
 "Vector Robotics": {
 "emails": [
 "info@vectorrobotics.in"
@@ -135,15 +220,6 @@
 ],
 "website": "https://www.iteducationcentre.com"
 },
-"Tata Teleservices": {
-"emails": [],
-"phones": [
-"1800 266 1800",
-"1800 410 1800",
-"1800 266 1515"
-],
-"website": "https://www.tatatelebusiness.com"
-},
 "iTeach Schools": {
 "emails": [
 "info@iteachschools.org"
@@ -159,6 +235,13 @@
 ],
 "phones": [],
 "website": "https://eclerx.com"
+},
+"CrelioHealth": {
+"emails": [
+"info@creliohealth.com"
+],
+"phones": [],
+"website": "https://creliohealth.com"
 },
 "Belhem India": {
 "emails": [
@@ -178,13 +261,6 @@
 "+91 92281 72966"
 ],
 "website": "https://purplecorp.in"
-},
-"Alliance Recruitment Agency": {
-"emails": [],
-"phones": [
-"+91 89800 18741"
-],
-"website": "https://www.allianceinternational.co.in"
 },
 "Futurism Technologies": {
 "emails": [],
@@ -279,16 +355,6 @@
 ],
 "phones": [],
 "website": "https://www.nvidia.com"
-},
-"Kotak Mahindra Bank": {
-"emails": [],
-"phones": [
-"1800 209 0000",
-"+91 22 6204 2001",
-"1800 209 8800",
-"1800 266 4545"
-],
-"website": "https://www.kotak.bank.in"
 },
 "Osumare": {
 "emails": [
@@ -416,14 +482,6 @@
 ],
 "website": "https://www.amuratech.com"
 },
-"r3 Consultant": {
-"emails": [],
-"phones": [
-"+91 95799 96349",
-"+91 98509 81051"
-],
-"website": "https://r3consultant.com"
-},
 "Verve Advisory Private Limited": {
 "emails": [
 "info@verveadvisory.com",
@@ -460,16 +518,6 @@
 ],
 "website": "https://www.tresvista.com"
 },
-"Birlasoft": {
-"emails": [],
-"phones": [
-"+91 20 2616 0084",
-"+91 20 2616 1629",
-"+91 20 6652 5000",
-"+91 98991 95348"
-],
-"website": "https://www.birlasoft.com"
-},
 "PadCare Labs": {
 "emails": [
 "info@padcarelabs.com",
@@ -480,12 +528,31 @@
 ],
 "website": "https://www.padcarelabs.com"
 },
+"TeamPlus": {
+"emails": [
+"info@teampluz.com"
+],
+"phones": [
+"+91 99943 43544"
+],
+"website": "https://www.teamplus.in"
+},
 "SAZ Music": {
 "emails": [],
 "phones": [
 "+91 90287 90543"
 ],
 "website": "https://www.sazmusic.in"
+},
+"Bynry": {
+"emails": [
+"contact@bynry.io",
+"jobs@bynry.io"
+],
+"phones": [
+"+91 93252 51217"
+],
+"website": "https://www.bynry.com"
 },
 "Phoenix": {
 "emails": [],
@@ -504,31 +571,12 @@
 ],
 "website": "https://sidsfarm.com"
 },
-"Bynry": {
-"emails": [
-"contact@bynry.io",
-"jobs@bynry.io"
-],
-"phones": [
-"+91 93252 51217"
-],
-"website": "https://www.bynry.com"
-},
 "Madhive": {
 "emails": [
 "contact@madhive.com"
 ],
 "phones": [],
 "website": "https://www.madhive.com"
-},
-"TeamPlus": {
-"emails": [
-"info@teampluz.com"
-],
-"phones": [
-"+91 99943 43544"
-],
-"website": "https://www.teamplus.in"
 },
 "Coditude": {
 "emails": [
@@ -604,14 +652,12 @@
 "phones": [],
 "website": "https://www.pattern.com"
 },
-"Growloc Private Limited": {
+"PaperTrue": {
 "emails": [
-"contact@growloc.com"
+"support@papertrue.com"
 ],
-"phones": [
-"+91 90110 14488"
-],
-"website": "https://www.growloc.com"
+"phones": [],
+"website": "https://www.papertrue.com"
 },
 "Unbore Foods Pvt. Ltd.": {
 "emails": [
@@ -623,12 +669,14 @@
 ],
 "website": "https://www.unborefoods.com"
 },
-"PaperTrue": {
+"Growloc Private Limited": {
 "emails": [
-"support@papertrue.com"
+"contact@growloc.com"
 ],
-"phones": [],
-"website": "https://www.papertrue.com"
+"phones": [
+"+91 90110 14488"
+],
+"website": "https://www.growloc.com"
 },
 "THE IMPACT ENGINE": {
 "emails": [
