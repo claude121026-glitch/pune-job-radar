@@ -1,4 +1,24 @@
 {
+"Kuku FM": {
+"emails": [
+"support@kukufm.com"
+],
+"phones": [
+"+91 79491 07812"
+],
+"website": "https://kukufm.com"
+},
+"Jiostar India Private Limited": {
+"emails": [
+"hello@jiostar.com"
+],
+"phones": [
+"+91 22 6630 5555",
+"+91 22 6265 4451",
+"+91 22 6265 4040"
+],
+"website": "https://www.jiostar.com"
+},
 "Echo Booom": {
 "emails": [
 "contact@echobooom.com",
@@ -192,17 +212,6 @@
 "+91 20 7991 8888"
 ],
 "website": "https://www.hsbc.com"
-},
-"Jiostar": {
-"emails": [
-"hello@jiostar.com"
-],
-"phones": [
-"+91 22 6630 5555",
-"+91 22 6265 4451",
-"+91 22 6265 4040"
-],
-"website": "https://www.jiostar.com"
 },
 "Dextra Labs": {
 "emails": [
@@ -548,16 +557,6 @@
 ],
 "website": "https://cyberfrat.com"
 },
-"Skechers": {
-"emails": [],
-"phones": [
-"+91 22 4963 1318",
-"+91 20 6912 1401",
-"+91 22 6501 2033",
-"+91 22 2858 2999"
-],
-"website": "https://www.skechers.in"
-},
 "SEED Global Education": {
 "emails": [
 "info@seedglobaleducation.com"
@@ -578,16 +577,6 @@
 ],
 "website": "https://iide.co"
 },
-"NVIDIA": {
-"emails": [
-"sales@alignedenergy.com",
-"sales@atnorth.com",
-"sales@bdc.is",
-"sales@digitalrealty.com"
-],
-"phones": [],
-"website": "https://www.nvidia.com"
-},
 "Hudson Manpower": {
 "emails": [
 "hr@hudsonmanpower.com",
@@ -597,6 +586,16 @@
 "+91 80874 51874"
 ],
 "website": "https://hudsonmanpower.com"
+},
+"NVIDIA": {
+"emails": [
+"sales@alignedenergy.com",
+"sales@atnorth.com",
+"sales@bdc.is",
+"sales@digitalrealty.com"
+],
+"phones": [],
+"website": "https://www.nvidia.com"
 },
 "Caresmith India": {
 "emails": [
@@ -621,15 +620,6 @@
 "+91 69009 20763"
 ],
 "website": "https://www.aksharfoundation.org"
-},
-"Kuku FM": {
-"emails": [
-"support@kukufm.com"
-],
-"phones": [
-"+91 79491 07812"
-],
-"website": "https://kukufm.com"
 },
 "CliqHR Recruitment Services": {
 "emails": [
@@ -806,24 +796,5 @@
 "+91 97735 53292"
 ],
 "website": "https://prudenttec.com"
-},
-"Velocity Consultancy": {
-"emails": [
-"info@velocityconsultancy.com"
-],
-"phones": [
-"+91 93215 92734"
-],
-"website": "https://www.velocityconsultancy.com"
-},
-"Crizzen": {
-"emails": [
-"info@crizzen.com"
-],
-"phones": [
-"+91 85050 55225",
-"+91 70195 80822"
-],
-"website": "https://crizzen.com"
 }
 }
