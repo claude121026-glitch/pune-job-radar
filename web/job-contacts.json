@@ -1,4 +1,98 @@
 {
+"Saamarthya Foundation": {
+"emails": [],
+"phones": [
+"+91 90498 60477"
+],
+"website": "https://www.saamarthya.org"
+},
+"NICE": {
+"emails": [
+"info@nice-services.aero"
+],
+"phones": [],
+"website": "https://nice-services.aero"
+},
+"Kotak Mahindra Bank": {
+"emails": [],
+"phones": [
+"1800 209 0000",
+"+91 22 6204 2001",
+"1800 209 8800",
+"1800 266 4545"
+],
+"website": "https://www.kotak.bank.in"
+},
+"Wipro": {
+"emails": [
+"info@wipro.com"
+],
+"phones": [
+"+91 86286 28022",
+"+91 82801 66500",
+"+91 20 4625 6700",
+"+91 20 2293 3700"
+],
+"website": "https://www.wipro.com"
+},
+"Birlasoft": {
+"emails": [],
+"phones": [
+"+91 20 2616 0084",
+"+91 20 2616 1629",
+"+91 20 6652 5000",
+"+91 98991 95348"
+],
+"website": "https://www.birlasoft.com"
+},
+"Splunk India": {
+"emails": [
+"info@appdynamics.com"
+],
+"phones": [
+"+91 20 8790 3323",
+"+91 20 8824 1600"
+],
+"website": "https://www.splunk.com"
+},
+"Vyapar": {
+"emails": [],
+"phones": [
+"+91 63644 44752",
+"+91 70229 84487",
+"+91 77951 64795"
+],
+"website": "https://vyaparapp.in"
+},
+"Tata Capital": {
+"emails": [],
+"phones": [
+"+91 75067 56060",
+"1800 209 0188",
+"1800 209 9809",
+"+91 97059 66060"
+],
+"website": "https://www.tatacapital.com"
+},
+"Tata AutoComp": {
+"emails": [
+"contact@tataautocomp.com"
+],
+"phones": [
+"+91 20 6608 5000"
+],
+"website": "https://www.tataautocomp.com"
+},
+"Bajaj Finance": {
+"emails": [],
+"phones": [
+"+91 22 4529 7300",
+"+91 20 6910 5935",
+"+91 96070 25035",
+"+91 20 7187 8321"
+],
+"website": "https://www.bajajhousingfinance.in"
+},
 "Solytics Partners": {
 "emails": [
 "info@entropiktech.com",
@@ -34,46 +128,6 @@
 ],
 "website": "https://www.citigroup.com"
 },
-"Birlasoft": {
-"emails": [],
-"phones": [
-"+91 20 2616 0084",
-"+91 20 2616 1629",
-"+91 20 6652 5000",
-"+91 98991 95348"
-],
-"website": "https://www.birlasoft.com"
-},
-"Splunk India": {
-"emails": [
-"info@appdynamics.com"
-],
-"phones": [
-"+91 20 8790 3323",
-"+91 20 8824 1600"
-],
-"website": "https://www.splunk.com"
-},
-"Bajaj Finance": {
-"emails": [],
-"phones": [
-"+91 22 4529 7300",
-"+91 20 6910 5935",
-"+91 96070 25035",
-"+91 20 7187 8321"
-],
-"website": "https://www.bajajhousingfinance.in"
-},
-"Kotak Mahindra Bank": {
-"emails": [],
-"phones": [
-"1800 209 0000",
-"+91 22 6204 2001",
-"1800 209 8800",
-"1800 266 4545"
-],
-"website": "https://www.kotak.bank.in"
-},
 "CrowdStrike India Private Limited": {
 "emails": [
 "info@crowdstrike.com",
@@ -93,34 +147,6 @@
 "+91 89800 18741"
 ],
 "website": "https://www.allianceinternational.co.in"
-},
-"Tata Capital": {
-"emails": [],
-"phones": [
-"+91 75067 56060",
-"1800 209 0188",
-"1800 209 9809",
-"+91 97059 66060"
-],
-"website": "https://www.tatacapital.com"
-},
-"Vyapar": {
-"emails": [],
-"phones": [
-"+91 63644 44752",
-"+91 70229 84487",
-"+91 77951 64795"
-],
-"website": "https://vyaparapp.in"
-},
-"Tata AutoComp": {
-"emails": [
-"contact@tataautocomp.com"
-],
-"phones": [
-"+91 20 6608 5000"
-],
-"website": "https://www.tataautocomp.com"
 },
 "UniAthena": {
 "emails": [],
@@ -168,18 +194,6 @@
 "+91 81081 16767"
 ],
 "website": "https://ramaphosphates.com"
-},
-"Wipro": {
-"emails": [
-"info@wipro.com"
-],
-"phones": [
-"+91 86286 28022",
-"+91 82801 66500",
-"+91 20 4625 6700",
-"+91 20 2293 3700"
-],
-"website": "https://www.wipro.com"
 },
 "Fulcrum Digital": {
 "emails": [
@@ -618,13 +632,6 @@
 "+91 72630 62200"
 ],
 "website": "https://kozycorner.in"
-},
-"NICE": {
-"emails": [
-"info@nice-services.aero"
-],
-"phones": [],
-"website": "https://nice-services.aero"
 },
 "Sellability": {
 "emails": [

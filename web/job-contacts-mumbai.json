@@ -1,4 +1,38 @@
 {
+"Starrox Industries": {
+"emails": [],
+"phones": [
+"+91 22 2282 1557"
+],
+"website": "https://www.starroxindustries.com"
+},
+"Leapswitch Networks Pvt Ltd": {
+"emails": [
+"sales@leapswitch.com",
+"support@leapswitch.com"
+],
+"phones": [
+"+91 95996 56657"
+],
+"website": "https://www.leapswitch.com"
+},
+"Kotak Mahindra Bank": {
+"emails": [],
+"phones": [
+"1800 209 0000",
+"+91 22 6204 2001",
+"1800 209 8800",
+"1800 266 4545"
+],
+"website": "https://www.kotak.bank.in"
+},
+"Dhan": {
+"emails": [],
+"phones": [
+"+91 86557 40961"
+],
+"website": "https://dhan.co"
+},
 "HSBC": {
 "emails": [],
 "phones": [
@@ -35,29 +69,12 @@
 ],
 "website": "https://www.legrand.us"
 },
-"Kotak Mahindra Bank": {
-"emails": [],
-"phones": [
-"1800 209 0000",
-"+91 22 6204 2001",
-"1800 209 8800",
-"1800 266 4545"
-],
-"website": "https://www.kotak.bank.in"
-},
 "Brandmovers India": {
 "emails": [
 "info@brandmovers.com"
 ],
 "phones": [],
 "website": "https://www.brandmovers.com"
-},
-"Dhan": {
-"emails": [],
-"phones": [
-"+91 86557 40961"
-],
-"website": "https://dhan.co"
 },
 "Jiostar": {
 "emails": [
@@ -121,6 +138,16 @@
 ],
 "website": "https://bombaypaparazzi.com"
 },
+"Tripjack": {
+"emails": [],
+"phones": [
+"+91 22 6250 6250",
+"+91 95132 32372",
+"+91 98849 86039",
+"+91 86570 34897"
+],
+"website": "https://tripjack.com:443"
+},
 "Mitr HR Private Limited": {
 "emails": [
 "contact@mitrhr.com"
@@ -170,16 +197,6 @@
 "+91 90740 26299"
 ],
 "website": "https://www.latticetechnologies.in"
-},
-"Tripjack": {
-"emails": [],
-"phones": [
-"+91 22 6250 6250",
-"+91 95132 32372",
-"+91 98849 86039",
-"+91 86570 34897"
-],
-"website": "https://tripjack.com:443"
 },
 "Augnito": {
 "emails": [
@@ -374,19 +391,19 @@
 ],
 "website": "https://saffron4health.com"
 },
-"Amber EdTech": {
-"emails": [
-"jobs@amberedtech.com"
-],
-"phones": [],
-"website": "https://www.amberedtech.com"
-},
 "Finnovate": {
 "emails": [
 "hello@finnovate.in"
 ],
 "phones": [],
 "website": "https://www.finnovate.in"
+},
+"Amber EdTech": {
+"emails": [
+"jobs@amberedtech.com"
+],
+"phones": [],
+"website": "https://www.amberedtech.com"
 },
 "Headsup Corporation": {
 "emails": [
@@ -704,13 +721,6 @@
 ],
 "website": "https://www.teamnest.com"
 },
-"Merakie Experiential Solutions": {
-"emails": [],
-"phones": [
-"+91 98198 26698"
-],
-"website": "https://merakie.in"
-},
 "Havas": {
 "emails": [
 "connect@havas.com"
@@ -725,23 +735,6 @@
 "phones": [],
 "website": "https://proximity.tech"
 },
-"Leapswitch Networks Pvt Ltd": {
-"emails": [
-"sales@leapswitch.com",
-"support@leapswitch.com"
-],
-"phones": [
-"+91 95996 56657"
-],
-"website": "https://www.leapswitch.com"
-},
-"PRAGMATIKE": {
-"emails": [
-"info@techinnovations.com"
-],
-"phones": [],
-"website": "https://www.pragmatike.com"
-},
 "Nabhya Ayurveda": {
 "emails": [
 "support@nabhyaayurveda.com"
@@ -750,6 +743,20 @@
 "+91 90826 28964"
 ],
 "website": "https://nabhyaayurveda.com"
+},
+"Merakie Experiential Solutions": {
+"emails": [],
+"phones": [
+"+91 98198 26698"
+],
+"website": "https://merakie.in"
+},
+"PRAGMATIKE": {
+"emails": [
+"info@techinnovations.com"
+],
+"phones": [],
+"website": "https://www.pragmatike.com"
 },
 "Triangular Dots": {
 "emails": [
