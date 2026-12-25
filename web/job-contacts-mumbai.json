@@ -1,4 +1,13 @@
 {
+"Beyond Bash": {
+"emails": [],
+"phones": [
+"+91 79778 84481",
+"+91 98701 58378",
+"+91 82873 69401"
+],
+"website": "https://beyondbash.in"
+},
 "Starrox Industries": {
 "emails": [],
 "phones": [
@@ -32,6 +41,17 @@
 "1800 266 4545"
 ],
 "website": "https://www.kotak.bank.in"
+},
+"Jiostar": {
+"emails": [
+"hello@jiostar.com"
+],
+"phones": [
+"+91 22 6630 5555",
+"+91 22 6265 4451",
+"+91 22 6265 4040"
+],
+"website": "https://www.jiostar.com"
 },
 "HSBC": {
 "emails": [],
@@ -76,17 +96,6 @@
 "phones": [],
 "website": "https://www.brandmovers.com"
 },
-"Jiostar": {
-"emails": [
-"hello@jiostar.com"
-],
-"phones": [
-"+91 22 6630 5555",
-"+91 22 6265 4451",
-"+91 22 6265 4040"
-],
-"website": "https://www.jiostar.com"
-},
 "Kuku FM": {
 "emails": [
 "support@kukufm.com"
@@ -118,6 +127,15 @@
 ],
 "website": "https://talentlinkedconsultancy.com"
 },
+"Bombay Paparazzi": {
+"emails": [
+"contact@bombaypaparazzi.com"
+],
+"phones": [
+"+91 70210 04309"
+],
+"website": "https://bombaypaparazzi.com"
+},
 "SpiceTree Design Agency": {
 "emails": [
 "hr@sda-zone.com",
@@ -128,15 +146,6 @@
 "+91 97412 33599"
 ],
 "website": "https://spicetreedigital.com"
-},
-"Bombay Paparazzi": {
-"emails": [
-"contact@bombaypaparazzi.com"
-],
-"phones": [
-"+91 70210 04309"
-],
-"website": "https://bombaypaparazzi.com"
 },
 "Tripjack": {
 "emails": [],
@@ -247,6 +256,15 @@
 "phones": [],
 "website": "https://simitbhagatstudios.com"
 },
+"7 SIGMA EXPERIENCES PVT LTD": {
+"emails": [
+"info@7sigmaexperiences.com"
+],
+"phones": [
+"+91 22 4002 6944"
+],
+"website": "https://7sigmaexperiences.com"
+},
 "Trigent Software Private Limited": {
 "emails": [
 "hr@trigent.com",
@@ -258,15 +276,6 @@
 "+91 80221 57000"
 ],
 "website": "https://trigent.com"
-},
-"7 SIGMA EXPERIENCES PVT LTD": {
-"emails": [
-"info@7sigmaexperiences.com"
-],
-"phones": [
-"+91 22 4002 6944"
-],
-"website": "https://7sigmaexperiences.com"
 },
 "Alliance Recruitment Agency": {
 "emails": [],
@@ -447,17 +456,6 @@
 ],
 "website": "https://timenaturecure.com"
 },
-"Filmymantra": {
-"emails": [
-"info@filmymantra.com"
-],
-"phones": [
-"+91 22 4924 4678",
-"+91 99305 69752",
-"+91 98706 58578"
-],
-"website": "https://filmymantra.com"
-},
 "Hansa Cequity": {
 "emails": [],
 "phones": [
@@ -473,6 +471,17 @@
 "+91 93238 22211"
 ],
 "website": "https://thocess.com"
+},
+"Filmymantra": {
+"emails": [
+"info@filmymantra.com"
+],
+"phones": [
+"+91 22 4924 4678",
+"+91 99305 69752",
+"+91 98706 58578"
+],
+"website": "https://filmymantra.com"
 },
 "Zscaler": {
 "emails": [],
@@ -574,6 +583,16 @@
 ],
 "website": "https://iide.co"
 },
+"Hudson Manpower": {
+"emails": [
+"hr@hudsonmanpower.com",
+"info@hudsonmanpower.com"
+],
+"phones": [
+"+91 80874 51874"
+],
+"website": "https://hudsonmanpower.com"
+},
 "Caresmith India": {
 "emails": [
 "support@caresmith.co.in",
@@ -590,16 +609,6 @@
 "+91 70455 19999"
 ],
 "website": "https://drdento.com"
-},
-"Hudson Manpower": {
-"emails": [
-"hr@hudsonmanpower.com",
-"info@hudsonmanpower.com"
-],
-"phones": [
-"+91 80874 51874"
-],
-"website": "https://hudsonmanpower.com"
 },
 "NVIDIA": {
 "emails": [
@@ -721,13 +730,6 @@
 "phones": [],
 "website": "https://www.havas.com"
 },
-"Proximity Works": {
-"emails": [
-"hello@proximity.tech"
-],
-"phones": [],
-"website": "https://proximity.tech"
-},
 "Nabhya Ayurveda": {
 "emails": [
 "support@nabhyaayurveda.com"
@@ -736,6 +738,13 @@
 "+91 90826 28964"
 ],
 "website": "https://nabhyaayurveda.com"
+},
+"Proximity Works": {
+"emails": [
+"hello@proximity.tech"
+],
+"phones": [],
+"website": "https://proximity.tech"
 },
 "Unifynd Labs (U.LABS)": {
 "emails": [
