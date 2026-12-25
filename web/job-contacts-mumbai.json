@@ -16,6 +16,13 @@
 ],
 "website": "https://www.leapswitch.com"
 },
+"Dhan": {
+"emails": [],
+"phones": [
+"+91 86557 40961"
+],
+"website": "https://dhan.co"
+},
 "Kotak Mahindra Bank": {
 "emails": [],
 "phones": [
@@ -25,13 +32,6 @@
 "1800 266 4545"
 ],
 "website": "https://www.kotak.bank.in"
-},
-"Dhan": {
-"emails": [],
-"phones": [
-"+91 86557 40961"
-],
-"website": "https://dhan.co"
 },
 "HSBC": {
 "emails": [],
@@ -631,6 +631,15 @@
 ],
 "website": "https://linkpromotions.co.in"
 },
+"Capes India": {
+"emails": [
+"hello@capesindia.com"
+],
+"phones": [
+"+91 93266 39530"
+],
+"website": "https://www.capesindia.com"
+},
 "Aurum PropTech": {
 "emails": [
 "contact@aurumproptech.in"
@@ -640,15 +649,6 @@
 "+91 22 3000 1700"
 ],
 "website": "https://www.aurumproptech.in"
-},
-"Capes India": {
-"emails": [
-"hello@capesindia.com"
-],
-"phones": [
-"+91 93266 39530"
-],
-"website": "https://www.capesindia.com"
 },
 "Suncorp Solutions": {
 "emails": [],
@@ -705,13 +705,6 @@
 ],
 "website": "https://gujaratstarawards.com"
 },
-"Unifynd Labs (U.LABS)": {
-"emails": [
-"hello@unifyndlabs.com"
-],
-"phones": [],
-"website": "https://www.ulabsglobal.com"
-},
 "TeamNest": {
 "emails": [
 "sales@teamnest.com"
@@ -743,6 +736,13 @@
 "+91 90826 28964"
 ],
 "website": "https://nabhyaayurveda.com"
+},
+"Unifynd Labs (U.LABS)": {
+"emails": [
+"hello@unifyndlabs.com"
+],
+"phones": [],
+"website": "https://www.ulabsglobal.com"
 },
 "Merakie Experiential Solutions": {
 "emails": [],
