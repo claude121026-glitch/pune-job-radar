@@ -1,4 +1,39 @@
 {
+"Energy Exemplar": {
+"emails": [
+"support@energyexemplar.com"
+],
+"phones": [],
+"website": "https://www.energyexemplar.com"
+},
+"Zensar Technologies": {
+"emails": [
+"careers@zensar.com",
+"info@zensar.com"
+],
+"phones": [],
+"website": "https://www.zensar.com"
+},
+"Deutsche Bank": {
+"emails": [],
+"phones": [
+"+91 69910 10000"
+],
+"website": "https://www.deutsche-bank.de"
+},
+"CrowdStrike": {
+"emails": [
+"info@crowdstrike.com",
+"recruiting@crowdstrike.com"
+],
+"phones": [
+"+91 88851 28906",
+"+91 80092 50324",
+"+91 80086 53222",
+"+91 64987 17815"
+],
+"website": "https://www.crowdstrike.com"
+},
 "Birlasoft": {
 "emails": [],
 "phones": [
@@ -20,26 +55,6 @@
 "+91 22 4577 4026"
 ],
 "website": "https://www.xoriant.com"
-},
-"Wipro": {
-"emails": [
-"info@wipro.com"
-],
-"phones": [
-"+91 86286 28022",
-"+91 82801 66500",
-"+91 20 4625 6700",
-"+91 20 2293 3700"
-],
-"website": "https://www.wipro.com"
-},
-"Zensar Technologies": {
-"emails": [
-"careers@zensar.com",
-"info@zensar.com"
-],
-"phones": [],
-"website": "https://www.zensar.com"
 },
 "UniAthena": {
 "emails": [],
@@ -75,6 +90,18 @@
 "+91 85302 33394"
 ],
 "website": "https://www.amuratech.com"
+},
+"Wipro": {
+"emails": [
+"info@wipro.com"
+],
+"phones": [
+"+91 86286 28022",
+"+91 82801 66500",
+"+91 20 4625 6700",
+"+91 20 2293 3700"
+],
+"website": "https://www.wipro.com"
 },
 "Tata Capital": {
 "emails": [],
@@ -146,19 +173,6 @@
 ],
 "website": "https://www.wppmedia.com"
 },
-"CrowdStrike India Private Limited": {
-"emails": [
-"info@crowdstrike.com",
-"recruiting@crowdstrike.com"
-],
-"phones": [
-"+91 88851 28906",
-"+91 80092 50324",
-"+91 80086 53222",
-"+91 64987 17815"
-],
-"website": "https://www.crowdstrike.com"
-},
 "Shri Educare Limited": {
 "emails": [
 "hr@shrieducare.com"
@@ -184,6 +198,33 @@
 ],
 "phones": [],
 "website": "https://nice-services.aero"
+},
+"Solytics Partners": {
+"emails": [
+"info@entropiktech.com",
+"info@solytics-partners.com"
+],
+"phones": [
+"+91 80437 59863",
+"+91 96576 17646"
+],
+"website": "https://www.solytics-partners.com"
+},
+"Tata Teleservices": {
+"emails": [],
+"phones": [
+"1800 266 1800",
+"1800 410 1800",
+"1800 266 1515"
+],
+"website": "https://www.tatatelebusiness.com"
+},
+"Citigroup": {
+"emails": [],
+"phones": [
+"+91 75769 27164"
+],
+"website": "https://www.citigroup.com"
 },
 "Splunk India": {
 "emails": [
@@ -219,33 +260,6 @@
 "+91 89800 18741"
 ],
 "website": "https://www.allianceinternational.co.in"
-},
-"Solytics Partners": {
-"emails": [
-"info@entropiktech.com",
-"info@solytics-partners.com"
-],
-"phones": [
-"+91 80437 59863",
-"+91 96576 17646"
-],
-"website": "https://www.solytics-partners.com"
-},
-"Tata Teleservices": {
-"emails": [],
-"phones": [
-"1800 266 1800",
-"1800 410 1800",
-"1800 266 1515"
-],
-"website": "https://www.tatatelebusiness.com"
-},
-"Citigroup": {
-"emails": [],
-"phones": [
-"+91 75769 27164"
-],
-"website": "https://www.citigroup.com"
 },
 "Gsource Technologies Private Limited": {
 "emails": [
@@ -283,33 +297,6 @@
 ],
 "website": "https://www.puravankara.com"
 },
-"Fulcrum Digital": {
-"emails": [
-"info@fulcrumdigital.com"
-],
-"phones": [
-"+91 22 6675 6270",
-"+91 20 6676 6000"
-],
-"website": "https://fulcrumdigital.com"
-},
-"CrelioHealth": {
-"emails": [
-"info@creliohealth.com"
-],
-"phones": [],
-"website": "https://creliohealth.com"
-},
-"Belhem India": {
-"emails": [
-"hr@belhem.com",
-"info@mysite.com"
-],
-"phones": [
-"+91 97416 33443"
-],
-"website": "https://www.belhem.com"
-},
 "Vector Robotics": {
 "emails": [
 "info@vectorrobotics.in"
@@ -337,6 +324,23 @@
 "+91 90679 82924"
 ],
 "website": "https://www.iteachschools.org"
+},
+"CrelioHealth": {
+"emails": [
+"info@creliohealth.com"
+],
+"phones": [],
+"website": "https://creliohealth.com"
+},
+"Belhem India": {
+"emails": [
+"hr@belhem.com",
+"info@mysite.com"
+],
+"phones": [
+"+91 97416 33443"
+],
+"website": "https://www.belhem.com"
 },
 "eClerx": {
 "emails": [
@@ -461,13 +465,6 @@
 ],
 "website": "https://osumare.com"
 },
-"GO MO Group": {
-"emails": [
-"hello@gomogroup.com"
-],
-"phones": [],
-"website": "https://www.gomogroup.com"
-},
 "Entrata": {
 "emails": [
 "sales@entrata.com"
@@ -494,13 +491,6 @@
 "phones": [],
 "website": "https://periclesventures.com"
 },
-"HireCorrecto": {
-"emails": [
-"admin@hirecorrecto.com"
-],
-"phones": [],
-"website": "https://hirecorrecto.com"
-},
 "Indovance": {
 "emails": [
 "career@indovance.com",
@@ -511,16 +501,6 @@
 "+91 91754 46719"
 ],
 "website": "https://indovance.com"
-},
-"Baxture Technologies": {
-"emails": [
-"hr@baxture.com",
-"sales@baxture.com"
-],
-"phones": [
-"+91 70281 11820"
-],
-"website": "https://baxture.com"
 },
 "FUTURES AND CAREERS": {
 "emails": [
