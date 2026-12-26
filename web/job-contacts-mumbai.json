@@ -1,4 +1,21 @@
 {
+"Alliance Recruitment Agency": {
+"emails": [],
+"phones": [
+"+91 89800 18741"
+],
+"website": "https://www.allianceinternational.co.in"
+},
+"Fruitbowl Digital": {
+"emails": [
+"careers@fruitbowldigital.com",
+"hello@fruitbowldigital.com"
+],
+"phones": [
+"+91 80698 57850"
+],
+"website": "https://www.fruitbowldigital.com"
+},
 "Origin Marketing Private Limited": {
 "emails": [],
 "phones": [
@@ -383,13 +400,6 @@
 ],
 "website": "https://7sigmaexperiences.com"
 },
-"Alliance Recruitment Agency": {
-"emails": [],
-"phones": [
-"+91 89800 18741"
-],
-"website": "https://www.allianceinternational.co.in"
-},
 "Dextra Labs": {
 "emails": [
 "hello@dextralabs.com"
@@ -425,16 +435,6 @@
 "+91 98216 29079"
 ],
 "website": "https://saffron4health.com"
-},
-"Fruitbowl Digital": {
-"emails": [
-"careers@fruitbowldigital.com",
-"hello@fruitbowldigital.com"
-],
-"phones": [
-"+91 80698 57850"
-],
-"website": "https://www.fruitbowldigital.com"
 },
 "BC Web Wise Pvt Ltd": {
 "emails": [
@@ -591,13 +591,6 @@
 ],
 "website": "https://seedglobaleducation.com"
 },
-"Dr.Dento": {
-"emails": [],
-"phones": [
-"+91 70455 19999"
-],
-"website": "https://drdento.com"
-},
 "Hudson Manpower": {
 "emails": [
 "hr@hudsonmanpower.com",
@@ -607,6 +600,13 @@
 "+91 80874 51874"
 ],
 "website": "https://hudsonmanpower.com"
+},
+"Dr.Dento": {
+"emails": [],
+"phones": [
+"+91 70455 19999"
+],
+"website": "https://drdento.com"
 },
 "NVIDIA": {
 "emails": [
@@ -738,22 +738,6 @@
 ],
 "website": "https://www.teamnest.com"
 },
-"Triangular Dots": {
-"emails": [
-"contact@triangulardots.com"
-],
-"phones": [
-"+91 98923 23460"
-],
-"website": "https://www.triangulardots.com"
-},
-"Merakie Experiential Solutions": {
-"emails": [],
-"phones": [
-"+91 98198 26698"
-],
-"website": "https://merakie.in"
-},
 "Havas": {
 "emails": [
 "connect@havas.com"
@@ -776,6 +760,22 @@
 "+91 90826 28964"
 ],
 "website": "https://nabhyaayurveda.com"
+},
+"Triangular Dots": {
+"emails": [
+"contact@triangulardots.com"
+],
+"phones": [
+"+91 98923 23460"
+],
+"website": "https://www.triangulardots.com"
+},
+"Merakie Experiential Solutions": {
+"emails": [],
+"phones": [
+"+91 98198 26698"
+],
+"website": "https://merakie.in"
 },
 "PRAGMATIKE": {
 "emails": [

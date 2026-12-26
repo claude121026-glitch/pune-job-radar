@@ -76,15 +76,6 @@
 ],
 "website": "https://www.amuratech.com"
 },
-"Tredence": {
-"emails": [
-"info@tredence.com"
-],
-"phones": [
-"+91 80614 09000"
-],
-"website": "https://www.tredence.com"
-},
 "Tata Capital": {
 "emails": [],
 "phones": [
@@ -94,6 +85,15 @@
 "+91 97059 66060"
 ],
 "website": "https://www.tatacapital.com"
+},
+"Tredence": {
+"emails": [
+"info@tredence.com"
+],
+"phones": [
+"+91 80614 09000"
+],
+"website": "https://www.tredence.com"
 },
 "Aarna Systems": {
 "emails": [
@@ -195,13 +195,6 @@
 ],
 "website": "https://www.splunk.com"
 },
-"Alliance Recruitment Agency": {
-"emails": [],
-"phones": [
-"+91 89800 18741"
-],
-"website": "https://www.allianceinternational.co.in"
-},
 "Vyapar": {
 "emails": [],
 "phones": [
@@ -219,6 +212,13 @@
 "+91 20 6608 5000"
 ],
 "website": "https://www.tataautocomp.com"
+},
+"Alliance Recruitment Agency": {
+"emails": [],
+"phones": [
+"+91 89800 18741"
+],
+"website": "https://www.allianceinternational.co.in"
 },
 "Solytics Partners": {
 "emails": [
@@ -572,15 +572,6 @@
 ],
 "website": "https://www.tresvista.com"
 },
-"TeamPlus": {
-"emails": [
-"info@teampluz.com"
-],
-"phones": [
-"+91 99943 43544"
-],
-"website": "https://www.teamplus.in"
-},
 "PadCare Labs": {
 "emails": [
 "info@padcarelabs.com",
@@ -607,6 +598,15 @@
 "+91 93252 51217"
 ],
 "website": "https://www.bynry.com"
+},
+"TeamPlus": {
+"emails": [
+"info@teampluz.com"
+],
+"phones": [
+"+91 99943 43544"
+],
+"website": "https://www.teamplus.in"
 },
 "Phoenix": {
 "emails": [],
