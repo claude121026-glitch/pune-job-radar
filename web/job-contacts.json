@@ -1,4 +1,14 @@
 {
+"Birlasoft": {
+"emails": [],
+"phones": [
+"+91 20 2616 0084",
+"+91 20 2616 1629",
+"+91 20 6652 5000",
+"+91 98991 95348"
+],
+"website": "https://www.birlasoft.com"
+},
 "Xoriant": {
 "emails": [
 "careers@xoriant.com"
@@ -66,15 +76,14 @@
 ],
 "website": "https://www.amuratech.com"
 },
-"Aarna Systems": {
+"Tredence": {
 "emails": [
-"info@aarnasystems.com"
+"info@tredence.com"
 ],
 "phones": [
-"+91 61798 21744",
-"+91 85529 41234"
+"+91 80614 09000"
 ],
-"website": "https://www.aarnasystems.com"
+"website": "https://www.tredence.com"
 },
 "Tata Capital": {
 "emails": [],
@@ -85,6 +94,16 @@
 "+91 97059 66060"
 ],
 "website": "https://www.tatacapital.com"
+},
+"Aarna Systems": {
+"emails": [
+"info@aarnasystems.com"
+],
+"phones": [
+"+91 61798 21744",
+"+91 85529 41234"
+],
+"website": "https://www.aarnasystems.com"
 },
 "Bajaj Finance": {
 "emails": [],
@@ -105,15 +124,6 @@
 "1800 266 4545"
 ],
 "website": "https://www.kotak.bank.in"
-},
-"Tredence": {
-"emails": [
-"info@tredence.com"
-],
-"phones": [
-"+91 80614 09000"
-],
-"website": "https://www.tredence.com"
 },
 "Urban Events": {
 "emails": [
@@ -175,15 +185,22 @@
 "phones": [],
 "website": "https://nice-services.aero"
 },
-"Birlasoft": {
+"Splunk India": {
+"emails": [
+"info@appdynamics.com"
+],
+"phones": [
+"+91 20 8790 3323",
+"+91 20 8824 1600"
+],
+"website": "https://www.splunk.com"
+},
+"Alliance Recruitment Agency": {
 "emails": [],
 "phones": [
-"+91 20 2616 0084",
-"+91 20 2616 1629",
-"+91 20 6652 5000",
-"+91 98991 95348"
+"+91 89800 18741"
 ],
-"website": "https://www.birlasoft.com"
+"website": "https://www.allianceinternational.co.in"
 },
 "Vyapar": {
 "emails": [],
@@ -202,13 +219,6 @@
 "+91 20 6608 5000"
 ],
 "website": "https://www.tataautocomp.com"
-},
-"Alliance Recruitment Agency": {
-"emails": [],
-"phones": [
-"+91 89800 18741"
-],
-"website": "https://www.allianceinternational.co.in"
 },
 "Solytics Partners": {
 "emails": [
@@ -236,16 +246,6 @@
 "+91 75769 27164"
 ],
 "website": "https://www.citigroup.com"
-},
-"Splunk India": {
-"emails": [
-"info@appdynamics.com"
-],
-"phones": [
-"+91 20 8790 3323",
-"+91 20 8824 1600"
-],
-"website": "https://www.splunk.com"
 },
 "Gsource Technologies Private Limited": {
 "emails": [
@@ -293,6 +293,13 @@
 ],
 "website": "https://fulcrumdigital.com"
 },
+"CrelioHealth": {
+"emails": [
+"info@creliohealth.com"
+],
+"phones": [],
+"website": "https://creliohealth.com"
+},
 "Belhem India": {
 "emails": [
 "hr@belhem.com",
@@ -337,13 +344,6 @@
 ],
 "phones": [],
 "website": "https://eclerx.com"
-},
-"CrelioHealth": {
-"emails": [
-"info@creliohealth.com"
-],
-"phones": [],
-"website": "https://creliohealth.com"
 },
 "Purple Corp": {
 "emails": [
@@ -494,16 +494,6 @@
 "phones": [],
 "website": "https://periclesventures.com"
 },
-"Cybage Software": {
-"emails": [
-"business@cybage.com"
-],
-"phones": [
-"+91 85301 09729",
-"+91 20 6604 1700"
-],
-"website": "https://www.cybage.com"
-},
 "HireCorrecto": {
 "emails": [
 "admin@hirecorrecto.com"
@@ -582,6 +572,15 @@
 ],
 "website": "https://www.tresvista.com"
 },
+"TeamPlus": {
+"emails": [
+"info@teampluz.com"
+],
+"phones": [
+"+91 99943 43544"
+],
+"website": "https://www.teamplus.in"
+},
 "PadCare Labs": {
 "emails": [
 "info@padcarelabs.com",
@@ -599,16 +598,6 @@
 ],
 "website": "https://www.sazmusic.in"
 },
-"Phoenix": {
-"emails": [],
-"phones": [
-"+91 60226 23111",
-"+91 60226 26251",
-"+91 60249 55700",
-"+91 80036 78939"
-],
-"website": "https://www.phoenix.gov"
-},
 "Bynry": {
 "emails": [
 "contact@bynry.io",
@@ -618,6 +607,16 @@
 "+91 93252 51217"
 ],
 "website": "https://www.bynry.com"
+},
+"Phoenix": {
+"emails": [],
+"phones": [
+"+91 60226 23111",
+"+91 60226 26251",
+"+91 60249 55700",
+"+91 80036 78939"
+],
+"website": "https://www.phoenix.gov"
 },
 "Madhive": {
 "emails": [
@@ -632,22 +631,6 @@
 "+91 80080 02152"
 ],
 "website": "https://sidsfarm.com"
-},
-"TeamPlus": {
-"emails": [
-"info@teampluz.com"
-],
-"phones": [
-"+91 99943 43544"
-],
-"website": "https://www.teamplus.in"
-},
-"Coditude": {
-"emails": [
-"info@coditude.com"
-],
-"phones": [],
-"website": "https://www.coditude.com"
 },
 "TAO Architecture": {
 "emails": [],
@@ -702,6 +685,16 @@
 ],
 "website": "https://artingdigital.com"
 },
+"Cybage Software Pvt. Ltd": {
+"emails": [
+"business@cybage.com"
+],
+"phones": [
+"+91 85301 09729",
+"+91 20 6604 1700"
+],
+"website": "https://www.cybage.com"
+},
 "pattern": {
 "emails": [
 "hello@pattern.com"
@@ -709,14 +702,12 @@
 "phones": [],
 "website": "https://www.pattern.com"
 },
-"Growloc Private Limited": {
+"PaperTrue": {
 "emails": [
-"contact@growloc.com"
+"support@papertrue.com"
 ],
-"phones": [
-"+91 90110 14488"
-],
-"website": "https://www.growloc.com"
+"phones": [],
+"website": "https://www.papertrue.com"
 },
 "Unbore Foods Pvt. Ltd.": {
 "emails": [
@@ -728,12 +719,14 @@
 ],
 "website": "https://www.unborefoods.com"
 },
-"PaperTrue": {
+"Growloc Private Limited": {
 "emails": [
-"support@papertrue.com"
+"contact@growloc.com"
 ],
-"phones": [],
-"website": "https://www.papertrue.com"
+"phones": [
+"+91 90110 14488"
+],
+"website": "https://www.growloc.com"
 },
 "THE IMPACT ENGINE": {
 "emails": [
