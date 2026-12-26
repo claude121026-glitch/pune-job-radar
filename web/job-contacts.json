@@ -1,4 +1,28 @@
 {
+"Xoriant": {
+"emails": [
+"careers@xoriant.com"
+],
+"phones": [
+"+91 80466 61666",
+"+91 83067 30589",
+"+91 22 4748 6984",
+"+91 22 4577 4026"
+],
+"website": "https://www.xoriant.com"
+},
+"Wipro": {
+"emails": [
+"info@wipro.com"
+],
+"phones": [
+"+91 86286 28022",
+"+91 82801 66500",
+"+91 20 4625 6700",
+"+91 20 2293 3700"
+],
+"website": "https://www.wipro.com"
+},
 "Zensar Technologies": {
 "emails": [
 "careers@zensar.com",
@@ -41,18 +65,6 @@
 "+91 85302 33394"
 ],
 "website": "https://www.amuratech.com"
-},
-"Wipro": {
-"emails": [
-"info@wipro.com"
-],
-"phones": [
-"+91 86286 28022",
-"+91 82801 66500",
-"+91 20 4625 6700",
-"+91 20 2293 3700"
-],
-"website": "https://www.wipro.com"
 },
 "Aarna Systems": {
 "emails": [
@@ -163,33 +175,6 @@
 "phones": [],
 "website": "https://nice-services.aero"
 },
-"Solytics Partners": {
-"emails": [
-"info@entropiktech.com",
-"info@solytics-partners.com"
-],
-"phones": [
-"+91 80437 59863",
-"+91 96576 17646"
-],
-"website": "https://www.solytics-partners.com"
-},
-"Tata Teleservices": {
-"emails": [],
-"phones": [
-"1800 266 1800",
-"1800 410 1800",
-"1800 266 1515"
-],
-"website": "https://www.tatatelebusiness.com"
-},
-"Citigroup": {
-"emails": [],
-"phones": [
-"+91 75769 27164"
-],
-"website": "https://www.citigroup.com"
-},
 "Birlasoft": {
 "emails": [],
 "phones": [
@@ -218,6 +203,40 @@
 ],
 "website": "https://www.tataautocomp.com"
 },
+"Alliance Recruitment Agency": {
+"emails": [],
+"phones": [
+"+91 89800 18741"
+],
+"website": "https://www.allianceinternational.co.in"
+},
+"Solytics Partners": {
+"emails": [
+"info@entropiktech.com",
+"info@solytics-partners.com"
+],
+"phones": [
+"+91 80437 59863",
+"+91 96576 17646"
+],
+"website": "https://www.solytics-partners.com"
+},
+"Tata Teleservices": {
+"emails": [],
+"phones": [
+"1800 266 1800",
+"1800 410 1800",
+"1800 266 1515"
+],
+"website": "https://www.tatatelebusiness.com"
+},
+"Citigroup": {
+"emails": [],
+"phones": [
+"+91 75769 27164"
+],
+"website": "https://www.citigroup.com"
+},
 "Splunk India": {
 "emails": [
 "info@appdynamics.com"
@@ -227,13 +246,6 @@
 "+91 20 8824 1600"
 ],
 "website": "https://www.splunk.com"
-},
-"Alliance Recruitment Agency": {
-"emails": [],
-"phones": [
-"+91 89800 18741"
-],
-"website": "https://www.allianceinternational.co.in"
 },
 "Gsource Technologies Private Limited": {
 "emails": [
@@ -281,6 +293,16 @@
 ],
 "website": "https://fulcrumdigital.com"
 },
+"Belhem India": {
+"emails": [
+"hr@belhem.com",
+"info@mysite.com"
+],
+"phones": [
+"+91 97416 33443"
+],
+"website": "https://www.belhem.com"
+},
 "Vector Robotics": {
 "emails": [
 "info@vectorrobotics.in"
@@ -315,16 +337,6 @@
 ],
 "phones": [],
 "website": "https://eclerx.com"
-},
-"Belhem India": {
-"emails": [
-"hr@belhem.com",
-"info@mysite.com"
-],
-"phones": [
-"+91 97416 33443"
-],
-"website": "https://www.belhem.com"
 },
 "CrelioHealth": {
 "emails": [
@@ -587,13 +599,6 @@
 ],
 "website": "https://www.sazmusic.in"
 },
-"Madhive": {
-"emails": [
-"contact@madhive.com"
-],
-"phones": [],
-"website": "https://www.madhive.com"
-},
 "Phoenix": {
 "emails": [],
 "phones": [
@@ -613,6 +618,13 @@
 "+91 93252 51217"
 ],
 "website": "https://www.bynry.com"
+},
+"Madhive": {
+"emails": [
+"contact@madhive.com"
+],
+"phones": [],
+"website": "https://www.madhive.com"
 },
 "Sid's Farm": {
 "emails": [],
