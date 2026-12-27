@@ -1,4 +1,36 @@
 {
+"HireCorrecto": {
+"emails": [
+"admin@hirecorrecto.com"
+],
+"phones": [],
+"website": "https://hirecorrecto.com"
+},
+"Bajaj Finance": {
+"emails": [],
+"phones": [
+"+91 22 4529 7300",
+"+91 20 6910 5935",
+"+91 96070 25035",
+"+91 20 7187 8321"
+],
+"website": "https://www.bajajhousingfinance.in"
+},
+"Data Axle": {
+"emails": [],
+"phones": [
+"+91 87770 83844",
+"+91 87724 97191"
+],
+"website": "https://www.salesgenie.com:443"
+},
+"Deutsche Bank": {
+"emails": [],
+"phones": [
+"+91 69910 10000"
+],
+"website": "https://www.deutsche-bank.de"
+},
 "Energy Exemplar": {
 "emails": [
 "support@energyexemplar.com"
@@ -13,13 +45,6 @@
 ],
 "phones": [],
 "website": "https://www.zensar.com"
-},
-"Deutsche Bank": {
-"emails": [],
-"phones": [
-"+91 69910 10000"
-],
-"website": "https://www.deutsche-bank.de"
 },
 "CrowdStrike": {
 "emails": [
@@ -56,6 +81,18 @@
 ],
 "website": "https://www.xoriant.com"
 },
+"Wipro": {
+"emails": [
+"info@wipro.com"
+],
+"phones": [
+"+91 86286 28022",
+"+91 82801 66500",
+"+91 20 4625 6700",
+"+91 20 2293 3700"
+],
+"website": "https://www.wipro.com"
+},
 "UniAthena": {
 "emails": [],
 "phones": [
@@ -91,17 +128,15 @@
 ],
 "website": "https://www.amuratech.com"
 },
-"Wipro": {
+"Aarna Systems": {
 "emails": [
-"info@wipro.com"
+"info@aarnasystems.com"
 ],
 "phones": [
-"+91 86286 28022",
-"+91 82801 66500",
-"+91 20 4625 6700",
-"+91 20 2293 3700"
+"+91 61798 21744",
+"+91 85529 41234"
 ],
-"website": "https://www.wipro.com"
+"website": "https://www.aarnasystems.com"
 },
 "Tata Capital": {
 "emails": [],
@@ -121,26 +156,6 @@
 "+91 80614 09000"
 ],
 "website": "https://www.tredence.com"
-},
-"Aarna Systems": {
-"emails": [
-"info@aarnasystems.com"
-],
-"phones": [
-"+91 61798 21744",
-"+91 85529 41234"
-],
-"website": "https://www.aarnasystems.com"
-},
-"Bajaj Finance": {
-"emails": [],
-"phones": [
-"+91 22 4529 7300",
-"+91 20 6910 5935",
-"+91 96070 25035",
-"+91 20 7187 8321"
-],
-"website": "https://www.bajajhousingfinance.in"
 },
 "Kotak Mahindra Bank": {
 "emails": [],
@@ -199,6 +214,25 @@
 "phones": [],
 "website": "https://nice-services.aero"
 },
+"Splunk India": {
+"emails": [
+"info@appdynamics.com"
+],
+"phones": [
+"+91 20 8790 3323",
+"+91 20 8824 1600"
+],
+"website": "https://www.splunk.com"
+},
+"Vyapar": {
+"emails": [],
+"phones": [
+"+91 63644 44752",
+"+91 70229 84487",
+"+91 77951 64795"
+],
+"website": "https://vyaparapp.in"
+},
 "Solytics Partners": {
 "emails": [
 "info@entropiktech.com",
@@ -225,25 +259,6 @@
 "+91 75769 27164"
 ],
 "website": "https://www.citigroup.com"
-},
-"Splunk India": {
-"emails": [
-"info@appdynamics.com"
-],
-"phones": [
-"+91 20 8790 3323",
-"+91 20 8824 1600"
-],
-"website": "https://www.splunk.com"
-},
-"Vyapar": {
-"emails": [],
-"phones": [
-"+91 63644 44752",
-"+91 70229 84487",
-"+91 77951 64795"
-],
-"website": "https://vyaparapp.in"
 },
 "Tata AutoComp": {
 "emails": [
@@ -569,6 +584,13 @@
 ],
 "website": "https://www.sazmusic.in"
 },
+"Sid's Farm": {
+"emails": [],
+"phones": [
+"+91 80080 02152"
+],
+"website": "https://sidsfarm.com"
+},
 "Bynry": {
 "emails": [
 "contact@bynry.io",
@@ -604,13 +626,6 @@
 ],
 "phones": [],
 "website": "https://www.madhive.com"
-},
-"Sid's Farm": {
-"emails": [],
-"phones": [
-"+91 80080 02152"
-],
-"website": "https://sidsfarm.com"
 },
 "TAO Architecture": {
 "emails": [],
@@ -682,13 +697,6 @@
 "phones": [],
 "website": "https://www.pattern.com"
 },
-"PaperTrue": {
-"emails": [
-"support@papertrue.com"
-],
-"phones": [],
-"website": "https://www.papertrue.com"
-},
 "Unbore Foods Pvt. Ltd.": {
 "emails": [
 "info@unborefoods.com",
@@ -698,6 +706,13 @@
 "+91 76187 83680"
 ],
 "website": "https://www.unborefoods.com"
+},
+"PaperTrue": {
+"emails": [
+"support@papertrue.com"
+],
+"phones": [],
+"website": "https://www.papertrue.com"
 },
 "Growloc Private Limited": {
 "emails": [
