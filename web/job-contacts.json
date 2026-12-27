@@ -138,6 +138,16 @@
 ],
 "website": "https://www.aarnasystems.com"
 },
+"Tata Capital": {
+"emails": [],
+"phones": [
+"+91 75067 56060",
+"1800 209 0188",
+"1800 209 9809",
+"+91 97059 66060"
+],
+"website": "https://www.tatacapital.com"
+},
 "Kotak Mahindra Bank": {
 "emails": [],
 "phones": [
@@ -156,16 +166,6 @@
 "+91 80614 09000"
 ],
 "website": "https://www.tredence.com"
-},
-"Tata Capital": {
-"emails": [],
-"phones": [
-"+91 75067 56060",
-"1800 209 0188",
-"1800 209 9809",
-"+91 97059 66060"
-],
-"website": "https://www.tatacapital.com"
 },
 "Urban Events": {
 "emails": [
@@ -214,6 +214,24 @@
 "phones": [],
 "website": "https://nice-services.aero"
 },
+"Vyapar": {
+"emails": [],
+"phones": [
+"+91 63644 44752",
+"+91 70229 84487",
+"+91 77951 64795"
+],
+"website": "https://vyaparapp.in"
+},
+"Tata AutoComp": {
+"emails": [
+"contact@tataautocomp.com"
+],
+"phones": [
+"+91 20 6608 5000"
+],
+"website": "https://www.tataautocomp.com"
+},
 "Splunk India": {
 "emails": [
 "info@appdynamics.com"
@@ -223,15 +241,6 @@
 "+91 20 8824 1600"
 ],
 "website": "https://www.splunk.com"
-},
-"Vyapar": {
-"emails": [],
-"phones": [
-"+91 63644 44752",
-"+91 70229 84487",
-"+91 77951 64795"
-],
-"website": "https://vyaparapp.in"
 },
 "Solytics Partners": {
 "emails": [
@@ -259,15 +268,6 @@
 "+91 75769 27164"
 ],
 "website": "https://www.citigroup.com"
-},
-"Tata AutoComp": {
-"emails": [
-"contact@tataautocomp.com"
-],
-"phones": [
-"+91 20 6608 5000"
-],
-"website": "https://www.tataautocomp.com"
 },
 "Alliance Recruitment Agency": {
 "emails": [],
@@ -510,6 +510,13 @@
 ],
 "website": "https://futuresandcareers.com"
 },
+"G2Design Interior": {
+"emails": [],
+"phones": [
+"+91 91687 40555"
+],
+"website": "https://g2designinterior.com"
+},
 "Proconvis Consultants Private Limited": {
 "emails": [],
 "phones": [
@@ -561,13 +568,6 @@
 ],
 "website": "https://www.sazmusic.in"
 },
-"Madhive": {
-"emails": [
-"contact@madhive.com"
-],
-"phones": [],
-"website": "https://www.madhive.com"
-},
 "Gsource Technologies": {
 "emails": [
 "info@gsourcedata.com"
@@ -576,6 +576,13 @@
 "+91 20 6744 4000"
 ],
 "website": "https://www.gsourcedata.com"
+},
+"Madhive": {
+"emails": [
+"contact@madhive.com"
+],
+"phones": [],
+"website": "https://www.madhive.com"
 },
 "Phoenix": {
 "emails": [],
