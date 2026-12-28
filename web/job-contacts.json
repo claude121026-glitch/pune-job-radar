@@ -1,4 +1,22 @@
 {
+"Druva": {
+"emails": [],
+"phones": [
+"+91 20 6726 3300"
+],
+"website": "https://www.druva.com"
+},
+"Paysquare": {
+"emails": [
+"hr@paysquare.com",
+"sales@paysquare.com"
+],
+"phones": [
+"+91 80805 23161",
+"+91 84848 63013"
+],
+"website": "https://paysquare.com"
+},
 "DEV SEC IT": {
 "emails": [],
 "phones": [
@@ -207,6 +225,24 @@
 "phones": [],
 "website": "https://nice-services.aero"
 },
+"Vyapar": {
+"emails": [],
+"phones": [
+"+91 63644 44752",
+"+91 70229 84487",
+"+91 77951 64795"
+],
+"website": "https://vyaparapp.in"
+},
+"Tata AutoComp": {
+"emails": [
+"contact@tataautocomp.com"
+],
+"phones": [
+"+91 20 6608 5000"
+],
+"website": "https://www.tataautocomp.com"
+},
 "Splunk India": {
 "emails": [
 "info@appdynamics.com"
@@ -250,24 +286,6 @@
 "+91 75769 27164"
 ],
 "website": "https://www.citigroup.com"
-},
-"Vyapar": {
-"emails": [],
-"phones": [
-"+91 63644 44752",
-"+91 70229 84487",
-"+91 77951 64795"
-],
-"website": "https://vyaparapp.in"
-},
-"Tata AutoComp": {
-"emails": [
-"contact@tataautocomp.com"
-],
-"phones": [
-"+91 20 6608 5000"
-],
-"website": "https://www.tataautocomp.com"
 },
 "WPP Media": {
 "emails": [
@@ -355,6 +373,14 @@
 "phones": [],
 "website": "https://eclerx.com"
 },
+"Futurism Technologies": {
+"emails": [],
+"phones": [
+"+91 80006 51200",
+"+91 20 6712 0700"
+],
+"website": "https://www.futurismtechnologies.com"
+},
 "Purple Corp": {
 "emails": [
 "info@purplecorp.in"
@@ -363,14 +389,6 @@
 "+91 92281 72966"
 ],
 "website": "https://purplecorp.in"
-},
-"Futurism Technologies": {
-"emails": [],
-"phones": [
-"+91 80006 51200",
-"+91 20 6712 0700"
-],
-"website": "https://www.futurismtechnologies.com"
 },
 "Zscaler": {
 "emails": [],
@@ -402,13 +420,6 @@
 "+91 85911 94032"
 ],
 "website": "https://echobooom.com"
-},
-"Druva": {
-"emails": [],
-"phones": [
-"+91 20 6726 3300"
-],
-"website": "https://www.druva.com"
 },
 "Simplify360": {
 "emails": [],
@@ -561,15 +572,14 @@
 ],
 "website": "https://www.sazmusic.in"
 },
-"Phoenix": {
-"emails": [],
-"phones": [
-"+91 60226 23111",
-"+91 60226 26251",
-"+91 60249 55700",
-"+91 80036 78939"
+"Gsource Technologies": {
+"emails": [
+"info@gsourcedata.com"
 ],
-"website": "https://www.phoenix.gov"
+"phones": [
+"+91 20 6744 4000"
+],
+"website": "https://www.gsourcedata.com"
 },
 "Bynry": {
 "emails": [
@@ -581,14 +591,15 @@
 ],
 "website": "https://www.bynry.com"
 },
-"Gsource Technologies": {
-"emails": [
-"info@gsourcedata.com"
-],
+"Phoenix": {
+"emails": [],
 "phones": [
-"+91 20 6744 4000"
+"+91 60226 23111",
+"+91 60226 26251",
+"+91 60249 55700",
+"+91 80036 78939"
 ],
-"website": "https://www.gsourcedata.com"
+"website": "https://www.phoenix.gov"
 },
 "Madhive": {
 "emails": [
@@ -674,6 +685,13 @@
 "phones": [],
 "website": "https://www.pattern.com"
 },
+"PaperTrue": {
+"emails": [
+"support@papertrue.com"
+],
+"phones": [],
+"website": "https://www.papertrue.com"
+},
 "Growloc Private Limited": {
 "emails": [
 "contact@growloc.com"
@@ -692,13 +710,6 @@
 "+91 76187 83680"
 ],
 "website": "https://www.unborefoods.com"
-},
-"PaperTrue": {
-"emails": [
-"support@papertrue.com"
-],
-"phones": [],
-"website": "https://www.papertrue.com"
 },
 "THE IMPACT ENGINE": {
 "emails": [
