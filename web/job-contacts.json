@@ -1,4 +1,30 @@
 {
+"Zensar Technologies": {
+"emails": [
+"careers@zensar.com",
+"info@zensar.com"
+],
+"phones": [],
+"website": "https://www.zensar.com"
+},
+"Qualys": {
+"emails": [],
+"phones": [
+"1800 745 4355",
+"+91 64980 10037",
+"1800 130 1946",
+"+91 90289 05640"
+],
+"website": "https://www.qualys.com"
+},
+"Kasturi Housing": {
+"emails": [],
+"phones": [
+"+91 91724 00500",
+"+91 80076 66200"
+],
+"website": "https://kasturi.com"
+},
 "Viralmint": {
 "emails": [],
 "phones": [
@@ -85,18 +111,14 @@
 },
 "HireCorrecto": {
 "emails": [
-"admin@hirecorrecto.com"
+"admin@hirecorrecto.com",
+"info@hirecorrecto.com"
 ],
-"phones": [],
-"website": "https://hirecorrecto.com"
-},
-"Data Axle": {
-"emails": [],
 "phones": [
-"+91 87770 83844",
-"+91 87724 97191"
+"+91 84699 02169",
+"+91 93164 93165"
 ],
-"website": "https://www.salesgenie.com:443"
+"website": "https://hirecorrecto.com"
 },
 "Bajaj Finance": {
 "emails": [],
@@ -108,20 +130,20 @@
 ],
 "website": "https://www.bajajhousingfinance.in"
 },
+"Data Axle": {
+"emails": [],
+"phones": [
+"+91 87770 83844",
+"+91 87724 97191"
+],
+"website": "https://www.salesgenie.com:443"
+},
 "Deutsche Bank": {
 "emails": [],
 "phones": [
 "+91 69910 10000"
 ],
 "website": "https://www.deutsche-bank.de"
-},
-"Zensar Technologies": {
-"emails": [
-"careers@zensar.com",
-"info@zensar.com"
-],
-"phones": [],
-"website": "https://www.zensar.com"
 },
 "CrowdStrike": {
 "emails": [
@@ -158,18 +180,6 @@
 ],
 "website": "https://www.xoriant.com"
 },
-"Wipro": {
-"emails": [
-"info@wipro.com"
-],
-"phones": [
-"+91 86286 28022",
-"+91 82801 66500",
-"+91 20 4625 6700",
-"+91 20 2293 3700"
-],
-"website": "https://www.wipro.com"
-},
 "UniAthena": {
 "emails": [],
 "phones": [
@@ -205,15 +215,17 @@
 ],
 "website": "https://www.amuratech.com"
 },
-"Tata Capital": {
-"emails": [],
-"phones": [
-"+91 75067 56060",
-"1800 209 0188",
-"1800 209 9809",
-"+91 97059 66060"
+"Wipro": {
+"emails": [
+"info@wipro.com"
 ],
-"website": "https://www.tatacapital.com"
+"phones": [
+"+91 86286 28022",
+"+91 82801 66500",
+"+91 20 4625 6700",
+"+91 20 2293 3700"
+],
+"website": "https://www.wipro.com"
 },
 "Aarna Systems": {
 "emails": [
@@ -233,6 +245,16 @@
 "+91 80614 09000"
 ],
 "website": "https://www.tredence.com"
+},
+"Tata Capital": {
+"emails": [],
+"phones": [
+"+91 75067 56060",
+"1800 209 0188",
+"1800 209 9809",
+"+91 97059 66060"
+],
+"website": "https://www.tatacapital.com"
 },
 "Urban Events": {
 "emails": [
@@ -267,6 +289,17 @@
 "phones": [],
 "website": "https://nice-services.aero"
 },
+"Solytics Partners": {
+"emails": [
+"info@entropiktech.com",
+"info@solytics-partners.com"
+],
+"phones": [
+"+91 80437 59863",
+"+91 96576 17646"
+],
+"website": "https://www.solytics-partners.com"
+},
 "Vyapar": {
 "emails": [],
 "phones": [
@@ -292,17 +325,6 @@
 "+91 89800 18741"
 ],
 "website": "https://www.allianceinternational.co.in"
-},
-"Solytics Partners": {
-"emails": [
-"info@entropiktech.com",
-"info@solytics-partners.com"
-],
-"phones": [
-"+91 80437 59863",
-"+91 96576 17646"
-],
-"website": "https://www.solytics-partners.com"
 },
 "Tata Teleservices": {
 "emails": [],
@@ -399,21 +421,6 @@
 "phones": [],
 "website": "https://creliohealth.com"
 },
-"eClerx": {
-"emails": [
-"info@eclerx.com"
-],
-"phones": [],
-"website": "https://eclerx.com"
-},
-"Futurism Technologies": {
-"emails": [],
-"phones": [
-"+91 80006 51200",
-"+91 20 6712 0700"
-],
-"website": "https://www.futurismtechnologies.com"
-},
 "Purple Corp": {
 "emails": [
 "info@purplecorp.in"
@@ -422,6 +429,14 @@
 "+91 92281 72966"
 ],
 "website": "https://purplecorp.in"
+},
+"Futurism Technologies": {
+"emails": [],
+"phones": [
+"+91 80006 51200",
+"+91 20 6712 0700"
+],
+"website": "https://www.futurismtechnologies.com"
 },
 "Zscaler": {
 "emails": [],
@@ -605,6 +620,13 @@
 ],
 "website": "https://www.sazmusic.in"
 },
+"Madhive": {
+"emails": [
+"contact@madhive.com"
+],
+"phones": [],
+"website": "https://www.madhive.com"
+},
 "Gsource Technologies": {
 "emails": [
 "info@gsourcedata.com"
@@ -613,6 +635,13 @@
 "+91 20 6744 4000"
 ],
 "website": "https://www.gsourcedata.com"
+},
+"Sid's Farm": {
+"emails": [],
+"phones": [
+"+91 80080 02152"
+],
+"website": "https://sidsfarm.com"
 },
 "Bynry": {
 "emails": [
@@ -623,20 +652,6 @@
 "+91 93252 51217"
 ],
 "website": "https://www.bynry.com"
-},
-"Madhive": {
-"emails": [
-"contact@madhive.com"
-],
-"phones": [],
-"website": "https://www.madhive.com"
-},
-"Sid's Farm": {
-"emails": [],
-"phones": [
-"+91 80080 02152"
-],
-"website": "https://sidsfarm.com"
 },
 "TeamPlus": {
 "emails": [
@@ -708,13 +723,6 @@
 "phones": [],
 "website": "https://www.pattern.com"
 },
-"PaperTrue": {
-"emails": [
-"support@papertrue.com"
-],
-"phones": [],
-"website": "https://www.papertrue.com"
-},
 "Growloc Private Limited": {
 "emails": [
 "contact@growloc.com"
@@ -733,6 +741,13 @@
 "+91 76187 83680"
 ],
 "website": "https://www.unborefoods.com"
+},
+"PaperTrue": {
+"emails": [
+"support@papertrue.com"
+],
+"phones": [],
+"website": "https://www.papertrue.com"
 },
 "THE IMPACT ENGINE": {
 "emails": [

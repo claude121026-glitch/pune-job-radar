@@ -1,4 +1,80 @@
 {
+"2coms": {
+"emails": [],
+"phones": [
+"+91 80487 66688",
+"+91 81011 22022",
+"+91 91473 33168"
+],
+"website": "https://2coms.com"
+},
+"Crest Ventures Ltd": {
+"emails": [
+"contact@mitconcredentia.in"
+],
+"phones": [
+"+91 22 4334 7000",
+"+91 89769 69869",
+"+91 22 4918 6270",
+"+91 98334 20217"
+],
+"website": "https://www.crest.in"
+},
+"Headsup Corporation": {
+"emails": [
+"info@headsupcorporation.com"
+],
+"phones": [],
+"website": "https://headsupcorporation.com"
+},
+"WapHire": {
+"emails": [
+"contact@waphire.com",
+"support@waphire.com"
+],
+"phones": [
+"+91 88007 98088"
+],
+"website": "https://www.waphire.com"
+},
+"Pilgrim": {
+"emails": [],
+"phones": [
+"+91 74000 97974"
+],
+"website": "https://discoverpilgrim.com"
+},
+"Bernhard Schulte Shipmanagement": {
+"emails": [
+"hr-csc-crewing@bs-shipmanagement.com"
+],
+"phones": [
+"+91 22 4001 7300",
+"+91 65630 95000",
+"+91 98352 45091",
+"+91 89767 59325"
+],
+"website": "https://bs-shipmanagement.com"
+},
+"Apx Laboratories": {
+"emails": [
+"marketing@apxlaboratories.com"
+],
+"phones": [
+"+91 70219 44133",
+"+91 88799 96703",
+"+91 93217 67542",
+"+91 93728 18009"
+],
+"website": "https://apxlaboratories.com"
+},
+"Haymarket Media India Private Limited": {
+"emails": [],
+"phones": [
+"+91 22 6948 9600"
+],
+"website": "https://haymarket.com"
+},
 "Thestarterlabs": {
 "emails": [
 "hello@thestarterlabs.com"
@@ -26,6 +102,13 @@
 ],
 "website": "https://woolgold.com"
 },
+"Group Bayport": {
+"emails": [
+"info@groupbayport.com"
+],
+"phones": [],
+"website": "https://groupbayport.com"
+},
 "NaukriSunshine": {
 "emails": [
 "sales@naukrisunshine.com"
@@ -34,13 +117,6 @@
 "+91 70394 06094"
 ],
 "website": "https://www.naukrisunshine.com"
-},
-"Group Bayport": {
-"emails": [
-"info@groupbayport.com"
-],
-"phones": [],
-"website": "https://groupbayport.com"
 },
 "Jiostar India Private Limited": {
 "emails": [
@@ -59,13 +135,6 @@
 "+91 20 7991 8888"
 ],
 "website": "https://www.hsbc.com"
-},
-"Pilgrim": {
-"emails": [],
-"phones": [
-"+91 74000 97974"
-],
-"website": "https://discoverpilgrim.com"
 },
 "Smiley Films LLP": {
 "emails": [
@@ -177,6 +246,23 @@
 ],
 "website": "https://www.axis.bank.in"
 },
+"Kotak Mahindra Bank": {
+"emails": [],
+"phones": [
+"1800 209 0000",
+"+91 22 6204 2001",
+"1800 209 8800",
+"1800 266 4545"
+],
+"website": "https://www.kotak.bank.in"
+},
+"PlacidWay": {
+"emails": [
+"info@placidway.com"
+],
+"phones": [],
+"website": "https://www.placidway.com"
+},
 "IIDE": {
 "emails": [],
 "phones": [
@@ -196,23 +282,6 @@
 ],
 "website": "https://preedfine.com"
 },
-"Kotak Mahindra Bank": {
-"emails": [],
-"phones": [
-"1800 209 0000",
-"+91 22 6204 2001",
-"1800 209 8800",
-"1800 266 4545"
-],
-"website": "https://www.kotak.bank.in"
-},
-"PlacidWay": {
-"emails": [
-"info@placidway.com"
-],
-"phones": [],
-"website": "https://www.placidway.com"
-},
 "Boolean Staffing Recruitment Solutions Pvt Ltd": {
 "emails": [
 "hr@booleanstaffing.com",
@@ -223,15 +292,6 @@
 "+91 83839 29716"
 ],
 "website": "https://www.booleanstaffing.com"
-},
-"2coms": {
-"emails": [],
-"phones": [
-"+91 80487 66688",
-"+91 81011 22022",
-"+91 91473 33168"
-],
-"website": "https://2coms.com"
 },
 "GNeelams": {
 "emails": [
@@ -279,13 +339,6 @@
 ],
 "website": "https://www.hach.com"
 },
-"Headsup Corporation": {
-"emails": [
-"info@headsupcorporation.com"
-],
-"phones": [],
-"website": "https://headsupcorporation.com"
-},
 "Beyond Bash": {
 "emails": [],
 "phones": [
@@ -318,28 +371,6 @@
 "+91 86557 40961"
 ],
 "website": "https://dhan.co"
-},
-"Legrand": {
-"emails": [
-"hello.ocl@ocl.com",
-"info@focalpointlights.com",
-"info@kenall.com",
-"info@starlinepower.com"
-],
-"phones": [
-"+91 87729 53472",
-"+91 77324 79494",
-"1800 433 6745",
-"1800 934 5432"
-],
-"website": "https://www.legrand.us"
-},
-"Brandmovers India": {
-"emails": [
-"info@brandmovers.com"
-],
-"phones": [],
-"website": "https://www.brandmovers.com"
 },
 "Echo Booom": {
 "emails": [
@@ -422,6 +453,13 @@
 "+91 22 4002 6944"
 ],
 "website": "https://7sigmaexperiences.com"
+},
+"Brandmovers India": {
+"emails": [
+"info@brandmovers.com"
+],
+"phones": [],
+"website": "https://www.brandmovers.com"
 },
 "Hextech Media": {
 "emails": [],
@@ -685,6 +723,15 @@
 ],
 "website": "https://www.teamnest.com"
 },
+"Triangular Dots": {
+"emails": [
+"contact@triangulardots.com"
+],
+"phones": [
+"+91 98923 23460"
+],
+"website": "https://www.triangulardots.com"
+},
 "Havas": {
 "emails": [
 "connect@havas.com"
@@ -714,15 +761,6 @@
 ],
 "phones": [],
 "website": "https://www.ulabsglobal.com"
-},
-"Triangular Dots": {
-"emails": [
-"contact@triangulardots.com"
-],
-"phones": [
-"+91 98923 23460"
-],
-"website": "https://www.triangulardots.com"
 },
 "Merakie Experiential Solutions": {
 "emails": [],
