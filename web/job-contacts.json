@@ -1,4 +1,14 @@
 {
+"Kotak Mahindra Bank": {
+"emails": [],
+"phones": [
+"1800 209 0000",
+"+91 22 6204 2001",
+"1800 209 8800",
+"1800 266 4545"
+],
+"website": "https://www.kotak.bank.in"
+},
 "Zensar Technologies": {
 "emails": [
 "careers@zensar.com",
@@ -92,16 +102,6 @@
 ],
 "website": "https://in.devsecit.com"
 },
-"Kotak Mahindra Bank": {
-"emails": [],
-"phones": [
-"1800 209 0000",
-"+91 22 6204 2001",
-"1800 209 8800",
-"1800 266 4545"
-],
-"website": "https://www.kotak.bank.in"
-},
 "Energy Exemplar": {
 "emails": [
 "support@energyexemplar.com"
@@ -180,6 +180,18 @@
 ],
 "website": "https://www.xoriant.com"
 },
+"Wipro": {
+"emails": [
+"info@wipro.com"
+],
+"phones": [
+"+91 86286 28022",
+"+91 82801 66500",
+"+91 20 4625 6700",
+"+91 20 2293 3700"
+],
+"website": "https://www.wipro.com"
+},
 "UniAthena": {
 "emails": [],
 "phones": [
@@ -215,18 +227,6 @@
 ],
 "website": "https://www.amuratech.com"
 },
-"Wipro": {
-"emails": [
-"info@wipro.com"
-],
-"phones": [
-"+91 86286 28022",
-"+91 82801 66500",
-"+91 20 4625 6700",
-"+91 20 2293 3700"
-],
-"website": "https://www.wipro.com"
-},
 "Aarna Systems": {
 "emails": [
 "info@aarnasystems.com"
@@ -237,15 +237,6 @@
 ],
 "website": "https://www.aarnasystems.com"
 },
-"Tredence": {
-"emails": [
-"info@tredence.com"
-],
-"phones": [
-"+91 80614 09000"
-],
-"website": "https://www.tredence.com"
-},
 "Tata Capital": {
 "emails": [],
 "phones": [
@@ -255,6 +246,15 @@
 "+91 97059 66060"
 ],
 "website": "https://www.tatacapital.com"
+},
+"Tredence": {
+"emails": [
+"info@tredence.com"
+],
+"phones": [
+"+91 80614 09000"
+],
+"website": "https://www.tredence.com"
 },
 "Urban Events": {
 "emails": [
@@ -289,17 +289,6 @@
 "phones": [],
 "website": "https://nice-services.aero"
 },
-"Solytics Partners": {
-"emails": [
-"info@entropiktech.com",
-"info@solytics-partners.com"
-],
-"phones": [
-"+91 80437 59863",
-"+91 96576 17646"
-],
-"website": "https://www.solytics-partners.com"
-},
 "Vyapar": {
 "emails": [],
 "phones": [
@@ -318,6 +307,17 @@
 "+91 20 8824 1600"
 ],
 "website": "https://www.splunk.com"
+},
+"Solytics Partners": {
+"emails": [
+"info@entropiktech.com",
+"info@solytics-partners.com"
+],
+"phones": [
+"+91 80437 59863",
+"+91 96576 17646"
+],
+"website": "https://www.solytics-partners.com"
 },
 "Alliance Recruitment Agency": {
 "emails": [],
@@ -603,16 +603,6 @@
 ],
 "website": "https://www.tresvista.com"
 },
-"PadCare Labs": {
-"emails": [
-"info@padcarelabs.com",
-"talent@padcarelabs.com"
-],
-"phones": [
-"+91 90228 22458"
-],
-"website": "https://www.padcarelabs.com"
-},
 "SAZ Music": {
 "emails": [],
 "phones": [
@@ -653,14 +643,15 @@
 ],
 "website": "https://www.bynry.com"
 },
-"TeamPlus": {
+"PadCare Labs": {
 "emails": [
-"info@teampluz.com"
+"info@padcarelabs.com",
+"talent@padcarelabs.com"
 ],
 "phones": [
-"+91 99943 43544"
+"+91 90228 22458"
 ],
-"website": "https://www.teamplus.in"
+"website": "https://www.padcarelabs.com"
 },
 "TAO Architecture": {
 "emails": [],
