@@ -1,4 +1,46 @@
 {
+"Viralmint": {
+"emails": [],
+"phones": [
+"+91 98903 26596"
+],
+"website": "https://viralmint.com"
+},
+"Tata AutoComp": {
+"emails": [
+"contact@tataautocomp.com"
+],
+"phones": [
+"+91 20 6608 5000"
+],
+"website": "https://www.tataautocomp.com"
+},
+"SocialChamps": {
+"emails": [],
+"phones": [
+"+91 74100 01361",
+"+91 74100 01362"
+],
+"website": "https://socialchamps.com"
+},
+"Globuzzmedia": {
+"emails": [],
+"phones": [
+"+91 97664 19516",
+"+91 96235 62234"
+],
+"website": "https://globuzzmedia.com"
+},
+"Phoenix": {
+"emails": [],
+"phones": [
+"+91 60226 23111",
+"+91 60226 26251",
+"+91 60249 55700",
+"+91 80036 78939"
+],
+"website": "https://www.phoenix.gov"
+},
 "Druva": {
 "emails": [],
 "phones": [
@@ -233,15 +275,6 @@
 "+91 77951 64795"
 ],
 "website": "https://vyaparapp.in"
-},
-"Tata AutoComp": {
-"emails": [
-"contact@tataautocomp.com"
-],
-"phones": [
-"+91 20 6608 5000"
-],
-"website": "https://www.tataautocomp.com"
 },
 "Splunk India": {
 "emails": [
@@ -590,16 +623,6 @@
 "+91 93252 51217"
 ],
 "website": "https://www.bynry.com"
-},
-"Phoenix": {
-"emails": [],
-"phones": [
-"+91 60226 23111",
-"+91 60226 26251",
-"+91 60249 55700",
-"+91 80036 78939"
-],
-"website": "https://www.phoenix.gov"
 },
 "Madhive": {
 "emails": [
