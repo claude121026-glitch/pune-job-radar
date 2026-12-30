@@ -1,12 +1,78 @@
 {
-"Kuku FM": {
+"Growisto": {
+"emails": [],
+"phones": [
+"+91 88282 72657"
+],
+"website": "https://www.growisto.com"
+},
+"Thestarterlabs": {
 "emails": [
-"support@kukufm.com"
+"hello@thestarterlabs.com"
 ],
 "phones": [
-"+91 79491 07812"
+"+91 73939 39800"
 ],
-"website": "https://kukufm.com"
+"website": "https://thestarterlabs.com"
+},
+"Axis Bank": {
+"emails": [],
+"phones": [
+"+91 70361 65000"
+],
+"website": "https://www.axis.bank.in"
+},
+"Alliance Recruitment Agency": {
+"emails": [],
+"phones": [
+"+91 89800 18741"
+],
+"website": "https://www.allianceinternational.co.in"
+},
+"Dhan (Raise)": {
+"emails": [],
+"phones": [
+"+91 86557 40961"
+],
+"website": "https://dhan.co"
+},
+"Group Bayport": {
+"emails": [
+"info@groupbayport.com"
+],
+"phones": [],
+"website": "https://groupbayport.com"
+},
+"Zewelstaff": {
+"emails": [
+"contact@zewelstaff.com"
+],
+"phones": [
+"+91 88501 21251"
+],
+"website": "https://zewelstaff.com"
+},
+"Trip Jack": {
+"emails": [],
+"phones": [
+"+91 22 6250 6250",
+"+91 95132 32372",
+"+91 98849 86039",
+"+91 86570 34897"
+],
+"website": "https://tripjack.com:443"
+},
+"Mobavenue": {
+"emails": [
+"contact@mobavenue.com",
+"info@mobavenue.com",
+"recruitment@mobavenue.com",
+"sales@mobavenue.com"
+],
+"phones": [
+"+91 86554 47386"
+],
+"website": "https://www.mobavenue.ai"
 },
 "Origin Marketing": {
 "emails": [],
@@ -15,18 +81,6 @@
 "+91 99201 27749"
 ],
 "website": "https://www.originmarketing.in"
-},
-"Bernhard Schulte Shipmanagement": {
-"emails": [
-"hr-csc-crewing@bs-shipmanagement.com"
-],
-"phones": [
-"+91 22 4001 7300",
-"+91 65630 95000",
-"+91 98352 45091",
-"+91 89767 59325"
-],
-"website": "https://bs-shipmanagement.com"
 },
 "Apx Laboratories": {
 "emails": [
@@ -39,6 +93,68 @@
 "+91 93728 18009"
 ],
 "website": "https://apxlaboratories.com"
+},
+"Augnito": {
+"emails": [
+"marketing@augnito.ai",
+"sales@augnito.ai"
+],
+"phones": [
+"+91 84477 45585",
+"1800 390 7163"
+],
+"website": "https://augnito.ai"
+},
+"Dreamcast": {
+"emails": [
+"contact@dreamcast.in",
+"hr@dreamcast.co",
+"marketing@dreamcast.in"
+],
+"phones": [
+"+91 95099 36100",
+"+91 73400 66160"
+],
+"website": "https://www.dreamcast.in"
+},
+"Headsup Corporation": {
+"emails": [
+"info@headsupcorporation.com"
+],
+"phones": [],
+"website": "https://headsupcorporation.com"
+},
+"Jiostar": {
+"emails": [
+"hello@jiostar.com"
+],
+"phones": [
+"+91 22 6630 5555",
+"+91 22 6265 4451",
+"+91 22 6265 4040"
+],
+"website": "https://www.jiostar.com"
+},
+"Kuku FM": {
+"emails": [
+"support@kukufm.com"
+],
+"phones": [
+"+91 79491 07812"
+],
+"website": "https://kukufm.com"
+},
+"Bernhard Schulte Shipmanagement": {
+"emails": [
+"hr-csc-crewing@bs-shipmanagement.com"
+],
+"phones": [
+"+91 22 4001 7300",
+"+91 65630 95000",
+"+91 98352 45091",
+"+91 89767 59325"
+],
+"website": "https://bs-shipmanagement.com"
 },
 "2coms": {
 "emails": [],
@@ -60,13 +176,6 @@
 "+91 98334 20217"
 ],
 "website": "https://www.crest.in"
-},
-"Headsup Corporation": {
-"emails": [
-"info@headsupcorporation.com"
-],
-"phones": [],
-"website": "https://headsupcorporation.com"
 },
 "WapHire": {
 "emails": [
@@ -92,24 +201,6 @@
 ],
 "website": "https://haymarket.com"
 },
-"Thestarterlabs": {
-"emails": [
-"hello@thestarterlabs.com"
-],
-"phones": [
-"+91 73939 39800"
-],
-"website": "https://thestarterlabs.com"
-},
-"Zewelstaff": {
-"emails": [
-"contact@zewelstaff.com"
-],
-"phones": [
-"+91 88501 21251"
-],
-"website": "https://zewelstaff.com"
-},
 "Woolgold India": {
 "emails": [
 "info@woolgold.com"
@@ -119,13 +210,6 @@
 ],
 "website": "https://woolgold.com"
 },
-"Group Bayport": {
-"emails": [
-"info@groupbayport.com"
-],
-"phones": [],
-"website": "https://groupbayport.com"
-},
 "NaukriSunshine": {
 "emails": [
 "sales@naukrisunshine.com"
@@ -134,17 +218,6 @@
 "+91 70394 06094"
 ],
 "website": "https://www.naukrisunshine.com"
-},
-"Jiostar India Private Limited": {
-"emails": [
-"hello@jiostar.com"
-],
-"phones": [
-"+91 22 6630 5555",
-"+91 22 6265 4451",
-"+91 22 6265 4040"
-],
-"website": "https://www.jiostar.com"
 },
 "HSBC": {
 "emails": [],
@@ -231,20 +304,6 @@
 "+91 80698 57850"
 ],
 "website": "https://www.fruitbowldigital.com"
-},
-"Alliance Recruitment Agency": {
-"emails": [],
-"phones": [
-"+91 89800 18741"
-],
-"website": "https://www.allianceinternational.co.in"
-},
-"Axis Bank": {
-"emails": [],
-"phones": [
-"+91 70361 65000"
-],
-"website": "https://www.axis.bank.in"
 },
 "IIDE": {
 "emails": [],
@@ -405,39 +464,6 @@
 ],
 "website": "https://bombaypaparazzi.com"
 },
-"Tripjack": {
-"emails": [],
-"phones": [
-"+91 22 6250 6250",
-"+91 95132 32372",
-"+91 98849 86039",
-"+91 86570 34897"
-],
-"website": "https://tripjack.com:443"
-},
-"Augnito": {
-"emails": [
-"marketing@augnito.ai",
-"sales@augnito.ai"
-],
-"phones": [
-"+91 84477 45585",
-"1800 390 7163"
-],
-"website": "https://augnito.ai"
-},
-"Dreamcast": {
-"emails": [
-"contact@dreamcast.in",
-"hr@dreamcast.co",
-"marketing@dreamcast.in"
-],
-"phones": [
-"+91 95099 36100",
-"+91 73400 66160"
-],
-"website": "https://www.dreamcast.in"
-},
 "Simit Bhagat Studios": {
 "emails": [
 "hello@simitbhagatstudios.com"
@@ -477,18 +503,6 @@
 "+91 98216 29079"
 ],
 "website": "https://saffron4health.com"
-},
-"Mobavenue": {
-"emails": [
-"contact@mobavenue.com",
-"info@mobavenue.com",
-"recruitment@mobavenue.com",
-"sales@mobavenue.com"
-],
-"phones": [
-"+91 86554 47386"
-],
-"website": "https://www.mobavenue.ai"
 },
 "BC Web Wise Pvt Ltd": {
 "emails": [
@@ -542,14 +556,6 @@
 ],
 "website": "https://timenaturecure.com"
 },
-"Hansa Cequity": {
-"emails": [],
-"phones": [
-"+91 22 6607 7000",
-"+91 87777 53001"
-],
-"website": "https://hansacequity.com"
-},
 "Filmymantra": {
 "emails": [
 "info@filmymantra.com"
@@ -560,6 +566,14 @@
 "+91 98706 58578"
 ],
 "website": "https://filmymantra.com"
+},
+"Hansa Cequity": {
+"emails": [],
+"phones": [
+"+91 22 6607 7000",
+"+91 87777 53001"
+],
+"website": "https://hansacequity.com"
 },
 "Thocess Innovation Lab Limited": {
 "emails": [],
@@ -600,13 +614,6 @@
 "phones": [],
 "website": "https://www.jajabor.io"
 },
-"Growisto": {
-"emails": [],
-"phones": [
-"+91 88282 72657"
-],
-"website": "https://www.growisto.com"
-},
 "Zurich": {
 "emails": [
 "contact.us@farmers.com",
@@ -616,13 +623,6 @@
 ],
 "phones": [],
 "website": "https://www.zurich.com"
-},
-"Dhan (Raise)": {
-"emails": [],
-"phones": [
-"+91 86557 40961"
-],
-"website": "https://dhan.co"
 },
 "Axis My India": {
 "emails": [
@@ -652,6 +652,13 @@
 ],
 "website": "https://seedglobaleducation.com"
 },
+"Dr.Dento": {
+"emails": [],
+"phones": [
+"+91 70455 19999"
+],
+"website": "https://drdento.com"
+},
 "NVIDIA": {
 "emails": [
 "sales@alignedenergy.com",
@@ -661,13 +668,6 @@
 ],
 "phones": [],
 "website": "https://www.nvidia.com"
-},
-"Dr.Dento": {
-"emails": [],
-"phones": [
-"+91 70455 19999"
-],
-"website": "https://drdento.com"
 },
 "Hudson Manpower": {
 "emails": [
@@ -714,6 +714,13 @@
 ],
 "website": "https://alephindia.in"
 },
+"Unifynd Labs (U.LABS)": {
+"emails": [
+"hello@unifyndlabs.com"
+],
+"phones": [],
+"website": "https://www.ulabsglobal.com"
+},
 "TeamNest": {
 "emails": [
 "sales@teamnest.com"
@@ -729,13 +736,6 @@
 ],
 "phones": [],
 "website": "https://www.havas.com"
-},
-"Proximity Works": {
-"emails": [
-"hello@proximity.tech"
-],
-"phones": [],
-"website": "https://proximity.tech"
 },
 "Nabhya Ayurveda": {
 "emails": [
@@ -755,11 +755,18 @@
 ],
 "website": "https://www.triangulardots.com"
 },
-"Unifynd Labs (U.LABS)": {
+"Merakie Experiential Solutions": {
+"emails": [],
+"phones": [
+"+91 98198 26698"
+],
+"website": "https://merakie.in"
+},
+"Proximity Works": {
 "emails": [
-"hello@unifyndlabs.com"
+"hello@proximity.tech"
 ],
 "phones": [],
-"website": "https://www.ulabsglobal.com"
+"website": "https://proximity.tech"
 }
 }
