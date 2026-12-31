@@ -1,4 +1,14 @@
 {
+"Belhem India": {
+"emails": [
+"hr@belhem.com",
+"info@mysite.com"
+],
+"phones": [
+"+91 97416 33443"
+],
+"website": "https://www.belhem.com"
+},
 "iTeach Schools": {
 "emails": [
 "info@iteachschools.org"
@@ -14,6 +24,13 @@
 "+91 97663 34689"
 ],
 "website": "https://upgrowth.in"
+},
+"Alliance Recruitment Agency": {
+"emails": [],
+"phones": [
+"+91 89800 18741"
+],
+"website": "https://www.allianceinternational.co.in"
 },
 "Bynry": {
 "emails": [
@@ -39,13 +56,6 @@
 "+91 97155 87954"
 ],
 "website": "https://uniathena.com"
-},
-"Alliance Recruitment Agency": {
-"emails": [],
-"phones": [
-"+91 89800 18741"
-],
-"website": "https://www.allianceinternational.co.in"
 },
 "Saburi Ply": {
 "emails": [
@@ -137,13 +147,6 @@
 "phones": [],
 "website": "https://www.mittal.co.in"
 },
-"Viralmint": {
-"emails": [],
-"phones": [
-"+91 98903 26596"
-],
-"website": "https://viralmint.com"
-},
 "Paysquare": {
 "emails": [
 "hr@paysquare.com",
@@ -154,6 +157,13 @@
 "+91 84848 63013"
 ],
 "website": "https://paysquare.com"
+},
+"Viralmint": {
+"emails": [],
+"phones": [
+"+91 98903 26596"
+],
+"website": "https://viralmint.com"
 },
 "SujayFire": {
 "emails": [
@@ -195,15 +205,6 @@
 "phones": [],
 "website": "https://www.madhive.com"
 },
-"Gsource Technologies": {
-"emails": [
-"info@gsourcedata.com"
-],
-"phones": [
-"+91 20 6744 4000"
-],
-"website": "https://www.gsourcedata.com"
-},
 "HokuApps": {
 "emails": [
 "sales.sg@hokuapps.com",
@@ -215,6 +216,22 @@
 "+91 91797 94793"
 ],
 "website": "https://www.hokuapps.com"
+},
+"Gsource Technologies": {
+"emails": [
+"info@gsourcedata.com"
+],
+"phones": [
+"+91 20 6744 4000"
+],
+"website": "https://www.gsourcedata.com"
+},
+"Deutsche Bank": {
+"emails": [],
+"phones": [
+"+91 69910 10000"
+],
+"website": "https://www.deutsche-bank.de"
 },
 "Rama Phosphates": {
 "emails": [],
@@ -250,34 +267,6 @@
 "phones": [],
 "website": "https://creliohealth.com"
 },
-"Amura Marketing Technologies": {
-"emails": [
-"enquire@amuratech.com"
-],
-"phones": [
-"+91 85302 33394"
-],
-"website": "https://www.amuratech.com"
-},
-"Globuzzmedia": {
-"emails": [],
-"phones": [
-"+91 97664 19516",
-"+91 96235 62234"
-],
-"website": "https://globuzzmedia.com"
-},
-"Indovance": {
-"emails": [
-"career@indovance.com",
-"info@indovance.com",
-"support@indovance.com"
-],
-"phones": [
-"+91 91754 46719"
-],
-"website": "https://indovance.com"
-},
 "Start Above": {
 "emails": [
 "info@startabove.in"
@@ -288,32 +277,14 @@
 ],
 "website": "https://www.startabove.in"
 },
-"PadCare Labs": {
+"Amura Marketing Technologies": {
 "emails": [
-"info@padcarelabs.com",
-"talent@padcarelabs.com"
+"enquire@amuratech.com"
 ],
 "phones": [
-"+91 90228 22458"
+"+91 85302 33394"
 ],
-"website": "https://www.padcarelabs.com"
-},
-"Puravankara": {
-"emails": [
-"careers@puravankara.com",
-"sales@puravankara.com"
-],
-"phones": [
-"+91 80677 24000"
-],
-"website": "https://www.puravankara.com"
-},
-"Deutsche Bank": {
-"emails": [],
-"phones": [
-"+91 69910 10000"
-],
-"website": "https://www.deutsche-bank.de"
+"website": "https://www.amuratech.com"
 },
 "Vidushi Infotech": {
 "emails": [
@@ -332,6 +303,16 @@
 "+91 87724 97191"
 ],
 "website": "https://www.salesgenie.com:443"
+},
+"PadCare Labs": {
+"emails": [
+"info@padcarelabs.com",
+"talent@padcarelabs.com"
+],
+"phones": [
+"+91 90228 22458"
+],
+"website": "https://www.padcarelabs.com"
 },
 "Xoriant": {
 "emails": [
@@ -362,6 +343,35 @@
 "+91 80614 09000"
 ],
 "website": "https://www.tredence.com"
+},
+"Globuzzmedia": {
+"emails": [],
+"phones": [
+"+91 97664 19516",
+"+91 96235 62234"
+],
+"website": "https://globuzzmedia.com"
+},
+"Indovance": {
+"emails": [
+"career@indovance.com",
+"info@indovance.com",
+"support@indovance.com"
+],
+"phones": [
+"+91 91754 46719"
+],
+"website": "https://indovance.com"
+},
+"Puravankara": {
+"emails": [
+"careers@puravankara.com",
+"sales@puravankara.com"
+],
+"phones": [
+"+91 80677 24000"
+],
+"website": "https://www.puravankara.com"
 },
 "BNF Digital": {
 "emails": [
@@ -491,15 +501,6 @@
 ],
 "website": "https://www.saamarthya.org"
 },
-"Vyapar": {
-"emails": [],
-"phones": [
-"+91 63644 44752",
-"+91 70229 84487",
-"+91 77951 64795"
-],
-"website": "https://vyaparapp.in"
-},
 "Splunk India": {
 "emails": [
 "info@appdynamics.com"
@@ -509,17 +510,6 @@
 "+91 20 8824 1600"
 ],
 "website": "https://www.splunk.com"
-},
-"Solytics Partners": {
-"emails": [
-"info@entropiktech.com",
-"info@solytics-partners.com"
-],
-"phones": [
-"+91 80437 59863",
-"+91 96576 17646"
-],
-"website": "https://www.solytics-partners.com"
 },
 "CrowdStrike India Private Limited": {
 "emails": [
@@ -533,6 +523,26 @@
 "+91 64987 17815"
 ],
 "website": "https://www.crowdstrike.com"
+},
+"Vyapar": {
+"emails": [],
+"phones": [
+"+91 63644 44752",
+"+91 70229 84487",
+"+91 77951 64795"
+],
+"website": "https://vyaparapp.in"
+},
+"Solytics Partners": {
+"emails": [
+"info@entropiktech.com",
+"info@solytics-partners.com"
+],
+"phones": [
+"+91 80437 59863",
+"+91 96576 17646"
+],
+"website": "https://www.solytics-partners.com"
 },
 "Tata Teleservices": {
 "emails": [],
@@ -564,16 +574,6 @@
 ],
 "website": "https://www.wppmedia.com"
 },
-"Belhem India": {
-"emails": [
-"hr@belhem.com",
-"info@mysite.com"
-],
-"phones": [
-"+91 97416 33443"
-],
-"website": "https://www.belhem.com"
-},
 "IT Education Centre": {
 "emails": [],
 "phones": [
@@ -604,13 +604,6 @@
 "+91 85911 94032"
 ],
 "website": "https://echobooom.com"
-},
-"Simplify360": {
-"emails": [],
-"phones": [
-"+91 90368 54438"
-],
-"website": "https://www.simplify360.com"
 },
 "Xclusive Interiors": {
 "emails": [
@@ -694,14 +687,6 @@
 ],
 "website": "https://proconvis.com"
 },
-"Verve Advisory Private Limited": {
-"emails": [
-"info@verveadvisory.com",
-"sales@verveadvisory.com"
-],
-"phones": [],
-"website": "https://verveadvisory.com"
-},
 "SAZ Music": {
 "emails": [],
 "phones": [
@@ -777,13 +762,6 @@
 "phones": [],
 "website": "https://www.pattern.com"
 },
-"PaperTrue": {
-"emails": [
-"support@papertrue.com"
-],
-"phones": [],
-"website": "https://www.papertrue.com"
-},
 "Growloc Private Limited": {
 "emails": [
 "contact@growloc.com"
@@ -802,6 +780,13 @@
 "+91 76187 83680"
 ],
 "website": "https://www.unborefoods.com"
+},
+"PaperTrue": {
+"emails": [
+"support@papertrue.com"
+],
+"phones": [],
+"website": "https://www.papertrue.com"
 },
 "THE IMPACT ENGINE": {
 "emails": [
