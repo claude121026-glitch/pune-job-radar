@@ -1,12 +1,32 @@
 {
-"Axis My India": {
+"Hospitality Minds": {
 "emails": [
-"info@axismyindia.org"
+"hr@hospitalityminds.com"
 ],
 "phones": [
-"+91 22 4321 8866"
+"+91 74000 01113"
 ],
-"website": "https://axismyindia.org"
+"website": "https://hospitalityminds.com"
+},
+"Soham Talent Blueprint": {
+"emails": [
+"hr@stalentblueprint.com"
+],
+"phones": [
+"+91 90229 90208",
+"+91 87937 93989"
+],
+"website": "https://www.sohamtalentblueprint.in"
+},
+"Modicle Studios": {
+"emails": [
+"admin@modiclestudios.com"
+],
+"phones": [
+"+91 70218 66225",
+"+91 98675 91630"
+],
+"website": "https://modiclestudios.com"
 },
 "Jiostar": {
 "emails": [
@@ -18,6 +38,15 @@
 "+91 22 6265 4040"
 ],
 "website": "https://www.jiostar.com"
+},
+"Axis My India": {
+"emails": [
+"info@axismyindia.org"
+],
+"phones": [
+"+91 22 4321 8866"
+],
+"website": "https://axismyindia.org"
 },
 "Digitally Bugged LLP": {
 "emails": [
@@ -36,15 +65,6 @@
 "+91 73939 39800"
 ],
 "website": "https://thestarterlabs.com"
-},
-"Hospitality Minds": {
-"emails": [
-"hr@hospitalityminds.com"
-],
-"phones": [
-"+91 74000 01113"
-],
-"website": "https://hospitalityminds.com"
 },
 "Bioquest Global": {
 "emails": [
@@ -124,19 +144,19 @@
 ],
 "website": "https://www.allianceinternational.co.in"
 },
-"Dhan (Raise)": {
-"emails": [],
-"phones": [
-"+91 86557 40961"
-],
-"website": "https://dhan.co"
-},
 "Group Bayport": {
 "emails": [
 "info@groupbayport.com"
 ],
 "phones": [],
 "website": "https://groupbayport.com"
+},
+"Dhan (Raise)": {
+"emails": [],
+"phones": [
+"+91 86557 40961"
+],
+"website": "https://dhan.co"
 },
 "Zewelstaff": {
 "emails": [
@@ -157,6 +177,18 @@
 ],
 "website": "https://tripjack.com:443"
 },
+"Dreamcast": {
+"emails": [
+"contact@dreamcast.in",
+"hr@dreamcast.co",
+"marketing@dreamcast.in"
+],
+"phones": [
+"+91 95099 36100",
+"+91 73400 66160"
+],
+"website": "https://www.dreamcast.in"
+},
 "Mobavenue": {
 "emails": [
 "contact@mobavenue.com",
@@ -168,6 +200,13 @@
 "+91 86554 47386"
 ],
 "website": "https://www.mobavenue.ai"
+},
+"Headsup Corporation": {
+"emails": [
+"info@headsupcorporation.com"
+],
+"phones": [],
+"website": "https://headsupcorporation.com"
 },
 "Origin Marketing": {
 "emails": [],
@@ -199,25 +238,6 @@
 "1800 390 7163"
 ],
 "website": "https://augnito.ai"
-},
-"Dreamcast": {
-"emails": [
-"contact@dreamcast.in",
-"hr@dreamcast.co",
-"marketing@dreamcast.in"
-],
-"phones": [
-"+91 95099 36100",
-"+91 73400 66160"
-],
-"website": "https://www.dreamcast.in"
-},
-"Headsup Corporation": {
-"emails": [
-"info@headsupcorporation.com"
-],
-"phones": [],
-"website": "https://headsupcorporation.com"
 },
 "Kuku FM": {
 "emails": [
@@ -595,14 +615,6 @@
 ],
 "website": "https://timenaturecure.com"
 },
-"Hansa Cequity": {
-"emails": [],
-"phones": [
-"+91 22 6607 7000",
-"+91 87777 53001"
-],
-"website": "https://hansacequity.com"
-},
 "Filmymantra": {
 "emails": [
 "info@filmymantra.com"
@@ -613,6 +625,14 @@
 "+91 98706 58578"
 ],
 "website": "https://filmymantra.com"
+},
+"Hansa Cequity": {
+"emails": [],
+"phones": [
+"+91 22 6607 7000",
+"+91 87777 53001"
+],
+"website": "https://hansacequity.com"
 },
 "Thocess Innovation Lab Limited": {
 "emails": [],
@@ -677,8 +697,7 @@
 "info@seedglobaleducation.com"
 ],
 "phones": [
-"+91 85916 24998",
-"+91 83048 46151"
+"+91 85916 24998"
 ],
 "website": "https://seedglobaleducation.com"
 },
@@ -744,19 +763,26 @@
 ],
 "website": "https://www.teamnest.com"
 },
-"Simit Bhagat Studios": {
-"emails": [
-"hello@simitbhagatstudios.com"
-],
-"phones": [],
-"website": "https://simitbhagatstudios.com"
-},
 "Havas": {
 "emails": [
 "connect@havas.com"
 ],
 "phones": [],
 "website": "https://www.havas.com"
+},
+"Proximity Works": {
+"emails": [
+"hello@proximity.tech"
+],
+"phones": [],
+"website": "https://proximity.tech"
+},
+"Simit Bhagat Studios": {
+"emails": [
+"hello@simitbhagatstudios.com"
+],
+"phones": [],
+"website": "https://simitbhagatstudios.com"
 },
 "Nabhya Ayurveda": {
 "emails": [
@@ -766,13 +792,6 @@
 "+91 90826 28964"
 ],
 "website": "https://nabhyaayurveda.com"
-},
-"Proximity Works": {
-"emails": [
-"hello@proximity.tech"
-],
-"phones": [],
-"website": "https://proximity.tech"
 },
 "Unifynd Labs (U.LABS)": {
 "emails": [
