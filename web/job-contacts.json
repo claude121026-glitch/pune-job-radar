@@ -1,4 +1,30 @@
 {
+"Zensar Technologies": {
+"emails": [
+"careers@zensar.com",
+"info@zensar.com"
+],
+"phones": [],
+"website": "https://www.zensar.com"
+},
+"Saburi Ply": {
+"emails": [
+"info@saburiply.com"
+],
+"phones": [
+"+91 90620 66655"
+],
+"website": "https://www.saburiply.com"
+},
+"Tredence": {
+"emails": [
+"info@tredence.com"
+],
+"phones": [
+"+91 80614 09000"
+],
+"website": "https://www.tredence.com"
+},
 "Recognized": {
 "emails": [],
 "phones": [
@@ -45,6 +71,37 @@
 ],
 "website": "https://www.iteachschools.org"
 },
+"HireCorrecto": {
+"emails": [
+"admin@hirecorrecto.com",
+"info@hirecorrecto.com"
+],
+"phones": [
+"+91 84699 02169",
+"+91 93164 93165"
+],
+"website": "https://hirecorrecto.com"
+},
+"SBI Card": {
+"emails": [],
+"phones": [
+"+91 80393 56050",
+"1800 180 1290"
+],
+"website": "https://www.sbicard.com"
+},
+"URC Logistics Private Limited": {
+"emails": [
+"info@urcgroup.co.in"
+],
+"phones": [
+"+91 22 2789 0391",
+"+91 22 2789 0392",
+"+91 22 2789 0393",
+"+91 22 2783 0391"
+],
+"website": "https://urclogistics.com"
+},
 "upGrowth": {
 "emails": [],
 "phones": [
@@ -83,54 +140,6 @@
 "+91 89800 18741"
 ],
 "website": "https://www.allianceinternational.co.in"
-},
-"Saburi Ply": {
-"emails": [
-"info@saburiply.com"
-],
-"phones": [
-"+91 90620 66655"
-],
-"website": "https://www.saburiply.com"
-},
-"HireCorrecto": {
-"emails": [
-"admin@hirecorrecto.com",
-"info@hirecorrecto.com"
-],
-"phones": [
-"+91 84699 02169",
-"+91 93164 93165"
-],
-"website": "https://hirecorrecto.com"
-},
-"SBI Card": {
-"emails": [],
-"phones": [
-"+91 80393 56050",
-"1800 180 1290"
-],
-"website": "https://www.sbicard.com"
-},
-"Zensar Technologies": {
-"emails": [
-"careers@zensar.com",
-"info@zensar.com"
-],
-"phones": [],
-"website": "https://www.zensar.com"
-},
-"URC Logistics Private Limited": {
-"emails": [
-"info@urcgroup.co.in"
-],
-"phones": [
-"+91 22 2789 0391",
-"+91 22 2789 0392",
-"+91 22 2789 0393",
-"+91 22 2783 0391"
-],
-"website": "https://urclogistics.com"
 },
 "Zscaler": {
 "emails": [],
@@ -175,19 +184,19 @@
 ],
 "website": "https://paysquare.com"
 },
-"SujayFire": {
-"emails": [
-"info@sujayfire.com"
-],
-"phones": [],
-"website": "https://www.sujayfire.com"
-},
 "Viralmint": {
 "emails": [],
 "phones": [
 "+91 98903 26596"
 ],
 "website": "https://viralmint.com"
+},
+"SujayFire": {
+"emails": [
+"info@sujayfire.com"
+],
+"phones": [],
+"website": "https://www.sujayfire.com"
 },
 "Tata AutoComp": {
 "emails": [
@@ -215,6 +224,22 @@
 ],
 "website": "https://in.devsecit.com"
 },
+"Gsource Technologies": {
+"emails": [
+"info@gsourcedata.com"
+],
+"phones": [
+"+91 20 6744 4000"
+],
+"website": "https://www.gsourcedata.com"
+},
+"Madhive": {
+"emails": [
+"contact@madhive.com"
+],
+"phones": [],
+"website": "https://www.madhive.com"
+},
 "HokuApps": {
 "emails": [
 "sales.sg@hokuapps.com",
@@ -227,21 +252,12 @@
 ],
 "website": "https://www.hokuapps.com"
 },
-"Madhive": {
-"emails": [
-"contact@madhive.com"
-],
-"phones": [],
-"website": "https://www.madhive.com"
-},
-"Gsource Technologies": {
-"emails": [
-"info@gsourcedata.com"
-],
+"Deutsche Bank": {
+"emails": [],
 "phones": [
-"+91 20 6744 4000"
+"+91 69910 10000"
 ],
-"website": "https://www.gsourcedata.com"
+"website": "https://www.deutsche-bank.de"
 },
 "Rama Phosphates": {
 "emails": [],
@@ -252,13 +268,6 @@
 "+91 81081 16767"
 ],
 "website": "https://ramaphosphates.com"
-},
-"Deutsche Bank": {
-"emails": [],
-"phones": [
-"+91 69910 10000"
-],
-"website": "https://www.deutsche-bank.de"
 },
 "Sid's Farm": {
 "emails": [],
@@ -294,6 +303,43 @@
 ],
 "website": "https://www.padcarelabs.com"
 },
+"Puravankara": {
+"emails": [
+"careers@puravankara.com",
+"sales@puravankara.com"
+],
+"phones": [
+"+91 80677 24000"
+],
+"website": "https://www.puravankara.com"
+},
+"Start Above": {
+"emails": [
+"info@startabove.in"
+],
+"phones": [
+"+91 88882 73239",
+"+91 90283 17379"
+],
+"website": "https://www.startabove.in"
+},
+"Amura Marketing Technologies": {
+"emails": [
+"enquire@amuratech.com"
+],
+"phones": [
+"+91 85302 33394"
+],
+"website": "https://www.amuratech.com"
+},
+"Data Axle": {
+"emails": [],
+"phones": [
+"+91 87770 83844",
+"+91 87724 97191"
+],
+"website": "https://www.salesgenie.com:443"
+},
 "Xoriant": {
 "emails": [
 "careers@xoriant.com"
@@ -315,24 +361,6 @@
 ],
 "website": "https://www.tresvista.com"
 },
-"Tredence": {
-"emails": [
-"info@tredence.com"
-],
-"phones": [
-"+91 80614 09000"
-],
-"website": "https://www.tredence.com"
-},
-"Amura Marketing Technologies": {
-"emails": [
-"enquire@amuratech.com"
-],
-"phones": [
-"+91 85302 33394"
-],
-"website": "https://www.amuratech.com"
-},
 "Globuzzmedia": {
 "emails": [],
 "phones": [
@@ -351,34 +379,6 @@
 "+91 91754 46719"
 ],
 "website": "https://indovance.com"
-},
-"Start Above": {
-"emails": [
-"info@startabove.in"
-],
-"phones": [
-"+91 88882 73239",
-"+91 90283 17379"
-],
-"website": "https://www.startabove.in"
-},
-"Data Axle": {
-"emails": [],
-"phones": [
-"+91 87770 83844",
-"+91 87724 97191"
-],
-"website": "https://www.salesgenie.com:443"
-},
-"Puravankara": {
-"emails": [
-"careers@puravankara.com",
-"sales@puravankara.com"
-],
-"phones": [
-"+91 80677 24000"
-],
-"website": "https://www.puravankara.com"
 },
 "BNF Digital": {
 "emails": [
@@ -508,19 +508,6 @@
 ],
 "website": "https://www.saamarthya.org"
 },
-"CrowdStrike India Private Limited": {
-"emails": [
-"info@crowdstrike.com",
-"recruiting@crowdstrike.com"
-],
-"phones": [
-"+91 88851 28906",
-"+91 80092 50324",
-"+91 80086 53222",
-"+91 64987 17815"
-],
-"website": "https://www.crowdstrike.com"
-},
 "Vyapar": {
 "emails": [],
 "phones": [
@@ -540,6 +527,19 @@
 ],
 "website": "https://www.splunk.com"
 },
+"CrowdStrike India Private Limited": {
+"emails": [
+"info@crowdstrike.com",
+"recruiting@crowdstrike.com"
+],
+"phones": [
+"+91 88851 28906",
+"+91 80092 50324",
+"+91 80086 53222",
+"+91 64987 17815"
+],
+"website": "https://www.crowdstrike.com"
+},
 "Solytics Partners": {
 "emails": [
 "info@entropiktech.com",
@@ -551,44 +551,6 @@
 ],
 "website": "https://www.solytics-partners.com"
 },
-"Tata Teleservices": {
-"emails": [],
-"phones": [
-"1800 266 1800",
-"1800 410 1800",
-"1800 266 1515"
-],
-"website": "https://www.tatatelebusiness.com"
-},
-"Citigroup": {
-"emails": [],
-"phones": [
-"+91 75769 27164"
-],
-"website": "https://www.citigroup.com"
-},
-"WPP Media": {
-"emails": [
-"contact.thailand@groupm.com",
-"hello.groupmsweden@groupm.com",
-"marketing@wppmedia.com"
-],
-"phones": [
-"+91 96265 85800",
-"+91 20 1149 9987",
-"+91 97440 32477",
-"+91 96522 26078"
-],
-"website": "https://www.wppmedia.com"
-},
-"IT Education Centre": {
-"emails": [],
-"phones": [
-"+91 20 4855 3007",
-"+91 82379 02073"
-],
-"website": "https://www.iteducationcentre.com"
-},
 "Bestla Industries Private Limited": {
 "emails": [
 "careers@bestlagroup.com",
@@ -598,19 +560,6 @@
 "+91 20 2295 1919"
 ],
 "website": "https://bestlagroup.com"
-},
-"Echo Booom": {
-"emails": [
-"contact@echobooom.com",
-"info@echobooom.com"
-],
-"phones": [
-"1800 267 4999",
-"+91 60033 68630",
-"+91 93245 81564",
-"+91 85911 94032"
-],
-"website": "https://echobooom.com"
 },
 "Xclusive Interiors": {
 "emails": [
@@ -762,31 +711,12 @@
 ],
 "website": "https://sellability.in"
 },
-"Cybage Software Pvt. Ltd": {
-"emails": [
-"business@cybage.com"
-],
-"phones": [
-"+91 85301 09729",
-"+91 20 6604 1700"
-],
-"website": "https://www.cybage.com"
-},
 "pattern": {
 "emails": [
 "hello@pattern.com"
 ],
 "phones": [],
 "website": "https://www.pattern.com"
-},
-"Growloc Private Limited": {
-"emails": [
-"contact@growloc.com"
-],
-"phones": [
-"+91 90110 14488"
-],
-"website": "https://www.growloc.com"
 },
 "Unbore Foods Pvt. Ltd.": {
 "emails": [
@@ -797,6 +727,15 @@
 "+91 76187 83680"
 ],
 "website": "https://www.unborefoods.com"
+},
+"Growloc Private Limited": {
+"emails": [
+"contact@growloc.com"
+],
+"phones": [
+"+91 90110 14488"
+],
+"website": "https://www.growloc.com"
 },
 "PaperTrue": {
 "emails": [
