@@ -1,4 +1,52 @@
 {
+"iTeach Schools": {
+"emails": [
+"info@iteachschools.org"
+],
+"phones": [
+"+91 90679 82924"
+],
+"website": "https://www.iteachschools.org"
+},
+"upGrowth": {
+"emails": [],
+"phones": [
+"+91 97663 34689"
+],
+"website": "https://upgrowth.in"
+},
+"Bynry": {
+"emails": [
+"contact@bynry.io",
+"jobs@bynry.io"
+],
+"phones": [
+"+91 93252 51217"
+],
+"website": "https://www.bynry.com"
+},
+"SocialChamps": {
+"emails": [],
+"phones": [
+"+91 74100 01361",
+"+91 74100 01362"
+],
+"website": "https://socialchamps.com"
+},
+"UniAthena": {
+"emails": [],
+"phones": [
+"+91 97155 87954"
+],
+"website": "https://uniathena.com"
+},
+"Alliance Recruitment Agency": {
+"emails": [],
+"phones": [
+"+91 89800 18741"
+],
+"website": "https://www.allianceinternational.co.in"
+},
 "Saburi Ply": {
 "emails": [
 "info@saburiply.com"
@@ -47,13 +95,6 @@
 ],
 "website": "https://urclogistics.com"
 },
-"upGrowth": {
-"emails": [],
-"phones": [
-"+91 97663 34689"
-],
-"website": "https://upgrowth.in"
-},
 "Phoenix": {
 "emails": [],
 "phones": [
@@ -63,38 +104,6 @@
 "+91 80036 78939"
 ],
 "website": "https://www.phoenix.gov"
-},
-"Bynry": {
-"emails": [
-"contact@bynry.io",
-"jobs@bynry.io"
-],
-"phones": [
-"+91 93252 51217"
-],
-"website": "https://www.bynry.com"
-},
-"SocialChamps": {
-"emails": [],
-"phones": [
-"+91 74100 01361",
-"+91 74100 01362"
-],
-"website": "https://socialchamps.com"
-},
-"UniAthena": {
-"emails": [],
-"phones": [
-"+91 97155 87954"
-],
-"website": "https://uniathena.com"
-},
-"Alliance Recruitment Agency": {
-"emails": [],
-"phones": [
-"+91 89800 18741"
-],
-"website": "https://www.allianceinternational.co.in"
 },
 "Zscaler": {
 "emails": [],
@@ -128,6 +137,13 @@
 "phones": [],
 "website": "https://www.mittal.co.in"
 },
+"Viralmint": {
+"emails": [],
+"phones": [
+"+91 98903 26596"
+],
+"website": "https://viralmint.com"
+},
 "Paysquare": {
 "emails": [
 "hr@paysquare.com",
@@ -138,13 +154,6 @@
 "+91 84848 63013"
 ],
 "website": "https://paysquare.com"
-},
-"Viralmint": {
-"emails": [],
-"phones": [
-"+91 98903 26596"
-],
-"website": "https://viralmint.com"
 },
 "SujayFire": {
 "emails": [
@@ -206,13 +215,6 @@
 "+91 91797 94793"
 ],
 "website": "https://www.hokuapps.com"
-},
-"Deutsche Bank": {
-"emails": [],
-"phones": [
-"+91 69910 10000"
-],
-"website": "https://www.deutsche-bank.de"
 },
 "Rama Phosphates": {
 "emails": [],
@@ -296,6 +298,23 @@
 ],
 "website": "https://www.padcarelabs.com"
 },
+"Puravankara": {
+"emails": [
+"careers@puravankara.com",
+"sales@puravankara.com"
+],
+"phones": [
+"+91 80677 24000"
+],
+"website": "https://www.puravankara.com"
+},
+"Deutsche Bank": {
+"emails": [],
+"phones": [
+"+91 69910 10000"
+],
+"website": "https://www.deutsche-bank.de"
+},
 "Vidushi Infotech": {
 "emails": [
 "info@vidushiinfotech.com"
@@ -343,16 +362,6 @@
 "+91 80614 09000"
 ],
 "website": "https://www.tredence.com"
-},
-"Puravankara": {
-"emails": [
-"careers@puravankara.com",
-"sales@puravankara.com"
-],
-"phones": [
-"+91 80677 24000"
-],
-"website": "https://www.puravankara.com"
 },
 "BNF Digital": {
 "emails": [
@@ -482,17 +491,6 @@
 ],
 "website": "https://www.saamarthya.org"
 },
-"Solytics Partners": {
-"emails": [
-"info@entropiktech.com",
-"info@solytics-partners.com"
-],
-"phones": [
-"+91 80437 59863",
-"+91 96576 17646"
-],
-"website": "https://www.solytics-partners.com"
-},
 "Vyapar": {
 "emails": [],
 "phones": [
@@ -511,6 +509,17 @@
 "+91 20 8824 1600"
 ],
 "website": "https://www.splunk.com"
+},
+"Solytics Partners": {
+"emails": [
+"info@entropiktech.com",
+"info@solytics-partners.com"
+],
+"phones": [
+"+91 80437 59863",
+"+91 96576 17646"
+],
+"website": "https://www.solytics-partners.com"
 },
 "CrowdStrike India Private Limited": {
 "emails": [

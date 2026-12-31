@@ -1,4 +1,39 @@
 {
+"Hospitality Minds": {
+"emails": [
+"hr@hospitalityminds.com"
+],
+"phones": [
+"+91 74000 01113"
+],
+"website": "https://hospitalityminds.com"
+},
+"Digitally Bugged LLP": {
+"emails": [
+"info@digitallybugged.com"
+],
+"phones": [
+"+91 99200 35756"
+],
+"website": "https://digitallybugged.com"
+},
+"Bioquest Global": {
+"emails": [
+"careers@bioquestglobal.com",
+"info@bioquestglobal.com"
+],
+"phones": [],
+"website": "https://bioquestglobal.com"
+},
+"Thestarterlabs": {
+"emails": [
+"hello@thestarterlabs.com"
+],
+"phones": [
+"+91 73939 39800"
+],
+"website": "https://thestarterlabs.com"
+},
 "SaffronStays": {
 "emails": [],
 "phones": [
@@ -38,32 +73,6 @@
 ],
 "website": "https://lupin.com"
 },
-"Digitally Bugged LLP": {
-"emails": [
-"info@digitallybugged.com"
-],
-"phones": [
-"+91 99200 35756"
-],
-"website": "https://digitallybugged.com"
-},
-"Hospitality Minds": {
-"emails": [
-"hr@hospitalityminds.com"
-],
-"phones": [
-"+91 74000 01113"
-],
-"website": "https://hospitalityminds.com"
-},
-"Bioquest Global": {
-"emails": [
-"careers@bioquestglobal.com",
-"info@bioquestglobal.com"
-],
-"phones": [],
-"website": "https://bioquestglobal.com"
-},
 "Belhem India": {
 "emails": [
 "hr@belhem.com",
@@ -73,15 +82,6 @@
 "+91 97416 33443"
 ],
 "website": "https://www.belhem.com"
-},
-"Thestarterlabs": {
-"emails": [
-"hello@thestarterlabs.com"
-],
-"phones": [
-"+91 73939 39800"
-],
-"website": "https://thestarterlabs.com"
 },
 "Growisto": {
 "emails": [],
@@ -219,6 +219,18 @@
 ],
 "website": "https://kukufm.com"
 },
+"Bernhard Schulte Shipmanagement": {
+"emails": [
+"hr-csc-crewing@bs-shipmanagement.com"
+],
+"phones": [
+"+91 22 4001 7300",
+"+91 65630 95000",
+"+91 98352 45091",
+"+91 89767 59325"
+],
+"website": "https://bs-shipmanagement.com"
+},
 "2coms": {
 "emails": [],
 "phones": [
@@ -256,18 +268,6 @@
 "+91 74000 97974"
 ],
 "website": "https://discoverpilgrim.com"
-},
-"Bernhard Schulte Shipmanagement": {
-"emails": [
-"hr-csc-crewing@bs-shipmanagement.com"
-],
-"phones": [
-"+91 22 4001 7300",
-"+91 65630 95000",
-"+91 98352 45091",
-"+91 89767 59325"
-],
-"website": "https://bs-shipmanagement.com"
 },
 "Haymarket Media India Private Limited": {
 "emails": [],
@@ -593,7 +593,7 @@
 "phones": [
 "+91 85911 51301"
 ],
-"website": "https://www.streamhr.com"
+"website": "https://streamhr.com"
 },
 "Time Nature Cure": {
 "emails": [],
@@ -670,15 +670,6 @@
 "phones": [],
 "website": "https://www.zurich.com"
 },
-"Axis My India": {
-"emails": [
-"info@axismyindia.org"
-],
-"phones": [
-"+91 22 4321 8866"
-],
-"website": "https://axismyindia.org"
-},
 "CyberFrat": {
 "emails": [
 "info@cyberfrat.com"
@@ -751,6 +742,15 @@
 ],
 "website": "https://www.saffiretech.com"
 },
+"Axis My India Limited": {
+"emails": [
+"info@axismyindia.org"
+],
+"phones": [
+"+91 22 4321 8866"
+],
+"website": "https://axismyindia.org"
+},
 "aleph": {
 "emails": [],
 "phones": [
@@ -759,13 +759,6 @@
 "+91 80480 36869"
 ],
 "website": "https://alephindia.in"
-},
-"Unifynd Labs (U.LABS)": {
-"emails": [
-"hello@unifyndlabs.com"
-],
-"phones": [],
-"website": "https://www.ulabsglobal.com"
 },
 "TeamNest": {
 "emails": [
@@ -783,6 +776,13 @@
 "phones": [],
 "website": "https://www.havas.com"
 },
+"Proximity Works": {
+"emails": [
+"hello@proximity.tech"
+],
+"phones": [],
+"website": "https://proximity.tech"
+},
 "Nabhya Ayurveda": {
 "emails": [
 "support@nabhyaayurveda.com"
@@ -791,6 +791,13 @@
 "+91 90826 28964"
 ],
 "website": "https://nabhyaayurveda.com"
+},
+"Unifynd Labs (U.LABS)": {
+"emails": [
+"hello@unifyndlabs.com"
+],
+"phones": [],
+"website": "https://www.ulabsglobal.com"
 },
 "Triangular Dots": {
 "emails": [
@@ -807,12 +814,5 @@
 "+91 98198 26698"
 ],
 "website": "https://merakie.in"
-},
-"Proximity Works": {
-"emails": [
-"hello@proximity.tech"
-],
-"phones": [],
-"website": "https://proximity.tech"
 }
 }
