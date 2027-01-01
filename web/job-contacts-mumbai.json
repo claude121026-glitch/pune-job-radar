@@ -1,4 +1,28 @@
 {
+"PLabs Ventures Pvt Ltd": {
+"emails": [
+"hr@plabsventures.com",
+"info@plabsventures.com"
+],
+"phones": [
+"+91 90046 88324"
+],
+"website": "https://plabsventures.com"
+},
+"Bhumikka Growth Academy": {
+"emails": [],
+"phones": [
+"+91 96194 15573"
+],
+"website": "https://bhumikkagrowthacademy.in"
+},
+"HSBC": {
+"emails": [],
+"phones": [
+"+91 20 7991 8888"
+],
+"website": "https://www.hsbc.com"
+},
 "Apple": {
 "emails": [],
 "phones": [
@@ -29,13 +53,6 @@
 "1800 266 4545"
 ],
 "website": "https://www.kotak.bank.in"
-},
-"HSBC": {
-"emails": [],
-"phones": [
-"+91 20 7991 8888"
-],
-"website": "https://www.hsbc.com"
 },
 "Headsup Corporation": {
 "emails": [
@@ -104,23 +121,6 @@
 ],
 "website": "https://cubictree.com"
 },
-"PLabs Ventures Pvt Ltd": {
-"emails": [
-"hr@plabsventures.com",
-"info@plabsventures.com"
-],
-"phones": [
-"+91 90046 88324"
-],
-"website": "https://plabsventures.com"
-},
-"Bhumikka Growth Academy": {
-"emails": [],
-"phones": [
-"+91 96194 15573"
-],
-"website": "https://bhumikkagrowthacademy.in"
-},
 "Hospitality Minds": {
 "emails": [
 "hr@hospitalityminds.com"
@@ -170,22 +170,6 @@
 ],
 "website": "https://axismyindia.org"
 },
-"SaffronStays": {
-"emails": [],
-"phones": [
-"+91 80691 60000"
-],
-"website": "https://www.saffronstays.com"
-},
-"Acme Services Private Limited": {
-"emails": [
-"careers@acme-services.in"
-],
-"phones": [
-"+91 22 3513 7518"
-],
-"website": "https://www.acme-services.in"
-},
 "Digitally Bugged LLP": {
 "emails": [
 "info@digitallybugged.com"
@@ -203,6 +187,22 @@
 "+91 73939 39800"
 ],
 "website": "https://thestarterlabs.com"
+},
+"SaffronStays": {
+"emails": [],
+"phones": [
+"+91 80691 60000"
+],
+"website": "https://www.saffronstays.com"
+},
+"Acme Services Private Limited": {
+"emails": [
+"careers@acme-services.in"
+],
+"phones": [
+"+91 22 3513 7518"
+],
+"website": "https://www.acme-services.in"
 },
 "Bioquest Global": {
 "emails": [
@@ -385,15 +385,6 @@
 ],
 "website": "https://discoverpilgrim.com"
 },
-"Woolgold India": {
-"emails": [
-"info@woolgold.com"
-],
-"phones": [
-"+91 98150 30847"
-],
-"website": "https://woolgold.com"
-},
 "NaukriSunshine": {
 "emails": [
 "sales@naukrisunshine.com"
@@ -521,6 +512,15 @@
 ],
 "website": "https://echobooom.com"
 },
+"Bombay Paparazzi": {
+"emails": [
+"contact@bombaypaparazzi.com"
+],
+"phones": [
+"+91 70210 04309"
+],
+"website": "https://bombaypaparazzi.com"
+},
 "SpiceTree Design Agency": {
 "emails": [
 "hr@sda-zone.com",
@@ -532,15 +532,6 @@
 ],
 "website": "https://spicetreedigital.com"
 },
-"Bombay Paparazzi": {
-"emails": [
-"contact@bombaypaparazzi.com"
-],
-"phones": [
-"+91 70210 04309"
-],
-"website": "https://bombaypaparazzi.com"
-},
 "7 SIGMA EXPERIENCES PVT LTD": {
 "emails": [
 "info@7sigmaexperiences.com"
@@ -549,20 +540,6 @@
 "+91 22 4002 6944"
 ],
 "website": "https://7sigmaexperiences.com"
-},
-"Brandmovers India": {
-"emails": [
-"info@brandmovers.com"
-],
-"phones": [],
-"website": "https://www.brandmovers.com"
-},
-"Hextech Media": {
-"emails": [],
-"phones": [
-"+91 81693 64715"
-],
-"website": "https://www.hextechmedia.com"
 },
 "Saffron4health": {
 "emails": [
@@ -590,6 +567,13 @@
 ],
 "phones": [],
 "website": "https://www.finnovate.in"
+},
+"Brandmovers India": {
+"emails": [
+"info@brandmovers.com"
+],
+"phones": [],
+"website": "https://www.brandmovers.com"
 },
 "Amber EdTech": {
 "emails": [
@@ -676,13 +660,6 @@
 "+91 93210 27363"
 ],
 "website": "https://www.enrichmentexpress.com"
-},
-"Jajabor Brand Consultancy": {
-"emails": [
-"hello@jajabor.io"
-],
-"phones": [],
-"website": "https://www.jajabor.io"
 },
 "Zurich": {
 "emails": [

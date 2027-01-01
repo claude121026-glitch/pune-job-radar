@@ -71,37 +71,6 @@
 ],
 "website": "https://www.iteachschools.org"
 },
-"HireCorrecto": {
-"emails": [
-"admin@hirecorrecto.com",
-"info@hirecorrecto.com"
-],
-"phones": [
-"+91 84699 02169",
-"+91 93164 93165"
-],
-"website": "https://hirecorrecto.com"
-},
-"SBI Card": {
-"emails": [],
-"phones": [
-"+91 80393 56050",
-"1800 180 1290"
-],
-"website": "https://www.sbicard.com"
-},
-"URC Logistics Private Limited": {
-"emails": [
-"info@urcgroup.co.in"
-],
-"phones": [
-"+91 22 2789 0391",
-"+91 22 2789 0392",
-"+91 22 2789 0393",
-"+91 22 2783 0391"
-],
-"website": "https://urclogistics.com"
-},
 "upGrowth": {
 "emails": [],
 "phones": [
@@ -140,6 +109,37 @@
 "+91 89800 18741"
 ],
 "website": "https://www.allianceinternational.co.in"
+},
+"HireCorrecto": {
+"emails": [
+"admin@hirecorrecto.com",
+"info@hirecorrecto.com"
+],
+"phones": [
+"+91 84699 02169",
+"+91 93164 93165"
+],
+"website": "https://hirecorrecto.com"
+},
+"SBI Card": {
+"emails": [],
+"phones": [
+"+91 80393 56050",
+"1800 180 1290"
+],
+"website": "https://www.sbicard.com"
+},
+"URC Logistics Private Limited": {
+"emails": [
+"info@urcgroup.co.in"
+],
+"phones": [
+"+91 22 2789 0391",
+"+91 22 2789 0392",
+"+91 22 2789 0393",
+"+91 22 2783 0391"
+],
+"website": "https://urclogistics.com"
 },
 "Zscaler": {
 "emails": [],
@@ -224,22 +224,6 @@
 ],
 "website": "https://in.devsecit.com"
 },
-"Gsource Technologies": {
-"emails": [
-"info@gsourcedata.com"
-],
-"phones": [
-"+91 20 6744 4000"
-],
-"website": "https://www.gsourcedata.com"
-},
-"Madhive": {
-"emails": [
-"contact@madhive.com"
-],
-"phones": [],
-"website": "https://www.madhive.com"
-},
 "HokuApps": {
 "emails": [
 "sales.sg@hokuapps.com",
@@ -252,12 +236,21 @@
 ],
 "website": "https://www.hokuapps.com"
 },
-"Deutsche Bank": {
-"emails": [],
-"phones": [
-"+91 69910 10000"
+"Madhive": {
+"emails": [
+"contact@madhive.com"
 ],
-"website": "https://www.deutsche-bank.de"
+"phones": [],
+"website": "https://www.madhive.com"
+},
+"Gsource Technologies": {
+"emails": [
+"info@gsourcedata.com"
+],
+"phones": [
+"+91 20 6744 4000"
+],
+"website": "https://www.gsourcedata.com"
 },
 "Rama Phosphates": {
 "emails": [],
@@ -293,26 +286,6 @@
 "phones": [],
 "website": "https://creliohealth.com"
 },
-"PadCare Labs": {
-"emails": [
-"info@padcarelabs.com",
-"talent@padcarelabs.com"
-],
-"phones": [
-"+91 90228 22458"
-],
-"website": "https://www.padcarelabs.com"
-},
-"Puravankara": {
-"emails": [
-"careers@puravankara.com",
-"sales@puravankara.com"
-],
-"phones": [
-"+91 80677 24000"
-],
-"website": "https://www.puravankara.com"
-},
 "Start Above": {
 "emails": [
 "info@startabove.in"
@@ -340,6 +313,16 @@
 ],
 "website": "https://www.salesgenie.com:443"
 },
+"PadCare Labs": {
+"emails": [
+"info@padcarelabs.com",
+"talent@padcarelabs.com"
+],
+"phones": [
+"+91 90228 22458"
+],
+"website": "https://www.padcarelabs.com"
+},
 "Xoriant": {
 "emails": [
 "careers@xoriant.com"
@@ -360,6 +343,23 @@
 "+91 22 6156 7300"
 ],
 "website": "https://www.tresvista.com"
+},
+"Deutsche Bank": {
+"emails": [],
+"phones": [
+"+91 69910 10000"
+],
+"website": "https://www.deutsche-bank.de"
+},
+"Puravankara": {
+"emails": [
+"careers@puravankara.com",
+"sales@puravankara.com"
+],
+"phones": [
+"+91 80677 24000"
+],
+"website": "https://www.puravankara.com"
 },
 "Globuzzmedia": {
 "emails": [],
@@ -489,33 +489,12 @@
 "phones": [],
 "website": "https://urbanevents.nl"
 },
-"Shri Educare Limited": {
-"emails": [
-"hr@shrieducare.com"
-],
-"phones": [
-"+91 95551 51317",
-"+91 92171 75526",
-"+91 97113 25264",
-"+91 99586 15221"
-],
-"website": "https://shrieducare.com"
-},
 "Saamarthya Foundation": {
 "emails": [],
 "phones": [
 "+91 90498 60477"
 ],
 "website": "https://www.saamarthya.org"
-},
-"Vyapar": {
-"emails": [],
-"phones": [
-"+91 63644 44752",
-"+91 70229 84487",
-"+91 77951 64795"
-],
-"website": "https://vyaparapp.in"
 },
 "Splunk India": {
 "emails": [
@@ -539,6 +518,15 @@
 "+91 64987 17815"
 ],
 "website": "https://www.crowdstrike.com"
+},
+"Vyapar": {
+"emails": [],
+"phones": [
+"+91 63644 44752",
+"+91 70229 84487",
+"+91 77951 64795"
+],
+"website": "https://vyaparapp.in"
 },
 "Solytics Partners": {
 "emails": [
