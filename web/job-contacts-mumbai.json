@@ -1,4 +1,118 @@
 {
+"Roquette": {
+"emails": [],
+"phones": [
+"+91 65622 92777",
+"+91 65669 40798",
+"+91 79229 01030",
+"+91 79229 01031"
+],
+"website": "https://www.roquette.com"
+},
+"Apple": {
+"emails": [],
+"phones": [
+"1800 692 7753"
+],
+"website": "https://www.apple.com"
+},
+"Nivoda": {
+"emails": [
+"support@nivoda.com"
+],
+"phones": [
+"+91 79410 57262"
+],
+"website": "https://nivoda.com"
+},
+"Pilgrim": {
+"emails": [],
+"phones": [
+"+91 74000 97974"
+],
+"website": "https://discoverpilgrim.com"
+},
+"PLabs Ventures Pvt Ltd": {
+"emails": [
+"hr@plabsventures.com",
+"info@plabsventures.com"
+],
+"phones": [
+"+91 90046 88324"
+],
+"website": "https://plabsventures.com"
+},
+"Crest Ventures Ltd": {
+"emails": [
+"contact@mitconcredentia.in"
+],
+"phones": [
+"+91 22 4334 7000",
+"+91 89769 69869",
+"+91 22 4918 6270",
+"+91 98334 20217"
+],
+"website": "https://www.crest.in"
+},
+"Viva Composite Panel": {
+"emails": [
+"info@vivaacp.com"
+],
+"phones": [
+"1800 313 3770"
+],
+"website": "https://vivaacp.com"
+},
+"Acme Services Private Limited": {
+"emails": [
+"careers@acme-services.in"
+],
+"phones": [
+"+91 22 3513 7518"
+],
+"website": "https://www.acme-services.in"
+},
+"Opella": {
+"emails": [
+"info@fabrique.nl"
+],
+"phones": [],
+"website": "https://www.opella.nl"
+},
+"Group Bayport": {
+"emails": [
+"info@groupbayport.com"
+],
+"phones": [],
+"website": "https://groupbayport.com"
+},
+"Kotak Mahindra Bank": {
+"emails": [],
+"phones": [
+"1800 209 0000",
+"+91 22 6204 2001",
+"1800 209 8800",
+"1800 266 4545"
+],
+"website": "https://www.kotak.bank.in"
+},
+"Flo Mattress": {
+"emails": [
+"support@flomattres.com",
+"support@flomattress.com"
+],
+"phones": [
+"+91 73878 87750"
+],
+"website": "https://www.flomattress.com"
+},
+"eClerx": {
+"emails": [
+"info@eclerx.com"
+],
+"phones": [],
+"website": "https://eclerx.com"
+},
 "SaffireTech": {
 "emails": [
 "marketing@saffiretech.com",
@@ -16,37 +130,6 @@
 ],
 "website": "https://www.allianceinternational.co.in"
 },
-"PLabs Ventures Pvt Ltd": {
-"emails": [
-"hr@plabsventures.com",
-"info@plabsventures.com"
-],
-"phones": [
-"+91 90046 88324"
-],
-"website": "https://plabsventures.com"
-},
-"Bhumikka Growth Academy": {
-"emails": [],
-"phones": [
-"+91 96194 15573"
-],
-"website": "https://bhumikkagrowthacademy.in"
-},
-"HSBC": {
-"emails": [],
-"phones": [
-"+91 20 7991 8888"
-],
-"website": "https://www.hsbc.com"
-},
-"Apple": {
-"emails": [],
-"phones": [
-"1800 692 7753"
-],
-"website": "https://www.apple.com"
-},
 "WPP Media": {
 "emails": [
 "contact.thailand@groupm.com",
@@ -61,15 +144,12 @@
 ],
 "website": "https://www.wppmedia.com"
 },
-"Kotak Mahindra Bank": {
+"HSBC": {
 "emails": [],
 "phones": [
-"1800 209 0000",
-"+91 22 6204 2001",
-"1800 209 8800",
-"1800 266 4545"
+"+91 20 7991 8888"
 ],
-"website": "https://www.kotak.bank.in"
+"website": "https://www.hsbc.com"
 },
 "Headsup Corporation": {
 "emails": [
@@ -77,18 +157,6 @@
 ],
 "phones": [],
 "website": "https://headsupcorporation.com"
-},
-"Crest Ventures Ltd": {
-"emails": [
-"contact@mitconcredentia.in"
-],
-"phones": [
-"+91 22 4334 7000",
-"+91 89769 69869",
-"+91 22 4918 6270",
-"+91 98334 20217"
-],
-"website": "https://www.crest.in"
 },
 "Legrand": {
 "emails": [
@@ -138,6 +206,13 @@
 ],
 "website": "https://cubictree.com"
 },
+"Bhumikka Growth Academy": {
+"emails": [],
+"phones": [
+"+91 96194 15573"
+],
+"website": "https://bhumikkagrowthacademy.in"
+},
 "Hospitality Minds": {
 "emails": [
 "hr@hospitalityminds.com"
@@ -146,6 +221,17 @@
 "+91 74000 01113"
 ],
 "website": "https://hospitalityminds.com"
+},
+"Jiostar": {
+"emails": [
+"hello@jiostar.com"
+],
+"phones": [
+"+91 22 6630 5555",
+"+91 22 6265 4451",
+"+91 22 6265 4040"
+],
+"website": "https://www.jiostar.com"
 },
 "Soham Talent Blueprint": {
 "emails": [
@@ -167,17 +253,6 @@
 ],
 "website": "https://modiclestudios.com"
 },
-"Jiostar": {
-"emails": [
-"hello@jiostar.com"
-],
-"phones": [
-"+91 22 6630 5555",
-"+91 22 6265 4451",
-"+91 22 6265 4040"
-],
-"website": "https://www.jiostar.com"
-},
 "Axis My India": {
 "emails": [
 "info@axismyindia.org"
@@ -196,6 +271,24 @@
 ],
 "website": "https://digitallybugged.com"
 },
+"Belhem India": {
+"emails": [
+"hr@belhem.com",
+"info@mysite.com"
+],
+"phones": [
+"+91 97416 33443"
+],
+"website": "https://www.belhem.com"
+},
+"Bioquest Global": {
+"emails": [
+"careers@bioquestglobal.com",
+"info@bioquestglobal.com"
+],
+"phones": [],
+"website": "https://bioquestglobal.com"
+},
 "Thestarterlabs": {
 "emails": [
 "hello@thestarterlabs.com"
@@ -212,33 +305,6 @@
 ],
 "website": "https://www.saffronstays.com"
 },
-"Acme Services Private Limited": {
-"emails": [
-"careers@acme-services.in"
-],
-"phones": [
-"+91 22 3513 7518"
-],
-"website": "https://www.acme-services.in"
-},
-"Bioquest Global": {
-"emails": [
-"careers@bioquestglobal.com",
-"info@bioquestglobal.com"
-],
-"phones": [],
-"website": "https://bioquestglobal.com"
-},
-"Belhem India": {
-"emails": [
-"hr@belhem.com",
-"info@mysite.com"
-],
-"phones": [
-"+91 97416 33443"
-],
-"website": "https://www.belhem.com"
-},
 "Growisto": {
 "emails": [],
 "phones": [
@@ -252,13 +318,6 @@
 "+91 70361 65000"
 ],
 "website": "https://www.axis.bank.in"
-},
-"Group Bayport": {
-"emails": [
-"info@groupbayport.com"
-],
-"phones": [],
-"website": "https://groupbayport.com"
 },
 "Dhan (Raise)": {
 "emails": [],
@@ -285,18 +344,6 @@
 "+91 86570 34897"
 ],
 "website": "https://tripjack.com:443"
-},
-"Dreamcast": {
-"emails": [
-"contact@dreamcast.in",
-"hr@dreamcast.co",
-"marketing@dreamcast.in"
-],
-"phones": [
-"+91 95099 36100",
-"+91 73400 66160"
-],
-"website": "https://www.dreamcast.in"
 },
 "Mobavenue": {
 "emails": [
@@ -340,6 +387,18 @@
 "1800 390 7163"
 ],
 "website": "https://augnito.ai"
+},
+"Dreamcast": {
+"emails": [
+"contact@dreamcast.in",
+"hr@dreamcast.co",
+"marketing@dreamcast.in"
+],
+"phones": [
+"+91 95099 36100",
+"+91 73400 66160"
+],
+"website": "https://www.dreamcast.in"
 },
 "Kuku FM": {
 "emails": [
@@ -388,13 +447,6 @@
 ],
 "website": "https://www.waphire.com"
 },
-"Pilgrim": {
-"emails": [],
-"phones": [
-"+91 74000 97974"
-],
-"website": "https://discoverpilgrim.com"
-},
 "NaukriSunshine": {
 "emails": [
 "sales@naukrisunshine.com"
@@ -412,42 +464,6 @@
 "+91 22 4578 1660"
 ],
 "website": "https://smileyfilms.in"
-},
-"eClerx": {
-"emails": [
-"info@eclerx.com"
-],
-"phones": [],
-"website": "https://eclerx.com"
-},
-"Magicrete Building Solutions": {
-"emails": [],
-"phones": [
-"+91 80704 08010"
-],
-"website": "https://www.magicrete.in"
-},
-"BlackRock": {
-"emails": [],
-"phones": [
-"1800 441 7762",
-"1800 882 0052",
-"1800 474 2737"
-],
-"website": "https://www.blackrock.com"
-},
-"CrowdStrike": {
-"emails": [
-"info@crowdstrike.com",
-"recruiting@crowdstrike.com"
-],
-"phones": [
-"+91 88851 28906",
-"+91 80092 50324",
-"+91 80086 53222",
-"+91 64987 17815"
-],
-"website": "https://www.crowdstrike.com"
 },
 "Fruitbowl Digital": {
 "emails": [
@@ -469,13 +485,6 @@
 ],
 "website": "https://iide.co"
 },
-"PlacidWay": {
-"emails": [
-"info@placidway.com"
-],
-"phones": [],
-"website": "https://www.placidway.com"
-},
 "Beyond Bash": {
 "emails": [],
 "phones": [
@@ -492,13 +501,6 @@
 ],
 "website": "https://www.starroxindustries.com"
 },
-"Dhan": {
-"emails": [],
-"phones": [
-"+91 86557 40961"
-],
-"website": "https://dhan.co"
-},
 "Leapswitch Networks Pvt Ltd": {
 "emails": [
 "sales@leapswitch.com",
@@ -508,6 +510,13 @@
 "+91 95996 56657"
 ],
 "website": "https://www.leapswitch.com"
+},
+"Dhan": {
+"emails": [],
+"phones": [
+"+91 86557 40961"
+],
+"website": "https://dhan.co"
 },
 "Echo Booom": {
 "emails": [
@@ -592,13 +601,6 @@
 "phones": [],
 "website": "https://www.brandmovers.com"
 },
-"Amber EdTech": {
-"emails": [
-"jobs@amberedtech.com"
-],
-"phones": [],
-"website": "https://www.amberedtech.com"
-},
 "REARRANGE HOME": {
 "emails": [
 "hello@rearrangehome.com"
@@ -620,6 +622,14 @@
 ],
 "website": "https://timenaturecure.com"
 },
+"Hansa Cequity": {
+"emails": [],
+"phones": [
+"+91 22 6607 7000",
+"+91 87777 53001"
+],
+"website": "https://hansacequity.com"
+},
 "Filmymantra": {
 "emails": [
 "info@filmymantra.com"
@@ -630,14 +640,6 @@
 "+91 98706 58578"
 ],
 "website": "https://filmymantra.com"
-},
-"Hansa Cequity": {
-"emails": [],
-"phones": [
-"+91 22 6607 7000",
-"+91 87777 53001"
-],
-"website": "https://hansacequity.com"
 },
 "Thocess Innovation Lab Limited": {
 "emails": [],
@@ -742,13 +744,6 @@
 ],
 "website": "https://alephindia.in"
 },
-"Unifynd Labs (U.LABS)": {
-"emails": [
-"hello@unifyndlabs.com"
-],
-"phones": [],
-"website": "https://www.ulabsglobal.com"
-},
 "TeamNest": {
 "emails": [
 "sales@teamnest.com"
@@ -757,13 +752,6 @@
 "+91 91378 66322"
 ],
 "website": "https://www.teamnest.com"
-},
-"Merakie Experiential Solutions": {
-"emails": [],
-"phones": [
-"+91 98198 26698"
-],
-"website": "https://merakie.in"
 },
 "Havas": {
 "emails": [
@@ -780,6 +768,20 @@
 "+91 90826 28964"
 ],
 "website": "https://nabhyaayurveda.com"
+},
+"Unifynd Labs (U.LABS)": {
+"emails": [
+"hello@unifyndlabs.com"
+],
+"phones": [],
+"website": "https://www.ulabsglobal.com"
+},
+"Merakie Experiential Solutions": {
+"emails": [],
+"phones": [
+"+91 98198 26698"
+],
+"website": "https://merakie.in"
 },
 "Proximity Works": {
 "emails": [
