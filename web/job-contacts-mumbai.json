@@ -130,17 +130,6 @@
 ],
 "website": "https://hospitalityminds.com"
 },
-"Jiostar": {
-"emails": [
-"hello@jiostar.com"
-],
-"phones": [
-"+91 22 6630 5555",
-"+91 22 6265 4451",
-"+91 22 6265 4040"
-],
-"website": "https://www.jiostar.com"
-},
 "Soham Talent Blueprint": {
 "emails": [
 "hr@stalentblueprint.com"
@@ -160,6 +149,17 @@
 "+91 98675 91630"
 ],
 "website": "https://modiclestudios.com"
+},
+"Jiostar": {
+"emails": [
+"hello@jiostar.com"
+],
+"phones": [
+"+91 22 6630 5555",
+"+91 22 6265 4451",
+"+91 22 6265 4040"
+],
+"website": "https://www.jiostar.com"
 },
 "Axis My India": {
 "emails": [
@@ -512,15 +512,6 @@
 ],
 "website": "https://echobooom.com"
 },
-"Bombay Paparazzi": {
-"emails": [
-"contact@bombaypaparazzi.com"
-],
-"phones": [
-"+91 70210 04309"
-],
-"website": "https://bombaypaparazzi.com"
-},
 "SpiceTree Design Agency": {
 "emails": [
 "hr@sda-zone.com",
@@ -531,6 +522,15 @@
 "+91 97412 33599"
 ],
 "website": "https://spicetreedigital.com"
+},
+"Bombay Paparazzi": {
+"emails": [
+"contact@bombaypaparazzi.com"
+],
+"phones": [
+"+91 70210 04309"
+],
+"website": "https://bombaypaparazzi.com"
 },
 "7 SIGMA EXPERIENCES PVT LTD": {
 "emails": [
@@ -610,14 +610,6 @@
 ],
 "website": "https://timenaturecure.com"
 },
-"Hansa Cequity": {
-"emails": [],
-"phones": [
-"+91 22 6607 7000",
-"+91 87777 53001"
-],
-"website": "https://hansacequity.com"
-},
 "Filmymantra": {
 "emails": [
 "info@filmymantra.com"
@@ -628,6 +620,14 @@
 "+91 98706 58578"
 ],
 "website": "https://filmymantra.com"
+},
+"Hansa Cequity": {
+"emails": [],
+"phones": [
+"+91 22 6607 7000",
+"+91 87777 53001"
+],
+"website": "https://hansacequity.com"
 },
 "Thocess Innovation Lab Limited": {
 "emails": [],
@@ -742,6 +742,13 @@
 ],
 "website": "https://alephindia.in"
 },
+"Unifynd Labs (U.LABS)": {
+"emails": [
+"hello@unifyndlabs.com"
+],
+"phones": [],
+"website": "https://www.ulabsglobal.com"
+},
 "TeamNest": {
 "emails": [
 "sales@teamnest.com"
@@ -750,13 +757,6 @@
 "+91 91378 66322"
 ],
 "website": "https://www.teamnest.com"
-},
-"Simit Bhagat Studios": {
-"emails": [
-"hello@simitbhagatstudios.com"
-],
-"phones": [],
-"website": "https://simitbhagatstudios.com"
 },
 "Havas": {
 "emails": [
@@ -774,19 +774,26 @@
 ],
 "website": "https://nabhyaayurveda.com"
 },
+"Merakie Experiential Solutions": {
+"emails": [],
+"phones": [
+"+91 98198 26698"
+],
+"website": "https://merakie.in"
+},
+"Simit Bhagat Studios": {
+"emails": [
+"hello@simitbhagatstudios.com"
+],
+"phones": [],
+"website": "https://simitbhagatstudios.com"
+},
 "Proximity Works": {
 "emails": [
 "hello@proximity.tech"
 ],
 "phones": [],
 "website": "https://proximity.tech"
-},
-"Unifynd Labs (U.LABS)": {
-"emails": [
-"hello@unifyndlabs.com"
-],
-"phones": [],
-"website": "https://www.ulabsglobal.com"
 },
 "Triangular Dots": {
 "emails": [
@@ -796,12 +803,5 @@
 "+91 98923 23460"
 ],
 "website": "https://www.triangulardots.com"
-},
-"Merakie Experiential Solutions": {
-"emails": [],
-"phones": [
-"+91 98198 26698"
-],
-"website": "https://merakie.in"
 }
 }
