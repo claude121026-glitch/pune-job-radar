@@ -1,4 +1,17 @@
 {
+"Osumare": {
+"emails": [
+"hello@osumare.com",
+"hello@osumare.in",
+"hr@osumare.in"
+],
+"phones": [
+"+91 84598 76226",
+"+91 98904 00646",
+"+91 96041 53943"
+],
+"website": "https://osumare.com"
+},
 "Zensar Technologies": {
 "emails": [
 "careers@zensar.com",
@@ -173,13 +186,6 @@
 "phones": [],
 "website": "https://www.mittal.co.in"
 },
-"Viralmint": {
-"emails": [],
-"phones": [
-"+91 98903 26596"
-],
-"website": "https://viralmint.com"
-},
 "Paysquare": {
 "emails": [
 "hr@paysquare.com",
@@ -190,6 +196,13 @@
 "+91 84848 63013"
 ],
 "website": "https://paysquare.com"
+},
+"Viralmint": {
+"emails": [],
+"phones": [
+"+91 98903 26596"
+],
+"website": "https://viralmint.com"
 },
 "SujayFire": {
 "emails": [
@@ -224,6 +237,15 @@
 ],
 "website": "https://in.devsecit.com"
 },
+"Gsource Technologies": {
+"emails": [
+"info@gsourcedata.com"
+],
+"phones": [
+"+91 20 6744 4000"
+],
+"website": "https://www.gsourcedata.com"
+},
 "Madhive": {
 "emails": [
 "contact@madhive.com"
@@ -243,14 +265,12 @@
 ],
 "website": "https://www.hokuapps.com"
 },
-"Gsource Technologies": {
-"emails": [
-"info@gsourcedata.com"
-],
+"Deutsche Bank": {
+"emails": [],
 "phones": [
-"+91 20 6744 4000"
+"+91 69910 10000"
 ],
-"website": "https://www.gsourcedata.com"
+"website": "https://www.deutsche-bank.de"
 },
 "Rama Phosphates": {
 "emails": [],
@@ -286,23 +306,6 @@
 "phones": [],
 "website": "https://creliohealth.com"
 },
-"Amura Marketing Technologies": {
-"emails": [
-"enquire@amuratech.com"
-],
-"phones": [
-"+91 85302 33394"
-],
-"website": "https://www.amuratech.com"
-},
-"Data Axle": {
-"emails": [],
-"phones": [
-"+91 87770 83844",
-"+91 87724 97191"
-],
-"website": "https://www.salesgenie.com:443"
-},
 "PadCare Labs": {
 "emails": [
 "info@padcarelabs.com",
@@ -333,6 +336,15 @@
 "+91 22 6156 7300"
 ],
 "website": "https://www.tresvista.com"
+},
+"Amura Marketing Technologies": {
+"emails": [
+"enquire@amuratech.com"
+],
+"phones": [
+"+91 85302 33394"
+],
+"website": "https://www.amuratech.com"
 },
 "Globuzzmedia": {
 "emails": [],
@@ -373,12 +385,13 @@
 ],
 "website": "https://www.puravankara.com"
 },
-"Deutsche Bank": {
+"Data Axle": {
 "emails": [],
 "phones": [
-"+91 69910 10000"
+"+91 87770 83844",
+"+91 87724 97191"
 ],
-"website": "https://www.deutsche-bank.de"
+"website": "https://www.salesgenie.com:443"
 },
 "BNF Digital": {
 "emails": [
@@ -496,16 +509,6 @@
 ],
 "website": "https://www.saamarthya.org"
 },
-"Splunk India": {
-"emails": [
-"info@appdynamics.com"
-],
-"phones": [
-"+91 20 8790 3323",
-"+91 20 8824 1600"
-],
-"website": "https://www.splunk.com"
-},
 "CrowdStrike India Private Limited": {
 "emails": [
 "info@crowdstrike.com",
@@ -527,6 +530,16 @@
 "+91 77951 64795"
 ],
 "website": "https://vyaparapp.in"
+},
+"Splunk India": {
+"emails": [
+"info@appdynamics.com"
+],
+"phones": [
+"+91 20 8790 3323",
+"+91 20 8824 1600"
+],
+"website": "https://www.splunk.com"
 },
 "Solytics Partners": {
 "emails": [
@@ -569,19 +582,6 @@
 "phones": [],
 "website": "https://www.nvidia.com"
 },
-"Osumare": {
-"emails": [
-"hello@osumare.com",
-"hello@osumare.in",
-"hr@osumare.in"
-],
-"phones": [
-"+91 84598 76226",
-"+91 98904 00646",
-"+91 96041 53943"
-],
-"website": "https://osumare.com"
-},
 "Entrata": {
 "emails": [
 "sales@entrata.com"
@@ -607,15 +607,6 @@
 ],
 "phones": [],
 "website": "https://periclesventures.com"
-},
-"FUTURES AND CAREERS": {
-"emails": [
-"careers@futuresandcareers.com"
-],
-"phones": [
-"+91 99023 45960"
-],
-"website": "https://futuresandcareers.com"
 },
 "Proconvis Consultants Private Limited": {
 "emails": [],
@@ -706,13 +697,6 @@
 "phones": [],
 "website": "https://www.pattern.com"
 },
-"PaperTrue": {
-"emails": [
-"support@papertrue.com"
-],
-"phones": [],
-"website": "https://www.papertrue.com"
-},
 "Growloc Private Limited": {
 "emails": [
 "contact@growloc.com"
@@ -731,6 +715,13 @@
 "+91 76187 83680"
 ],
 "website": "https://www.unborefoods.com"
+},
+"PaperTrue": {
+"emails": [
+"support@papertrue.com"
+],
+"phones": [],
+"website": "https://www.papertrue.com"
 },
 "THE IMPACT ENGINE": {
 "emails": [
