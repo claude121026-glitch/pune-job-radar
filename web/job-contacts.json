@@ -1,4 +1,30 @@
 {
+"Espial Solutions": {
+"emails": [
+"info@espialsolutions.com"
+],
+"phones": [
+"+91 20 4004 1385",
+"+91 95791 16359"
+],
+"website": "https://espialsolutions.com"
+},
+"Corenza": {
+"emails": [
+"admin@corenza.co"
+],
+"phones": [],
+"website": "https://corenza.co"
+},
+"Abmiro Solutions": {
+"emails": [
+"info@abmiro.com"
+],
+"phones": [
+"+91 70208 25494"
+],
+"website": "https://abmiro.com"
+},
 "Vidushi Infotech": {
 "emails": [
 "info@vidushiinfotech.com"
@@ -84,6 +110,35 @@
 ],
 "website": "https://www.iteachschools.org"
 },
+"upGrowth": {
+"emails": [],
+"phones": [
+"+91 97663 34689"
+],
+"website": "https://upgrowth.in"
+},
+"UniAthena": {
+"emails": [],
+"phones": [
+"+91 97155 87954"
+],
+"website": "https://uniathena.com"
+},
+"SocialChamps": {
+"emails": [],
+"phones": [
+"+91 74100 01361",
+"+91 74100 01362"
+],
+"website": "https://socialchamps.com"
+},
+"Alliance Recruitment Agency": {
+"emails": [],
+"phones": [
+"+91 89800 18741"
+],
+"website": "https://www.allianceinternational.co.in"
+},
 "HireCorrecto": {
 "emails": [
 "admin@hirecorrecto.com",
@@ -114,35 +169,6 @@
 "+91 22 2783 0391"
 ],
 "website": "https://urclogistics.com"
-},
-"upGrowth": {
-"emails": [],
-"phones": [
-"+91 97663 34689"
-],
-"website": "https://upgrowth.in"
-},
-"UniAthena": {
-"emails": [],
-"phones": [
-"+91 97155 87954"
-],
-"website": "https://uniathena.com"
-},
-"SocialChamps": {
-"emails": [],
-"phones": [
-"+91 74100 01361",
-"+91 74100 01362"
-],
-"website": "https://socialchamps.com"
-},
-"Alliance Recruitment Agency": {
-"emails": [],
-"phones": [
-"+91 89800 18741"
-],
-"website": "https://www.allianceinternational.co.in"
 },
 "Bynry": {
 "emails": [
@@ -265,6 +291,13 @@
 ],
 "website": "https://www.gsourcedata.com"
 },
+"Deutsche Bank": {
+"emails": [],
+"phones": [
+"+91 69910 10000"
+],
+"website": "https://www.deutsche-bank.de"
+},
 "Rama Phosphates": {
 "emails": [],
 "phones": [
@@ -299,33 +332,6 @@
 "phones": [],
 "website": "https://creliohealth.com"
 },
-"PadCare Labs": {
-"emails": [
-"info@padcarelabs.com",
-"talent@padcarelabs.com"
-],
-"phones": [
-"+91 90228 22458"
-],
-"website": "https://www.padcarelabs.com"
-},
-"Puravankara": {
-"emails": [
-"careers@puravankara.com",
-"sales@puravankara.com"
-],
-"phones": [
-"+91 80677 24000"
-],
-"website": "https://www.puravankara.com"
-},
-"Deutsche Bank": {
-"emails": [],
-"phones": [
-"+91 69910 10000"
-],
-"website": "https://www.deutsche-bank.de"
-},
 "Start Above": {
 "emails": [
 "info@startabove.in"
@@ -353,6 +359,16 @@
 ],
 "website": "https://www.salesgenie.com:443"
 },
+"PadCare Labs": {
+"emails": [
+"info@padcarelabs.com",
+"talent@padcarelabs.com"
+],
+"phones": [
+"+91 90228 22458"
+],
+"website": "https://www.padcarelabs.com"
+},
 "Xoriant": {
 "emails": [
 "careers@xoriant.com"
@@ -374,6 +390,16 @@
 ],
 "website": "https://www.tresvista.com"
 },
+"Puravankara": {
+"emails": [
+"careers@puravankara.com",
+"sales@puravankara.com"
+],
+"phones": [
+"+91 80677 24000"
+],
+"website": "https://www.puravankara.com"
+},
 "Globuzzmedia": {
 "emails": [],
 "phones": [
@@ -392,15 +418,6 @@
 "+91 91754 46719"
 ],
 "website": "https://indovance.com"
-},
-"BNF Digital": {
-"emails": [
-"sales@bnfdigital.com"
-],
-"phones": [
-"+91 84464 27564"
-],
-"website": "https://bnfdigital.com"
 },
 "Kotak Mahindra Bank": {
 "emails": [],
@@ -522,15 +539,6 @@
 ],
 "website": "https://www.saamarthya.org"
 },
-"Vyapar": {
-"emails": [],
-"phones": [
-"+91 63644 44752",
-"+91 70229 84487",
-"+91 77951 64795"
-],
-"website": "https://vyaparapp.in"
-},
 "Splunk India": {
 "emails": [
 "info@appdynamics.com"
@@ -540,6 +548,15 @@
 "+91 20 8824 1600"
 ],
 "website": "https://www.splunk.com"
+},
+"Vyapar": {
+"emails": [],
+"phones": [
+"+91 63644 44752",
+"+91 70229 84487",
+"+91 77951 64795"
+],
+"website": "https://vyaparapp.in"
 },
 "Solytics Partners": {
 "emails": [
@@ -607,6 +624,15 @@
 ],
 "phones": [],
 "website": "https://periclesventures.com"
+},
+"FUTURES AND CAREERS": {
+"emails": [
+"careers@futuresandcareers.com"
+],
+"phones": [
+"+91 99023 45960"
+],
+"website": "https://futuresandcareers.com"
 },
 "Proconvis Consultants Private Limited": {
 "emails": [],
